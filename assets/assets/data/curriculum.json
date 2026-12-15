@@ -1,0 +1,1828 @@
+{
+ "version": 1,
+ "curricula": [
+  {
+   "code": "sa",
+   "name": "لغتي — السعودية",
+   "name_en": "Lughati - Saudi Arabia",
+   "subject": "لغتي الجميلة",
+   "subject_en": "My Beautiful Language",
+   "grades": [
+    {
+     "code": "g1-t1",
+     "name": "الصف الأول — الفصل الدراسي الأول",
+     "name_en": "Grade 1 - First Term",
+     "grade": 1,
+     "term": 1,
+     "source_pdf": "https://files.shawahid.sa/books/1448-GE-PE-K01-SM1-lang-part1.pdf",
+     "edition": "طبعة 1448هـ — 2026م (نسخة وزارة التعليم، 266 صفحة)",
+     "edition_en": "1448 AH / 2026 edition (Ministry of Education copy, 266 pages)",
+     "units": [
+      {
+       "title": "التهيئة والاستعداد",
+       "title_en": "Getting Ready",
+       "page": 8,
+       "kind": "prep",
+       "lessons": [
+        {
+         "title": "المجموعة الأولى",
+         "title_en": "Group 1",
+         "page": 10,
+         "type": "text",
+         "kind": "theme"
+        },
+        {
+         "title": "المجموعة الثانية",
+         "title_en": "Group 2",
+         "page": 70,
+         "type": "text",
+         "kind": "theme"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الأولى: أسرتي",
+       "title_en": "Unit 1: My Family",
+       "page": 100,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "نشيد: أسرتي",
+         "title_en": "Song: My Family",
+         "page": 102,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نص الاستماع",
+         "title_en": "Listening Text",
+         "page": 103,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشاطات التهيئة",
+         "title_en": "Warm-up Activities",
+         "page": 104,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "حرف الميم (م)",
+         "title_en": "Letter Meem (م)",
+         "page": 106,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "م"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الباء (ب)",
+         "title_en": "Letter Baa (ب)",
+         "page": 114,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ب"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف اللام (ل)",
+         "title_en": "Letter Laam (ل)",
+         "page": 122,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ل"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الدال (د)",
+         "title_en": "Letter Daal (د)",
+         "page": 130,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "د"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف النون (ن)",
+         "title_en": "Letter Noon (ن)",
+         "page": 138,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ن"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الراء (ر)",
+         "title_en": "Letter Raa (ر)",
+         "page": 146,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ر"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التقويم التجميعي (١)",
+         "title_en": "Cumulative Review (1)",
+         "page": 154,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الثانية: مدرستي",
+       "title_en": "Unit 2: My School",
+       "page": 158,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "نشيد: مدرستي حديقتي",
+         "title_en": "Song: My School Is My Garden",
+         "page": 159,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نص الاستماع",
+         "title_en": "Listening Text",
+         "page": 160,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشاطات التهيئة",
+         "title_en": "Warm-up Activities",
+         "page": 161,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "حرف الصاد (ص)",
+         "title_en": "Letter Saad (ص)",
+         "page": 164,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ص"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الفاء (ف)",
+         "title_en": "Letter Faa (ف)",
+         "page": 172,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ف"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف السين (س)",
+         "title_en": "Letter Seen (س)",
+         "page": 180,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "س"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف القاف (ق)",
+         "title_en": "Letter Qaaf (ق)",
+         "page": 187,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ق"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف التاء (ت)",
+         "title_en": "Letter Taa (ت)",
+         "page": 194,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ت"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الحاء (ح)",
+         "title_en": "Letter Haa (ح)",
+         "page": 202,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ح"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التقويم التجميعي (٢)",
+         "title_en": "Cumulative Review (2)",
+         "page": 210,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الثالثة: مدينتي",
+       "title_en": "Unit 3: My City",
+       "page": 214,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "نشيد: أرض بلادي",
+         "title_en": "Song: The Land of My Country",
+         "page": 215,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نص الاستماع",
+         "title_en": "Listening Text",
+         "page": 216,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشاطات التهيئة",
+         "title_en": "Warm-up Activities",
+         "page": 217,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "حرف الألف (أ)",
+         "title_en": "Letter Alef (أ)",
+         "page": 220,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "أ"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الطاء (ط)",
+         "title_en": "Letter Taa (ط)",
+         "page": 227,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ط"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الزاي (ز)",
+         "title_en": "Letter Zay (ز)",
+         "page": 234,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ز"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الواو (و)",
+         "title_en": "Letter Waw (و)",
+         "page": 242,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "و"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الجيم (ج)",
+         "title_en": "Letter Jeem (ج)",
+         "page": 250,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ج"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الشين (ش)",
+         "title_en": "Letter Sheen (ش)",
+         "page": 257,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ش"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التقويم التجميعي (٣)",
+         "title_en": "Cumulative Review (3)",
+         "page": 265,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "g1-t2",
+     "name": "الصف الأول — الفصل الدراسي الثاني",
+     "name_en": "Grade 1 - Second Term",
+     "grade": 1,
+     "term": 2,
+     "source_pdf": "https://files.shawahid.sa/books/1448-GE-PE-K01-SM1-lang.part.pdf",
+     "edition": "طبعة 1448هـ — 2026م (نسخة وزارة التعليم، 236 صفحة)",
+     "edition_en": "1448 AH / 2026 edition (Ministry of Education copy, 236 pages)",
+     "units": [
+      {
+       "title": "مراجعة الحروف والخط",
+       "title_en": "Review: Letters and Handwriting",
+       "page": 7,
+       "kind": "prep",
+       "lessons": [
+        {
+         "title": "مراجعة الحروف التي سبقت دراستها في الجزء الأول",
+         "title_en": "Review of the Letters Studied in Part One",
+         "page": 7,
+         "type": "letters",
+         "kind": "review",
+         "letters": [
+          "م",
+          "ب",
+          "ل",
+          "د",
+          "ن",
+          "ر",
+          "ص",
+          "ف",
+          "س",
+          "ق",
+          "ت",
+          "ح",
+          "أ",
+          "ط",
+          "ز",
+          "و",
+          "ج",
+          "ش"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ]
+        },
+        {
+         "title": "أتعلم فن الخط",
+         "title_en": "Learning the Art of Handwriting",
+         "page": 10,
+         "type": "letters",
+         "kind": "writing"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الرابعة: صحتي وسلامتي",
+       "title_en": "Unit 4: My Health and Safety",
+       "page": 12,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "نشيد: نشيد المرور",
+         "title_en": "Song: The Traffic Song",
+         "page": 13,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نص الاستماع",
+         "title_en": "Listening Text",
+         "page": 14,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشاطات التهيئة",
+         "title_en": "Warm-up Activities",
+         "page": 15,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "حرف الضاد (ض)",
+         "title_en": "Letter Daad (ض)",
+         "page": 18,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ض"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف العين (ع)",
+         "title_en": "Letter Ayn (ع)",
+         "page": 26,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ع"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الكاف (ك)",
+         "title_en": "Letter Kaaf (ك)",
+         "page": 34,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ك"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الخاء (خ)",
+         "title_en": "Letter Khaa (خ)",
+         "page": 41,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "خ"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الياء (ي)",
+         "title_en": "Letter Yaa (ي)",
+         "page": 49,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ي"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الذال (ذ)",
+         "title_en": "Letter Thaal (ذ)",
+         "page": 56,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ذ"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التقويم التجميعي (٤)",
+         "title_en": "Cumulative Review (4)",
+         "page": 63,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الخامسة: ألعابي وهواياتي",
+       "title_en": "Unit 5: My Games and Hobbies",
+       "page": 66,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "نشيد: بعد الدرس",
+         "title_en": "Song: After the Lesson",
+         "page": 67,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نص الاستماع",
+         "title_en": "Listening Text",
+         "page": 68,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشاطات التهيئة",
+         "title_en": "Warm-up Activities",
+         "page": 69,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "حرف الهاء (هـ)",
+         "title_en": "Letter Haa (هـ)",
+         "page": 71,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "هـ"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الثاء (ث)",
+         "title_en": "Letter Thaa (ث)",
+         "page": 79,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ث"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الغين (غ)",
+         "title_en": "Letter Ghayn (غ)",
+         "page": 87,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "غ"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "حرف الظاء (ظ)",
+         "title_en": "Letter Zaa (ظ)",
+         "page": 96,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ظ"
+         ],
+         "harakat": [
+          "fatha",
+          "damma",
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التقويم التجميعي (٥)",
+         "title_en": "Cumulative Review (5)",
+         "page": 103,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة السادسة: غذائي وصحتي",
+       "title_en": "Unit 6: My Food and My Health",
+       "page": 106,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "مدخل الوحدة",
+         "title_en": "Unit Introduction",
+         "page": 107,
+         "type": "text",
+         "kind": "intro"
+        },
+        {
+         "title": "نشيد: الحليب",
+         "title_en": "Song: Milk",
+         "page": 108,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نشاطات الاستماع",
+         "title_en": "Listening Activities",
+         "page": 109,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "طعام ملوث",
+         "title_en": "Contaminated Food",
+         "page": 110,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "فيه شفاء",
+         "title_en": "There Is Healing in It",
+         "page": 117,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "عيادة المريض",
+         "title_en": "Visiting the Sick",
+         "page": 125,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "أعضاء جسمي",
+         "title_en": "My Body Parts",
+         "page": 135,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "التقويم التجميعي (٦)",
+         "title_en": "Cumulative Review (6)",
+         "page": 146,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة السابعة: حيوانات",
+       "title_en": "Unit 7: Animals",
+       "page": 150,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "مدخل الوحدة",
+         "title_en": "Unit Introduction",
+         "page": 151,
+         "type": "text",
+         "kind": "intro"
+        },
+        {
+         "title": "نشيد: النحلة",
+         "title_en": "Song: The Bee",
+         "page": 152,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نشاطات الاستماع",
+         "title_en": "Listening Activities",
+         "page": 153,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "التعاون",
+         "title_en": "Cooperation",
+         "page": 155,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الخروف والذئب",
+         "title_en": "The Sheep and the Wolf",
+         "page": 162,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "تعلمت درسًا",
+         "title_en": "I Learned a Lesson",
+         "page": 172,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الثعلب والعصفور الصغير",
+         "title_en": "The Fox and the Little Bird",
+         "page": 185,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "التقويم التجميعي (٧)",
+         "title_en": "Cumulative Review (7)",
+         "page": 195,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الثامنة: مناسبات",
+       "title_en": "Unit 8: Special Occasions",
+       "page": 198,
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "مدخل الوحدة",
+         "title_en": "Unit Introduction",
+         "page": 199,
+         "type": "text",
+         "kind": "intro"
+        },
+        {
+         "title": "نشيد: أحب العيد",
+         "title_en": "Song: I Love Eid",
+         "page": 200,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "نشاطات الاستماع",
+         "title_en": "Listening Activities",
+         "page": 201,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نورة وشهر رمضان",
+         "title_en": "Noura and the Month of Ramadan",
+         "page": 203,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "ضيف جديد",
+         "title_en": "A New Guest",
+         "page": 210,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الشجرة الحزينة",
+         "title_en": "The Sad Tree",
+         "page": 218,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "يوم الأرض",
+         "title_en": "Earth Day",
+         "page": 227,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "التقويم التجميعي (٨)",
+         "title_en": "Cumulative Review (8)",
+         "page": 235,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "eg",
+   "name": "المنهج المصري",
+   "name_en": "The Egyptian Curriculum",
+   "subject": "اللغة العربية",
+   "subject_en": "Arabic",
+   "grades": [
+    {
+     "code": "g1-t1",
+     "name": "الصف الأول — الفصل الدراسي الأول",
+     "name_en": "Grade 1 - First Term",
+     "grade": 1,
+     "term": 1,
+     "source_pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf",
+     "edition": "كتاب الوزارة 2025/2026 — 154 صفحة (نسخة سيرفر وزارة التربية والتعليم)",
+     "edition_en": "Ministry textbook 2025/2026 - 154 pages (copy from the Ministry of Education server)",
+     "units": [
+      {
+       "title": "تمهيد",
+       "title_en": "Introduction",
+       "kind": "prep",
+       "lessons": [
+        {
+         "title": "آداب الفصل",
+         "title_en": "Classroom Manners",
+         "page": 5,
+         "type": "text",
+         "kind": "intro"
+        },
+        {
+         "title": "التهيئة",
+         "title_en": "Warm-up",
+         "page": 6,
+         "type": "text",
+         "kind": "activity"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الأولى: أسرتي",
+       "title_en": "Unit 1: My Family",
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "تدريبات قصة الاستماع (أميرة وأسرتها السعيدة)",
+         "title_en": "Listening Story Exercises (Amira and Her Happy Family)",
+         "page": 15,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشيد: أسرتي",
+         "title_en": "Song: My Family",
+         "page": 16,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "حرف الألف",
+         "title_en": "Letter Alef (ا)",
+         "page": 17,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ا"
+         ]
+        },
+        {
+         "title": "حرف الباء",
+         "title_en": "Letter Baa (ب)",
+         "page": 20,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ب"
+         ]
+        },
+        {
+         "title": "حرف الميم",
+         "title_en": "Letter Meem (م)",
+         "page": 23,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "م"
+         ]
+        },
+        {
+         "title": "حرف الحاء",
+         "title_en": "Letter Haa (ح)",
+         "page": 26,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ح"
+         ]
+        },
+        {
+         "title": "حرف الجيم",
+         "title_en": "Letter Jeem (ج)",
+         "page": 29,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ج"
+         ]
+        },
+        {
+         "title": "حرف الدال",
+         "title_en": "Letter Daal (د)",
+         "page": 32,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "د"
+         ]
+        },
+        {
+         "title": "حرف الخاء",
+         "title_en": "Letter Khaa (خ)",
+         "page": 35,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "خ"
+         ]
+        },
+        {
+         "title": "حرف التاء",
+         "title_en": "Letter Taa (ت)",
+         "page": 38,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ت"
+         ]
+        },
+        {
+         "title": "قصة القارئ الصغير (أحب أسرتي)",
+         "title_en": "Little Reader Story (I Love My Family)",
+         "page": 42,
+         "type": "text",
+         "kind": "story"
+        },
+        {
+         "title": "تقييم الوحدة الأولى",
+         "title_en": "Unit 1 Assessment",
+         "page": 43,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الثانية: حيواناتي",
+       "title_en": "Unit 2: My Animals",
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "تدريبات قصة الاستماع (عالم الحيوان)",
+         "title_en": "Listening Story Exercises (The Animal World)",
+         "page": 46,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشيد: لوحتي الجديدة",
+         "title_en": "Song: My New Slate",
+         "page": 47,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "حرف اللام",
+         "title_en": "Letter Laam (ل)",
+         "page": 48,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ل"
+         ]
+        },
+        {
+         "title": "حرف السين",
+         "title_en": "Letter Seen (س)",
+         "page": 52,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "س"
+         ]
+        },
+        {
+         "title": "حرف النون",
+         "title_en": "Letter Noon (ن)",
+         "page": 56,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ن"
+         ]
+        },
+        {
+         "title": "حرف الراء",
+         "title_en": "Letter Raa (ر)",
+         "page": 60,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ر"
+         ]
+        },
+        {
+         "title": "حرف الفاء",
+         "title_en": "Letter Faa (ف)",
+         "page": 64,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ف"
+         ]
+        },
+        {
+         "title": "حرف الكاف",
+         "title_en": "Letter Kaaf (ك)",
+         "page": 68,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ك"
+         ]
+        },
+        {
+         "title": "حرف القاف",
+         "title_en": "Letter Qaaf (ق)",
+         "page": 72,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ق"
+         ]
+        },
+        {
+         "title": "قصة القارئ الصغير (ماذا تأكل؟)",
+         "title_en": "Little Reader Story (What Do You Eat?)",
+         "page": 77,
+         "type": "text",
+         "kind": "story"
+        },
+        {
+         "title": "تقييم الوحدة الثانية",
+         "title_en": "Unit 2 Assessment",
+         "page": 78,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "قصة القراءة مع الأسرة (التعاون سر النجاح)",
+         "title_en": "Read with Family Story (Cooperation Is the Secret of Success)",
+         "page": 80,
+         "type": "text",
+         "kind": "story"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الثالثة: أجزاء جسمي",
+       "title_en": "Unit 3: Parts of My Body",
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "تدريبات قصة الاستماع (صندوق جدتي)",
+         "title_en": "Listening Story Exercises (My Grandmother's Box)",
+         "page": 83,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشيد: أحب جسمي",
+         "title_en": "Song: I Love My Body",
+         "page": 84,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "حرف الياء",
+         "title_en": "Letter Yaa (ي)",
+         "page": 85,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ي"
+         ]
+        },
+        {
+         "title": "حرف العين",
+         "title_en": "Letter Ayn (ع)",
+         "page": 89,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ع"
+         ]
+        },
+        {
+         "title": "حرف الشين",
+         "title_en": "Letter Sheen (ش)",
+         "page": 93,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ش"
+         ]
+        },
+        {
+         "title": "حرف الواو",
+         "title_en": "Letter Waw (و)",
+         "page": 97,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "و"
+         ]
+        },
+        {
+         "title": "حرف الهاء",
+         "title_en": "Letter Haa (ه)",
+         "page": 101,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "هـ"
+         ]
+        },
+        {
+         "title": "حرف الذال",
+         "title_en": "Letter Thaal (ذ)",
+         "page": 105,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ذ"
+         ]
+        },
+        {
+         "title": "حرف الظاء",
+         "title_en": "Letter Zaa (ظ)",
+         "page": 109,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ظ"
+         ]
+        },
+        {
+         "title": "قصة القارئ الصغير (هذا جسمي)",
+         "title_en": "Little Reader Story (This Is My Body)",
+         "page": 114,
+         "type": "text",
+         "kind": "story"
+        },
+        {
+         "title": "تقييم الوحدة الثالثة",
+         "title_en": "Unit 3 Assessment",
+         "page": 115,
+         "type": "text",
+         "kind": "review"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الرابعة: مدرستي",
+       "title_en": "Unit 4: My School",
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "تدريبات قصة الاستماع (يوم في المدرسة)",
+         "title_en": "Listening Story Exercises (A Day at School)",
+         "page": 118,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "نشيد: أحب مدرستي",
+         "title_en": "Song: I Love My School",
+         "page": 119,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "حرف الزاي",
+         "title_en": "Letter Zay (ز)",
+         "page": 120,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ز"
+         ]
+        },
+        {
+         "title": "حرف الطاء",
+         "title_en": "Letter Taa (ط)",
+         "page": 123,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ط"
+         ]
+        },
+        {
+         "title": "حرف الصاد",
+         "title_en": "Letter Saad (ص)",
+         "page": 126,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ص"
+         ]
+        },
+        {
+         "title": "حرف الضاد",
+         "title_en": "Letter Daad (ض)",
+         "page": 129,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ض"
+         ]
+        },
+        {
+         "title": "حرف الثاء",
+         "title_en": "Letter Thaa (ث)",
+         "page": 132,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "ث"
+         ]
+        },
+        {
+         "title": "حرف الغين",
+         "title_en": "Letter Ghayn (غ)",
+         "page": 135,
+         "type": "letters",
+         "kind": "letter",
+         "letters": [
+          "غ"
+         ]
+        },
+        {
+         "title": "قصة القارئ الصغير (هذه مدرستي)",
+         "title_en": "Little Reader Story (This Is My School)",
+         "page": 139,
+         "type": "text",
+         "kind": "story"
+        },
+        {
+         "title": "تقييم الوحدة الرابعة",
+         "title_en": "Unit 4 Assessment",
+         "page": 140,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "قصة القراءة مع الأسرة (السلحفاة الحكيمة)",
+         "title_en": "Read with Family Story (The Wise Turtle)",
+         "page": 142,
+         "type": "text",
+         "kind": "story"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "g1-t2",
+     "name": "الصف الأول — الفصل الدراسي الثاني",
+     "name_en": "Grade 1 - Second Term",
+     "grade": 1,
+     "term": 2,
+     "source_pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Primary/Primary1/Term2/StudentBook/Arabic_Prim1_T2.pdf",
+     "edition": "كتاب الوزارة 2025/2026 — 128 صفحة (نسخة سيرفر وزارة التربية والتعليم)",
+     "edition_en": "Ministry textbook 2025/2026 - 128 pages (copy from the Ministry of Education server)",
+     "units": [
+      {
+       "title": "الوحدة الأولى: ماذا أرى؟",
+       "title_en": "Unit 1: What Do I See?",
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "مراجعة على ما سبق",
+         "title_en": "Review of What Came Before",
+         "page": 6,
+         "type": "letters",
+         "kind": "review"
+        },
+        {
+         "title": "الدرس الأول (الاستماع): نافذتي الصغيرة",
+         "title_en": "Lesson 1 (Listening): My Little Window",
+         "page": 11,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "الدرس الثاني (القراءة): أحب مصر",
+         "title_en": "Lesson 2 (Reading): I Love Egypt",
+         "page": 13,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الأساليب والتراكيب: (التاء المربوطة)، (المذكر والمؤنث)",
+         "title_en": "Language Patterns and Structures: (Taa Marbuta), (Masculine and Feminine)",
+         "page": 19,
+         "type": "text",
+         "kind": "rule"
+        },
+        {
+         "title": "القواعد الإملائية: المد بالألف",
+         "title_en": "Spelling Rules: Long A with Alef",
+         "page": 22,
+         "type": "text",
+         "kind": "rule",
+         "harakat": [
+          "fatha"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التحدث: علم بلدي",
+         "title_en": "Speaking: My Country's Flag",
+         "page": 24,
+         "type": "text",
+         "kind": "speaking"
+        },
+        {
+         "title": "الكتابة: وصف صورة (وصف الشخصيات)",
+         "title_en": "Writing: Describing a Picture (Describing People)",
+         "page": 25,
+         "type": "text",
+         "kind": "writing"
+        },
+        {
+         "title": "رحلتي مع الدرس",
+         "title_en": "My Journey with the Lesson",
+         "page": 26,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "تقييم درس: أحب مصر",
+         "title_en": "Lesson Assessment: I Love Egypt",
+         "page": 27,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "الدرس الثالث (القراءة): من لوّن الشوارع؟",
+         "title_en": "Lesson 3 (Reading): Who Colored the Streets?",
+         "page": 28,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الأساليب والتراكيب: المفرد والجمع",
+         "title_en": "Language Patterns and Structures: Singular and Plural",
+         "page": 34,
+         "type": "text",
+         "kind": "rule"
+        },
+        {
+         "title": "القواعد الإملائية: المد بالواو",
+         "title_en": "Spelling Rules: Long U with Waw",
+         "page": 36,
+         "type": "text",
+         "kind": "rule",
+         "harakat": [
+          "damma"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التحدث: الأزهار الجميلة",
+         "title_en": "Speaking: The Beautiful Flowers",
+         "page": 38,
+         "type": "text",
+         "kind": "speaking"
+        },
+        {
+         "title": "الكتابة: مراجعة على وصف صورة (وصف الشخصيات)",
+         "title_en": "Writing: Review of Describing a Picture (Describing People)",
+         "page": 39,
+         "type": "text",
+         "kind": "writing"
+        },
+        {
+         "title": "رحلتي مع الدرس",
+         "title_en": "My Journey with the Lesson",
+         "page": 40,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "تقييم درس: من لوّن الشوارع؟",
+         "title_en": "Lesson Assessment: Who Colored the Streets?",
+         "page": 41,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "الدرس الرابع (نشيد): ما أجمل الألوان!",
+         "title_en": "Lesson 4 (Song): How Beautiful the Colors Are!",
+         "page": 42,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "تقييم الوحدة الأولى",
+         "title_en": "Unit 1 Assessment",
+         "page": 45,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "اقرأ مع الأسرة: أرنوب والطائر",
+         "title_en": "Read with Family: Arnoub and the Bird",
+         "page": 47,
+         "type": "text",
+         "kind": "story"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الثانية: أخلاقنا الجميلة",
+       "title_en": "Unit 2: Our Good Manners",
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "الدرس الأول (الاستماع): من يلعب معي؟",
+         "title_en": "Lesson 1 (Listening): Who Will Play with Me?",
+         "page": 49,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "الدرس الثاني (القراءة): وجدت لعبة",
+         "title_en": "Lesson 2 (Reading): I Found a Toy",
+         "page": 51,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الأساليب والتراكيب: (أنا - نحن)",
+         "title_en": "Language Patterns and Structures: (I - We)",
+         "page": 57,
+         "type": "text",
+         "kind": "rule"
+        },
+        {
+         "title": "القواعد الإملائية: المد بالياء",
+         "title_en": "Spelling Rules: Long E with Yaa",
+         "page": 59,
+         "type": "text",
+         "kind": "rule",
+         "harakat": [
+          "kasra"
+         ],
+         "madd": true
+        },
+        {
+         "title": "التحدث: أنا أمين",
+         "title_en": "Speaking: I Am Trustworthy",
+         "page": 61,
+         "type": "text",
+         "kind": "speaking"
+        },
+        {
+         "title": "الكتابة: وصف صورة (وصف المشاعر)",
+         "title_en": "Writing: Describing a Picture (Describing Feelings)",
+         "page": 62,
+         "type": "text",
+         "kind": "writing"
+        },
+        {
+         "title": "رحلتي مع الدرس",
+         "title_en": "My Journey with the Lesson",
+         "page": 63,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "تقييم درس: وجدت لعبة",
+         "title_en": "Lesson Assessment: I Found a Toy",
+         "page": 64,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "الدرس الثالث (القراءة): الجار الطيب",
+         "title_en": "Lesson 3 (Reading): The Kind Neighbor",
+         "page": 65,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الأساليب والتراكيب: (هذا - هذه - هؤلاء)، (ياء الملكية)",
+         "title_en": "Language Patterns and Structures: (This - These), (Possessive Yaa)",
+         "page": 71,
+         "type": "text",
+         "kind": "rule"
+        },
+        {
+         "title": "القواعد الإملائية: التنوين",
+         "title_en": "Spelling Rules: Tanween",
+         "page": 75,
+         "type": "text",
+         "kind": "rule",
+         "tanween": true
+        },
+        {
+         "title": "التحدث: أنا متعاون ومهذب",
+         "title_en": "Speaking: I Am Helpful and Polite",
+         "page": 79,
+         "type": "text",
+         "kind": "speaking"
+        },
+        {
+         "title": "الكتابة: مراجعة على وصف صورة (وصف المشاعر)",
+         "title_en": "Writing: Review of Describing a Picture (Describing Feelings)",
+         "page": 80,
+         "type": "text",
+         "kind": "writing"
+        },
+        {
+         "title": "رحلتي مع الدرس",
+         "title_en": "My Journey with the Lesson",
+         "page": 81,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "تقييم درس: الجار الطيب",
+         "title_en": "Lesson Assessment: The Kind Neighbor",
+         "page": 82,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "الدرس الرابع (نشيد): أخلاقنا زهور",
+         "title_en": "Lesson 4 (Song): Our Manners Are Flowers",
+         "page": 83,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "تقييم الوحدة الثانية",
+         "title_en": "Unit 2 Assessment",
+         "page": 86,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "اقرأ مع الأسرة: الجسر الصغير",
+         "title_en": "Read with Family: The Little Bridge",
+         "page": 88,
+         "type": "text",
+         "kind": "story"
+        }
+       ]
+      },
+      {
+       "title": "الوحدة الثالثة: في السوق",
+       "title_en": "Unit 3: At the Market",
+       "kind": "unit",
+       "lessons": [
+        {
+         "title": "الدرس الأول (الاستماع): قبل أن أشتري",
+         "title_en": "Lesson 1 (Listening): Before I Buy",
+         "page": 90,
+         "type": "text",
+         "kind": "listening"
+        },
+        {
+         "title": "الدرس الثاني (القراءة): في محل العم سعيد",
+         "title_en": "Lesson 2 (Reading): At Uncle Saeed's Shop",
+         "page": 92,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الأساليب والتراكيب: (أنتَ - أنتِ)",
+         "title_en": "Language Patterns and Structures: (You - masculine / feminine)",
+         "page": 98,
+         "type": "text",
+         "kind": "rule"
+        },
+        {
+         "title": "القواعد الإملائية: الشدة",
+         "title_en": "Spelling Rules: Shadda",
+         "page": 100,
+         "type": "text",
+         "kind": "rule",
+         "shadda": true
+        },
+        {
+         "title": "التحدث: أنا أشتري",
+         "title_en": "Speaking: I Am Shopping",
+         "page": 102,
+         "type": "text",
+         "kind": "speaking"
+        },
+        {
+         "title": "الكتابة: وصف صورة (وصف المكان)",
+         "title_en": "Writing: Describing a Picture (Describing a Place)",
+         "page": 103,
+         "type": "text",
+         "kind": "writing"
+        },
+        {
+         "title": "رحلتي مع الدرس",
+         "title_en": "My Journey with the Lesson",
+         "page": 104,
+         "type": "text",
+         "kind": "activity"
+        },
+        {
+         "title": "تقييم درس: في محل العم سعيد",
+         "title_en": "Lesson Assessment: At Uncle Saeed's Shop",
+         "page": 105,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "الدرس الثالث (القراءة): هيا نلعب",
+         "title_en": "Lesson 3 (Reading): Let's Play",
+         "page": 106,
+         "type": "text",
+         "kind": "reading"
+        },
+        {
+         "title": "الأساليب والتراكيب: (الفعل الماضي والمضارع)",
+         "title_en": "Language Patterns and Structures: (Past and Present Tense)",
+         "page": 112,
+         "type": "text",
+         "kind": "rule"
+        },
+        {
+         "title": "القواعد الإملائية: مراجعة عامة على القواعد الإملائية",
+         "title_en": "Spelling Rules: General Review",
+         "page": 115,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "التحدث: لعبة التخمين",
+         "title_en": "Speaking: The Guessing Game",
+         "page": 116,
+         "type": "text",
+         "kind": "speaking"
+        },
+        {
+         "title": "الكتابة: مراجعة على وصف صورة (وصف المكان)",
+         "title_en": "Writing: Review of Describing a Picture (Describing a Place)",
+         "page": 117,
+         "type": "text",
+         "kind": "writing"
+        },
+        {
+         "title": "تقييم درس: هيا نلعب",
+         "title_en": "Lesson Assessment: Let's Play",
+         "page": 118,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "الدرس الرابع (نشيد): مع أمي في السوق",
+         "title_en": "Lesson 4 (Song): With My Mother at the Market",
+         "page": 119,
+         "type": "text",
+         "kind": "song"
+        },
+        {
+         "title": "تقييم الوحدة الثالثة",
+         "title_en": "Unit 3 Assessment",
+         "page": 122,
+         "type": "text",
+         "kind": "review"
+        },
+        {
+         "title": "اقرأ مع الأسرة: البطة وصغارها",
+         "title_en": "Read with Family: The Duck and Her Ducklings",
+         "page": 124,
+         "type": "text",
+         "kind": "story"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

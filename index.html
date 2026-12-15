@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/lughati-preview/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="تيكا – تعلّم العربية: حروف وكلمات وقصص للأطفال من ٣ إلى ٨ سنين.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="تيكا – تعلّم العربية">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>تيكا – تعلّم العربية</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    /* شاشة تحميل بدل الشاشة السودة: نفس لون خلفية التطبيق الليلي،
+       وبتتشال أول ما أول إطار من التطبيق يترسم. */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #171334;
+    }
+    #tika-loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: #171334;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      color: #f4ead8;
+      z-index: 9999;
+      transition: opacity 0.35s ease;
+    }
+    #tika-loader.done { opacity: 0; pointer-events: none; }
+    #tika-loader .ring {
+      width: 46px;
+      height: 46px;
+      border: 4px solid rgba(244, 234, 216, 0.25);
+      border-top-color: #f0b429;
+      border-radius: 50%;
+      animation: tika-spin 0.9s linear infinite;
+    }
+    #tika-loader .title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    #tika-loader .sub {
+      font-size: 14px;
+      opacity: 0.7;
+    }
+    @keyframes tika-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      #tika-loader .ring { animation-duration: 3s; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tika-loader" role="status" aria-live="polite">
+    <div class="ring" aria-hidden="true"></div>
+    <div class="title">تيكا – تعلّم العربية</div>
+    <div class="sub">بنجهّز الحروف…</div>
+  </div>
+
+  <script>
+    (function () {
+      var loader = document.getElementById('tika-loader');
+      function hide() {
+        if (!loader) return;
+        loader.classList.add('done');
+        setTimeout(function () {
+          if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+        }, 400);
+      }
+      window.addEventListener('flutter-first-frame', hide);
+      // شبكة أمان: لو الإطار الأول اتأخر أكتر من ٢٠ ثانية منسيبش الشاشة عالقة.
+      setTimeout(hide, 20000);
+    })();
+  </script>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

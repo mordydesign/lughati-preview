@@ -1,0 +1,187 @@
+{
+  "id": "kg1",
+  "title": "كتاب اللغة العربية — تمهيدي",
+  "grade": "KG1",
+  "pages": 346,
+  "pageWidth": 1280,
+  "pageHeight": 720,
+  "format": "webp",
+  "base": null,
+  "sample": [
+    "m",
+    "b"
+  ],
+  "units": [
+    {
+      "id": "m",
+      "title": "حرف الميم",
+      "letter": 23,
+      "first": 56,
+      "last": 73,
+      "pages": 18,
+      "kind": "letter"
+    },
+    {
+      "id": "b",
+      "title": "حرف الباء",
+      "letter": 1,
+      "first": 74,
+      "last": 90,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "l",
+      "title": "حرف اللام",
+      "letter": 22,
+      "first": 91,
+      "last": 106,
+      "pages": 16,
+      "kind": "letter"
+    },
+    {
+      "id": "d",
+      "title": "حرف الدال",
+      "letter": 7,
+      "first": 107,
+      "last": 126,
+      "pages": 20,
+      "kind": "letter"
+    },
+    {
+      "id": "n",
+      "title": "حرف النون",
+      "letter": 24,
+      "first": 127,
+      "last": 143,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "r",
+      "title": "حرف الراء",
+      "letter": 9,
+      "first": 144,
+      "last": 159,
+      "pages": 16,
+      "kind": "letter"
+    },
+    {
+      "id": "school",
+      "title": "وحدة مدرستي",
+      "letter": -1,
+      "first": 160,
+      "last": 169,
+      "pages": 10,
+      "kind": "theme"
+    },
+    {
+      "id": "s",
+      "title": "حرف الصاد",
+      "letter": 13,
+      "first": 170,
+      "last": 179,
+      "pages": 10,
+      "kind": "letter"
+    },
+    {
+      "id": "f",
+      "title": "حرف الفاء",
+      "letter": 19,
+      "first": 180,
+      "last": 193,
+      "pages": 14,
+      "kind": "letter"
+    },
+    {
+      "id": "sin",
+      "title": "حرف السين",
+      "letter": 11,
+      "first": 194,
+      "last": 211,
+      "pages": 18,
+      "kind": "letter"
+    },
+    {
+      "id": "q",
+      "title": "حرف القاف",
+      "letter": 20,
+      "first": 212,
+      "last": 228,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "t",
+      "title": "حرف التاء",
+      "letter": 2,
+      "first": 229,
+      "last": 245,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "h",
+      "title": "حرف الحاء",
+      "letter": 5,
+      "first": 246,
+      "last": 264,
+      "pages": 19,
+      "kind": "letter"
+    },
+    {
+      "id": "a",
+      "title": "حرف الألف",
+      "letter": 0,
+      "first": 265,
+      "last": 274,
+      "pages": 10,
+      "kind": "letter"
+    },
+    {
+      "id": "ta",
+      "title": "حرف الطاء",
+      "letter": 15,
+      "first": 275,
+      "last": 288,
+      "pages": 14,
+      "kind": "letter"
+    },
+    {
+      "id": "z",
+      "title": "حرف الزاي",
+      "letter": 10,
+      "first": 289,
+      "last": 299,
+      "pages": 11,
+      "kind": "letter"
+    },
+    {
+      "id": "w",
+      "title": "حرف الواو",
+      "letter": 26,
+      "first": 300,
+      "last": 316,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "j",
+      "title": "حرف الجيم",
+      "letter": 4,
+      "first": 317,
+      "last": 330,
+      "pages": 14,
+      "kind": "letter"
+    },
+    {
+      "id": "sh",
+      "title": "حرف الشين",
+      "letter": 12,
+      "first": 331,
+      "last": 346,
+      "pages": 16,
+      "kind": "letter"
+    }
+  ]
+}
