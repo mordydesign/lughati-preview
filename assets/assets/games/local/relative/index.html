@@ -1,0 +1,353 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الأسماء الموصولة — لغتي</title>
+<style>
+@font-face{font-family:"BalooBhaijaan2";src:url("assets/fonts/BalooBhaijaan2-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"BalooBhaijaan2";src:url("assets/fonts/BalooBhaijaan2-Medium.ttf") format("truetype");font-weight:500}
+@font-face{font-family:"BalooBhaijaan2";src:url("assets/fonts/BalooBhaijaan2-SemiBold.ttf") format("truetype");font-weight:600}
+@font-face{font-family:"BalooBhaijaan2";src:url("assets/fonts/BalooBhaijaan2-Bold.ttf") format("truetype");font-weight:700}
+@font-face{font-family:"BalooBhaijaan2";src:url("assets/fonts/BalooBhaijaan2-ExtraBold.ttf") format("truetype");font-weight:800}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:"BalooBhaijaan2","Segoe UI",Tahoma,sans-serif;color:#fff8e7;min-height:100dvh;
+ background:#171233 url("assets/library.webp") center/cover fixed no-repeat}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(16,10,44,.46),rgba(16,10,44,.32) 45%,rgba(16,10,44,.62));z-index:0}
+#app{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:22px 18px 36px;min-height:100dvh}
+.screen{display:none}.screen.on{display:block;animation:rise .55s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.25) rotate(20deg)}}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.09)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@keyframes flipIn{from{opacity:0;transform:perspective(900px) rotateY(88deg) translateY(20px)}to{opacity:1;transform:perspective(900px) rotateY(0)}}
+h1{font-size:42px;margin:14px 0 10px;text-align:center;color:#ffd76a;text-shadow:0 3px 14px rgba(0,0,0,.75);line-height:1.85}
+.sub{text-align:center;font-size:20px;line-height:2.1;margin:10px 10px 18px;word-spacing:2px;text-shadow:0 2px 8px #000}
+.heroes{display:block;width:100%;max-height:340px;margin:6px 0 14px;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.55));animation:floaty 3.6s ease-in-out infinite}
+.btn{display:block;width:100%;border:3px solid #ffd76a;border-radius:999px;padding:16px 18px;margin:16px 0;
+ font-size:25px;line-height:1.7;font-weight:800;font-family:inherit;cursor:pointer;color:#2a1602;
+ background:linear-gradient(180deg,#ffe9a3,#f5b921);box-shadow:0 8px 20px rgba(0,0,0,.5);transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.btn.alt{background:rgba(24,18,66,.48);color:#ffe9a3;backdrop-filter:blur(10px)}
+.panel{background:linear-gradient(160deg,rgba(84,62,168,.38),rgba(22,16,66,.34));border:2px solid rgba(255,215,106,.7);border-radius:24px;
+ padding:26px 22px;box-shadow:0 12px 28px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.28);backdrop-filter:blur(12px) saturate(1.35);-webkit-backdrop-filter:blur(12px) saturate(1.35)}
+/* lesson */
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:20px 0 8px}
+.card{background:linear-gradient(165deg,rgba(84,62,168,.36),rgba(22,16,66,.32) 70%);border:2px solid rgba(255,215,106,.72);border-radius:26px;padding:22px 14px 24px;
+ text-align:center;cursor:pointer;box-shadow:0 12px 26px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.30);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);animation:rise .6s ease both;transition:transform .15s}
+.card:active{transform:scale(.96)}
+.imgs{display:flex;justify-content:center;align-items:flex-end;gap:8px;height:196px;margin:0 0 14px}
+.imgs img{height:196px;width:100%;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 12px rgba(0,0,0,.55)) saturate(1.12) contrast(1.06);animation:floaty 3.8s ease-in-out infinite}
+.imgs.n1 img,.imgs.n2 img{max-width:100%}
+.imgs.n3{gap:7px;align-items:center}
+.imgs.n3 img{width:31%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:20px;border:2px solid rgba(255,215,106,.75);box-shadow:0 8px 16px rgba(0,0,0,.5)}
+.card .imgs.n3{flex-wrap:wrap;align-content:center;row-gap:7px}
+.card .imgs.n3 img{width:43%}
+.card .imgs.n3 img:first-child{width:54%}
+.sheetCard .imgs.n3{height:auto}
+.sheetCard .imgs.n3 img{height:auto;width:30%}
+.opt .imgs.n3{flex-wrap:nowrap}
+.opt .imgs.n3 img{height:auto;width:31%;border-radius:14px}
+.thingsCap{font-size:16px;font-weight:700;color:#ffe9a3;line-height:1.8;margin:-4px 0 10px;word-spacing:2px;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.card .word{font-size:31px;font-weight:800;color:#ffd76a;line-height:1.9;margin:4px 0 12px;word-spacing:2px;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+.tag{display:inline-block;background:rgba(8,105,90,.62);border:1.5px solid rgba(94,234,212,.65);color:#fff;font-weight:700;border-radius:999px;padding:6px 13px;font-size:15px;white-space:nowrap;line-height:1.7;margin:0 0 14px;backdrop-filter:blur(8px);text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.card .ex{font-size:18px;line-height:2.25;color:#fff8e7;margin-top:2px;word-spacing:2px;text-shadow:0 2px 8px rgba(0,0,0,.9)}.card .ex b,.sheetEx b{color:#ffd76a}
+/* sheet */
+#sheet{position:fixed;inset:0;z-index:5;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,5,28,.72)}
+#sheet.on{display:flex}
+.sheetCard{width:100%;max-width:430px;max-height:92dvh;overflow:auto;text-align:center;animation:flipIn .55s ease both}
+.sheetCard .imgs{height:230px;margin-bottom:14px}.sheetCard .imgs img{height:230px}
+#sheetWord{font-size:42px;font-weight:800;color:#ffd76a;line-height:1.9;margin:8px 0}
+#sheetDesc{font-size:20px;line-height:2.05;margin:12px 4px;word-spacing:2px}
+.sheetEx{font-size:20px;line-height:2.2;background:rgba(255,248,231,.14);border:1.5px solid rgba(255,215,106,.45);border-radius:18px;padding:14px 16px;margin:14px 0;word-spacing:2px;backdrop-filter:blur(10px)}
+#sheetNote{font-size:17px;line-height:2.05;color:#ffe9a3;margin:12px 4px;word-spacing:2px}
+/* game */
+.hud{display:flex;justify-content:space-between;align-items:center;font-size:22px;line-height:1.7;padding:4px 2px;font-weight:800;text-shadow:0 2px 8px #000}
+#hearts{color:#ff6b7a;letter-spacing:2px}#hearts .off{color:rgba(255,255,255,.35)}
+#starsHud{color:#ffd76a}
+#barWrap{height:14px;background:rgba(255,255,255,.25);border-radius:999px;overflow:hidden;margin:16px 0;border:1px solid rgba(255,215,106,.6)}
+#bar{height:100%;width:0;background:linear-gradient(90deg,#0e8a7b,#ffd76a);border-radius:999px;transition:width .5s ease}
+#levelTag{text-align:center;font-size:19px;line-height:1.9;margin-bottom:14px;font-weight:700;color:#ffe9a3;text-shadow:0 2px 8px #000}
+#sentence{font-size:30px;font-weight:800;line-height:2.3;text-align:center;margin:10px 0;word-spacing:3px}
+.blank{display:inline-block;min-width:92px;border-bottom:5px dashed #ffd76a;color:#ffd76a;border-radius:10px;padding:0 8px 2px;line-height:1.25;vertical-align:baseline}
+.blank.filled{border-bottom-style:solid;background:rgba(14,138,123,.55);color:#fff;animation:pop .5s ease}
+#opts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.opt{background:linear-gradient(165deg,rgba(84,62,168,.38),rgba(22,16,66,.34));border:3px solid rgba(255,215,106,.68);border-radius:24px;padding:16px 8px 18px;backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);
+ cursor:pointer;font-family:inherit;color:#fff8e7;box-shadow:0 10px 20px rgba(0,0,0,.5);animation:rise .5s ease both;transition:transform .15s}
+.opt:active{transform:scale(.95)}
+.opt .imgs{height:118px;margin-bottom:10px}.opt .imgs img{height:118px}
+.opt .word{font-size:25px;font-weight:800;color:#ffd76a;line-height:1.9;margin-top:8px}
+.opt.correct{border-color:#2ee6a8;background:rgba(10,90,70,.92);animation:pop .55s ease}
+.opt.wrong{border-color:#ff6b7a;background:rgba(110,20,35,.92);animation:shake .45s ease;opacity:.75}
+#feedback{min-height:58px;text-align:center;font-size:32px;font-weight:800;line-height:1.8;margin-top:18px;text-shadow:0 2px 10px #000}
+#feedback.good{color:#2ee6a8}#feedback.bad{color:#ff8b96}
+.back{background:none;border:none;color:#ffe9a3;font-size:19px;line-height:1.8;font-weight:700;font-family:inherit;cursor:pointer;padding:6px;text-shadow:0 2px 8px #000}
+/* win */
+#winStars{text-align:center;font-size:44px;color:#ffd76a;letter-spacing:6px;text-shadow:0 3px 12px #000}
+#winStars span{display:inline-block;animation:twinkle 1.6s ease-in-out infinite}
+#winText{text-align:center;font-size:22px;line-height:2.2;margin:8px 0;word-spacing:2px}
+.sparkle{position:absolute;color:#ffd76a;font-size:20px;opacity:.85;animation:twinkle 1.8s ease-in-out infinite;text-shadow:0 0 12px #f5b921;pointer-events:none}
+@media (max-width:360px){h1{font-size:36px}#sentence{font-size:25px}.opt .word{font-size:20px}}
+</style></head><body><div id="app">
+
+<section class="screen on" id="scr-start">
+ <h1>الأسماءُ الموصولةُ</h1>
+ <p class="sub">تعرَّفْ على الذي والتي وأصدقائِهِما<br>مع أبطالِ «لغتي» في المكتبةِ السحريةِ!</p>
+ <img class="heroes" src="assets/heroes-group-three.png" alt="أبطال لغتي">
+ <button class="btn" onclick="show('lesson')">ابدأِ الدرسَ</button>
+ <button class="btn alt" onclick="startGame()">العبِ الآنَ</button>
+</section>
+
+<section class="screen" id="scr-lesson">
+ <button class="back" onclick="show('start')">‹ رجوعٌ</button>
+ <h1 style="font-size:34px">تعرَّفْ على الأسماءِ الموصولةِ</h1>
+ <p class="sub" style="font-size:19px">اضغطْ على كلِّ بطاقةٍ لتقرأَ الشرحَ والأمثلةَ</p>
+ <div id="cards"></div>
+ <button class="btn" onclick="startGame()">العبِ الآنَ</button>
+</section>
+
+<section class="screen" id="scr-game">
+ <div class="hud"><span id="hearts"></span><span id="qnum" dir="ltr"></span><span id="starsHud"></span></div>
+ <div id="barWrap"><div id="bar"></div></div>
+ <div id="levelTag"></div>
+ <div class="panel"><div id="sentence"></div></div>
+ <p class="sub" style="font-size:20px;margin-top:20px">اخترِ الاسمَ الموصولَ المناسبَ:</p>
+ <div id="opts"></div>
+ <div id="feedback"></div>
+</section>
+
+<section class="screen" id="scr-win" style="position:relative">
+ <h1 id="winTitle">أحسنتَ يا بطلُ!</h1>
+ <div id="winStars"></div>
+ <img class="heroes" src="assets/heroes-group-three.png" alt="أبطال لغتي يحتفلون">
+ <div class="panel"><p id="winText"></p></div>
+ <button class="btn" onclick="startGame()">العبْ من جديدٍ</button>
+ <button class="btn alt" onclick="show('lesson')">راجِعِ الدرسَ</button>
+</section>
+</div>
+
+<div id="sheet" onclick="if(event.target===this)closeSheet()">
+ <div class="panel sheetCard">
+  <div class="imgs" id="sheetImgs"></div>
+  <div id="sheetWord"></div><span class="tag" id="sheetTag"></span>
+  <p id="sheetDesc"></p><div class="sheetEx" id="sheetEx"></div><p id="sheetNote"></p>
+  <button class="btn" onclick="closeSheet()">فهمتُ!</button>
+ </div>
+</div>
+
+<script>
+
+/* ===== لغة الواجهة (٢٩ ديسمبر): عربي للطفل العربي، إنجليزي للطفل الأعجمي ===== */
+var LANG=(function(){
+ try{var q=new URLSearchParams(location.search).get('lang');if(q)return /^en/i.test(q)?'en':'ar';}catch(e){}
+ try{var v=localStorage.getItem('learner_non_arabic');
+  if(v!==null){v=String(v).toLowerCase().trim();
+   if(v==='true'||v==='1'||v==='yes'||v==='on')return 'en';
+   if(v==='false'||v==='0'||v==='no')return 'ar';}}catch(e){}
+ try{var l=(navigator.language||'').toLowerCase();if(l&&l.slice(0,2)!=='ar')return 'en';}catch(e){}
+ return 'ar';
+})();
+var EN=LANG==='en';
+function T(ar,en){return EN?en:ar;}
+
+const IMGS={"boy": ["hero-boy-book-maroon-gold-v4.png"], "girl": ["hero-girl-turquoise-lantern-v4.png"], "boys2": ["boys2-group-v4.png"], "girls2": ["girls2-group-v4.png"], "boys": ["boys-group-v4.png"], "girls": ["girls-group-v4.png"], "person": ["hero-boy-green-wings-v4.png"], "things": ["thing-book.webp","thing-apple.webp","thing-ball.webp"]};
+const LESSON_AR_EN=[];
+const LESSON=[
+ {w:'الَّذِي',char:'boy',color:'#1763b8',tag:'مفرد مذكر',ex:'الولدُ <b>الذي</b> يلعبُ نشيطٌ',
+  desc:'يأتي للمفردِ المذكرِ، عاقلًا كان أو غيرَ عاقلٍ.',
+  examples:'الولدُ <b>الذي</b> يلعبُ نشيطٌ.<br>الكتابُ <b>الذي</b> أقرأُهُ مفيدٌ.',
+  note:'انتبه للإملاء: «الذي» تُكتب بلامٍ واحدةٍ.'},
+ {w:'الَّتِي',char:'girl',color:'#c22a5c',tag:'مفردة مؤنثة',ex:'البنتُ <b>التي</b> تقرأُ ذكيةٌ',
+  desc:'تأتي للمفردةِ المؤنثةِ، عاقلةً كانت أو غيرَ عاقلةٍ، وتأتي أيضًا لجمعِ غيرِ العاقلِ.',
+  examples:'البنتُ <b>التي</b> تقرأُ ذكيةٌ.<br>الشجرةُ <b>التي</b> في حديقتِنا مثمرةٌ.<br>الكتبُ <b>التي</b> على الرفِّ مفيدةٌ.',
+  note:'انتبه للإملاء: «التي» تُكتب بلامٍ واحدةٍ. وجمعُ غيرِ العاقلِ يعامَل معاملةَ المفردةِ المؤنثةِ.'},
+ {w:'اللَّذَانِ',char:'boys2',color:'#1763b8',tag:'مثنى مذكر',ex:'الولدانِ <b>اللذانِ</b> يلعبانِ صديقانِ',
+  desc:'يأتي للمثنى المذكرِ في حالةِ الرفعِ.',
+  examples:'الولدانِ <b>اللذانِ</b> يلعبانِ صديقانِ.<br>الكتابانِ <b>اللذانِ</b> على الرفِّ مفيدانِ.',
+  note:'في النصبِ والجرِّ نقول: «اللَّذَيْنِ»، مثل: رأيتُ الولدينِ اللذينِ يلعبانِ. وتُكتب بلامينِ.'},
+ {w:'اللَّتَانِ',char:'girls2',color:'#c22a5c',tag:'مثنى مؤنث',ex:'البنتانِ <b>اللتانِ</b> تقرآنِ مجتهدتانِ',
+  desc:'تأتي للمثنى المؤنثِ في حالةِ الرفعِ.',
+  examples:'البنتانِ <b>اللتانِ</b> تقرآنِ مجتهدتانِ.<br>القصتانِ <b>اللتانِ</b> قرأتُهُما ممتعتانِ.',
+  note:'في النصبِ والجرِّ نقول: «اللَّتَيْنِ»، مثل: شاهدتُ الطالبتينِ اللتينِ تفوزانِ. وتُكتب بلامينِ.'},
+ {w:'الَّذِينَ',char:'boys',color:'#1763b8',tag:'جمع مذكر عاقل',ex:'الأولادُ <b>الذينَ</b> يلعبونَ نشيطونَ',
+  desc:'يأتي لجمعِ المذكرِ العاقلِ.',
+  examples:'الأولادُ <b>الذينَ</b> يلعبونَ نشيطونَ.<br>المعلمونَ <b>الذينَ</b> يشرحونَ الدرسَ مخلصونَ.',
+  note:'«الذين» تبقى بلفظٍ واحدٍ في الرفعِ والنصبِ والجرِّ، وتُكتب بلامٍ واحدةٍ مثل «الذي».'},
+ {w:'اللَّاتِي / اللَّوَاتِي',char:'girls',color:'#c22a5c',tag:'جمع مؤنث عاقل',ex:'البناتُ <b>اللاتي</b> يقرأنَ ذكياتٌ',
+  desc:'تأتي لجمعِ المؤنثِ العاقلِ، و«اللاتي» و«اللواتي» كلاهما صحيحٌ.',
+  examples:'البناتُ <b>اللاتي</b> يقرأنَ ذكياتٌ.<br>الطالباتُ <b>اللواتي</b> يجتهدنَ ينجحنَ.',
+  note:'تُكتب «اللاتي» و«اللواتي» بلامينِ.'},
+ {w:'مَنْ',char:'person',color:'#b3541e',tag:'للعاقل',ex:'أُحِبُّ <b>مَنْ</b> يجتهدُ',
+  desc:'تأتي للعاقلِ، وتُستعمَل للمفردِ والمثنى والجمعِ، والمذكرِ والمؤنثِ.',
+  examples:'أُحِبُّ <b>مَنْ</b> يجتهدُ في دروسِهِ.<br>ساعِدْ <b>مَنْ</b> يحتاجُ إلى المساعدةِ.',
+  note:'«مَنْ» هنا اسمٌ موصولٌ بمعنى «الذي»، وليست أداةَ استفهامٍ.'},
+ {w:'مَا',char:'things',color:'#0e8a7b',tag:'لغير العاقل',ex:'اشتريتُ <b>مَا</b> أحتاجُهُ',
+  desc:'تأتي لغيرِ العاقلِ غالبًا، مثلَ الكتابِ والفاكهةِ والكرةِ، وتُستعمَل للمفردِ والمثنى والجمعِ.',
+  examples:'اشتريتُ <b>مَا</b> أحتاجُهُ من السوقِ.<br>قرأتُ <b>مَا</b> كتبتَهُ في دفترِكَ.',
+  note:'«مَا» هنا اسمٌ موصولٌ بمعنى «الذي»، وليست أداةَ نفيٍ ولا استفهامٍ.'}
+];
+const Q=[
+[1,'الْوَلَدُ ___ يَلْعَبُ فِي الْحَدِيقَةِ نَشِيطٌ.','الَّذِي',['الَّذِي','الَّتِي','الَّذِينَ']],
+[1,'الْبِنْتُ ___ تَقْرَأُ الْقِصَّةَ ذَكِيَّةٌ.','الَّتِي',['الَّذِي','الَّتِي','اللَّاتِي']],
+[1,'الْكِتَابُ ___ عَلَى الطَّاوِلَةِ جَدِيدٌ.','الَّذِي',['الَّتِي','الَّذِي','مَنْ']],
+[1,'الشَّجَرَةُ ___ فِي حَدِيقَتِنَا مُثْمِرَةٌ.','الَّتِي',['الَّذِي','اللَّتَانِ','الَّتِي']],
+[1,'الْمُعَلِّمُ ___ يَشْرَحُ الدَّرْسَ مُخْلِصٌ.','الَّذِي',['الَّذِي','الَّذِينَ','الَّتِي']],
+[1,'الْمُعَلِّمَةُ ___ تَشْرَحُ الدَّرْسَ مُخْلِصَةٌ.','الَّتِي',['اللَّاتِي','الَّذِي','الَّتِي']],
+[1,'الْقَلَمُ ___ أَكْتُبُ بِهِ أَزْرَقُ.','الَّذِي',['الَّذِي','مَنْ','الَّتِي']],
+[1,'السَّيَّارَةُ ___ تَسِيرُ فِي الشَّارِعِ حَمْرَاءُ.','الَّتِي',['الَّذِي','الَّتِي','اللَّذَانِ']],
+[1,'الطِّفْلُ ___ يَضْحَكُ سَعِيدٌ.','الَّذِي',['اللَّذَانِ','الَّذِي','الَّتِي']],
+[1,'الزَّهْرَةُ ___ تَتَفَتَّحُ فِي الرَّبِيعِ جَمِيلَةٌ.','الَّتِي',['الَّتِي','الَّذِينَ','الَّذِي']],
+[1,'الْبَابُ ___ فِي آخِرِ الْمَمَرِّ مَفْتُوحٌ.','الَّذِي',['الَّتِي','الَّذِي','اللَّاتِي']],
+[1,'الْحَقِيبَةُ ___ أَحْمِلُهَا ثَقِيلَةٌ.','الَّتِي',['الَّذِي','اللَّتَانِ','الَّتِي']],
+[2,'الْوَلَدَانِ ___ يَلْعَبَانِ صَدِيقَانِ.','اللَّذَانِ',['اللَّذَانِ','اللَّتَانِ','الَّذِينَ']],
+[2,'الْبِنْتَانِ ___ تَقْرَآنِ مُجْتَهِدَتَانِ.','اللَّتَانِ',['اللَّذَانِ','اللَّاتِي','اللَّتَانِ']],
+[2,'الْأَوْلَادُ ___ يَلْعَبُونَ فِي الْمَلْعَبِ نَشِيطُونَ.','الَّذِينَ',['الَّذِي','الَّذِينَ','اللَّذَانِ']],
+[2,'الْبَنَاتُ ___ يَقْرَأْنَ الْقِصَّةَ ذَكِيَّاتٌ.','اللَّاتِي',['الَّتِي','اللَّتَانِ','اللَّاتِي']],
+[2,'الْمُعَلِّمَانِ ___ يَشْرَحَانِ الدَّرْسَ مُخْلِصَانِ.','اللَّذَانِ',['الَّذِينَ','اللَّذَانِ','اللَّتَانِ']],
+[2,'الْمُعَلِّمَتَانِ ___ تَشْرَحَانِ الدَّرْسَ مُخْلِصَتَانِ.','اللَّتَانِ',['اللَّتَانِ','اللَّذَانِ','اللَّوَاتِي']],
+[2,'الطُّلَّابُ ___ يَجْتَهِدُونَ يَنْجَحُونَ.','الَّذِينَ',['اللَّذَانِ','الَّتِي','الَّذِينَ']],
+[2,'الطَّالِبَاتُ ___ يَجْتَهِدْنَ يَنْجَحْنَ.','اللَّوَاتِي',['اللَّوَاتِي','اللَّتَانِ','الَّذِينَ']],
+[2,'الصَّدِيقَانِ ___ يُسَاعِدَانِ النَّاسَ مَحْبُوبَانِ.','اللَّذَانِ',['اللَّتَانِ','اللَّذَانِ','الَّذِي']],
+[2,'الصَّدِيقَتَانِ ___ تُسَاعِدَانِ النَّاسَ مَحْبُوبَتَانِ.','اللَّتَانِ',['اللَّاتِي','اللَّذَانِ','اللَّتَانِ']],
+[2,'اللَّاعِبُونَ ___ يَتَدَرَّبُونَ كُلَّ يَوْمٍ أَقْوِيَاءُ.','الَّذِينَ',['الَّذِينَ','اللَّذَانِ','الَّتِي']],
+[2,'اللَّاعِبَاتُ ___ يَتَدَرَّبْنَ كُلَّ يَوْمٍ قَوِيَّاتٌ.','اللَّاتِي',['اللَّتَانِ','اللَّاتِي','الَّذِينَ']],
+[2,'الْكِتَابَانِ ___ عَلَى الرَّفِّ مُفِيدَانِ.','اللَّذَانِ',['اللَّتَانِ','الَّذِينَ','اللَّذَانِ']],
+[2,'الْقِصَّتَانِ ___ قَرَأْتُهُمَا مُمْتِعَتَانِ.','اللَّتَانِ',['اللَّتَانِ','اللَّذَانِ','الَّتِي']],
+[2,'الْمُهَنْدِسُونَ ___ يَبْنُونَ الْجِسْرَ مَاهِرُونَ.','الَّذِينَ',['الَّذِي','الَّذِينَ','اللَّاتِي']],
+[2,'الطَّبِيبَاتُ ___ يُعَالِجْنَ الْمَرْضَى رَحِيمَاتٌ.','اللَّوَاتِي',['اللَّتَانِ','الَّذِينَ','اللَّوَاتِي']],
+[2,'أَخَوَايَ هُمَا ___ فَازَا فِي الْمُسَابَقَةِ.','اللَّذَانِ',['اللَّذَانِ','الَّذِينَ','اللَّتَانِ']],
+[2,'أُخْتَايَ هُمَا ___ فَازَتَا فِي الْمُسَابَقَةِ.','اللَّتَانِ',['اللَّاتِي','اللَّتَانِ','اللَّذَانِ']],
+[3,'أُحِبُّ ___ يَجْتَهِدُ فِي دُرُوسِهِ.','مَنْ',['مَنْ','مَا','اللَّاتِي']],
+[3,'اشْتَرَيْتُ ___ أَحْتَاجُهُ مِنَ السُّوقِ.','مَا',['مَنْ','الَّذِينَ','مَا']],
+[3,'سَاعِدْ ___ يَحْتَاجُ إِلَى الْمُسَاعَدَةِ.','مَنْ',['مَا','مَنْ','اللَّتَانِ']],
+[3,'قَرَأْتُ ___ كَتَبْتَهُ فِي دَفْتَرِكَ.','مَا',['مَا','مَنْ','اللَّذَانِ']],
+[3,'الْكُتُبُ ___ عَلَى الرَّفِّ مُفِيدَةٌ.','الَّتِي',['الَّذِينَ','الَّتِي','اللَّاتِي']],
+[3,'الْأَشْجَارُ ___ فِي الْحَدِيقَةِ خَضْرَاءُ.','الَّتِي',['الَّتِي','اللَّوَاتِي','الَّذِي']],
+[3,'الْأَقْلَامُ ___ فِي الْمِقْلَمَةِ مُلَوَّنَةٌ.','الَّتِي',['اللَّاتِي','الَّذِينَ','الَّتِي']],
+[3,'النُّجُومُ ___ فِي السَّمَاءِ لَامِعَةٌ.','الَّتِي',['الَّذِي','الَّتِي','اللَّتَانِ']],
+[3,'رَأَيْتُ الْوَلَدَيْنِ ___ يَلْعَبَانِ فِي الْمَلْعَبِ.','اللَّذَيْنِ',['اللَّذَانِ','اللَّذَيْنِ','الَّذِينَ']],
+[3,'مَرَرْتُ بِالْبِنْتَيْنِ ___ تَقْرَآنِ فِي الْمَكْتَبَةِ.','اللَّتَيْنِ',['اللَّتَانِ','اللَّاتِي','اللَّتَيْنِ']],
+[3,'سَلَّمْتُ عَلَى الْمُعَلِّمَيْنِ ___ يُدَرِّسَانِنَا.','اللَّذَيْنِ',['اللَّذَيْنِ','اللَّذَانِ','اللَّتَيْنِ']],
+[3,'شَاهَدْتُ الطَّالِبَتَيْنِ ___ تَفُوزَانِ فِي الْمُسَابَقَةِ.','اللَّتَيْنِ',['اللَّتَانِ','اللَّتَيْنِ','اللَّوَاتِي']],
+[3,'هَذَا هُوَ ___ فَازَ بِالْجَائِزَةِ.','الَّذِي',['الَّتِي','اللَّاتِي','الَّذِي']],
+[3,'أَكْرِمْ ___ يَزُورُكَ.','مَنْ',['مَنْ','مَا','الَّتِي']],
+[3,'تَعَلَّمْ ___ يَنْفَعُكَ.','مَا',['الَّذِينَ','مَنْ','مَا']],
+[3,'الْبَيْتُ ___ نَسْكُنُ فِيهِ وَاسِعٌ.','الَّذِي',['الَّذِي','الَّتِي','مَنْ']],
+[3,'الْمَدْرَسَةُ ___ نَتَعَلَّمُ فِيهَا جَمِيلَةٌ.','الَّتِي',['اللَّاتِي','الَّذِي','الَّتِي']],
+[3,'الْأَوْلَادُ ___ يُحَافِظُونَ عَلَى نَظَافَةِ مَدْرَسَتِهِمْ مَحْبُوبُونَ.','الَّذِينَ',['اللَّذَانِ','الَّذِينَ','اللَّاتِي']]
+];
+const WORD_CHAR={'الَّذِي':'boy','الَّتِي':'girl','اللَّذَانِ':'boys2','اللَّذَيْنِ':'boys2','اللَّتَانِ':'girls2','اللَّتَيْنِ':'girls2','الَّذِينَ':'boys','اللَّاتِي':'girls','اللَّوَاتِي':'girls','مَنْ':'person','مَا':'things'};
+const LEVEL_NAME={1:'المستوى الأول: المفرد',2:'المستوى الثاني: المثنى والجمع',3:'المستوى الثالث: تحدّي الأبطال'};
+const LEVEL_EN={1:'Level 1: Singular',2:'Level 2: Dual and plural',3:'Level 3: Heroes\' challenge'};
+const LESSON_EN=[
+ {tag:'singular masculine',desc:'Used for one masculine noun, whether it is a person or a thing.',note:'Spelling tip: الذي is written with one lam.'},
+ {tag:'singular feminine',desc:'Used for one feminine noun, and also for the plural of non-person things.',note:'Spelling tip: التي is written with one lam. The plural of a non-person thing takes the feminine singular form.'},
+ {tag:'dual masculine',desc:'Used for two masculine nouns in the nominative case.',note:'In the accusative and genitive we say اللذين. It is written with two lams.'},
+ {tag:'dual feminine',desc:'Used for two feminine nouns in the nominative case.',note:'In the accusative and genitive we say اللتين. It is written with two lams.'},
+ {tag:'plural masculine',desc:'Used for the plural of people (masculine).',note:'الذين stays the same in all three cases, and is written with one lam like الذي.'},
+ {tag:'plural feminine',desc:'Used for the plural of people (feminine). Both اللاتي and اللواتي are correct.',note:'Both are written with two lams.'},
+ {tag:'for people',desc:'Used for people, and works for one, two or many, masculine or feminine.',note:'Here من is a relative pronoun meaning الذي. It is not a question word.'},
+ {tag:'for things',desc:'Mostly used for things, such as a book, fruit or a ball, and works for one, two or many.',note:'Here ما is a relative pronoun meaning الذي. It is not a negation or a question word.'}
+];
+function lessonText(i,k){return EN?LESSON_EN[i][k]:LESSON[i][k]}
+const imgsHtml=k=>{const a=IMGS[k];return `<div class="imgs n${a.length}">`+a.map((f,i)=>`<img src="assets/${f}" alt="" style="animation-delay:${i*.35}s">`).join('')+'</div>'};
+const cardsEl=document.getElementById('cards');
+LESSON.forEach((c,i)=>{const d=document.createElement('div');d.className='card';d.style.animationDelay=(i*.08)+'s';
+ d.innerHTML=`${imgsHtml(c.char)}${c.char==='things'?'<div class="thingsCap">كتابٌ • فاكهةٌ • كرةٌ</div>':''}<div class="word">${c.w}</div><span class="tag">${lessonText(i,'tag')}</span><div class="ex">${c.ex}</div>`;
+ d.onclick=()=>openSheet(i);cardsEl.appendChild(d);});
+function openSheet(i){const c=LESSON[i];
+ document.getElementById('sheetImgs').outerHTML=imgsHtml(c.char).replace('class="imgs','id="sheetImgs" class="imgs');
+ document.getElementById('sheetWord').textContent=c.w;
+ document.getElementById('sheetTag').textContent=lessonText(i,'tag');
+ document.getElementById('sheetDesc').textContent=lessonText(i,'desc');
+ document.getElementById('sheetEx').innerHTML=c.examples;
+ document.getElementById('sheetNote').textContent=lessonText(i,'note');
+ document.getElementById('sheet').classList.add('on');tone(660,.12,'sine',.05);}
+function closeSheet(){document.getElementById('sheet').classList.remove('on')}
+function show(name){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));
+ document.getElementById('scr-'+name).classList.add('on');window.scrollTo(0,0);}
+if(EN){
+ document.documentElement.lang='en';document.documentElement.dir='ltr';
+ document.title='Relative Pronouns — Lughati';
+ var _st=document.createElement('style');
+ _st.textContent='html[lang="en"] h1{font-size:30px;line-height:1.3}'
+  +'html[lang="en"] .sub{font-size:17px;line-height:1.6;word-spacing:0}'
+  +'html[lang="en"] .btn{font-size:22px;line-height:1.3;padding:14px 16px}'
+  +'html[lang="en"] #scr-lesson h1{font-size:26px}'
+  +'html[lang="en"] .card .tag{font-size:13px}'
+  +'html[lang="en"] .card .ex{direction:rtl}';
+ document.head.appendChild(_st);
+ var st=document.getElementById('scr-start');
+ st.querySelector('h1').textContent='Relative Pronouns';
+ st.querySelector('.sub').innerHTML='Meet the relative pronouns <span dir="rtl">الذي</span> and <span dir="rtl">التي</span> and their friends<br>with the heroes of «Lughati» in the magic library!';
+ var b=st.querySelectorAll('.btn');b[0].textContent='Start the lesson';b[1].textContent='Play now';
+ var ls=document.getElementById('scr-lesson');
+ ls.querySelector('.back').textContent='‹ Back';
+ ls.querySelector('h1').textContent='Learn the relative pronouns';
+ ls.querySelector('.sub').textContent='Tap each card to read the explanation and examples';
+ ls.querySelector('.btn').textContent='Play now';
+ document.querySelector('#scr-game .sub').textContent='Choose the right relative pronoun:';
+ var w=document.getElementById('scr-win');
+ var wb=w.querySelectorAll('.btn');wb[0].textContent='Play again';wb[1].textContent='Review the lesson';
+ var sh=document.querySelector('#sheet .btn');if(sh)sh.textContent='Got it!';
+ var heroImgs=document.querySelectorAll('img.heroes');heroImgs.forEach(function(im){im.alt='Lughati heroes'});
+}
+let AC=null;
+function tone(f,d=.16,type='sine',v=.08,delay=0){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();
+ const t=AC.currentTime+delay,o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;
+ g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+ o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d+.02);}catch(e){}}
+const sndGood=()=>{[523,659,784].forEach((f,i)=>tone(f,.22,'sine',.08,i*.1))};
+const sndBad=()=>tone(196,.3,'triangle',.07);
+const sndWin=()=>{[523,659,784,1047].forEach((f,i)=>tone(f,.32,'sine',.09,i*.15))};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let run=[],idx=0,stars=0,hearts=3,locked=false;
+function startGame(){ /* 15 per run: 5 from each level, no repeats from the 48 bank */
+ run=[1,2,3].flatMap(l=>shuffle(Q.filter(q=>q[0]===l)).slice(0,5));
+ idx=0;stars=0;hearts=3;show('game');renderQ();}
+function hud(){document.getElementById('hearts').innerHTML=[1,2,3].map(i=>i<=hearts?'♥':'<span class="off">♥</span>').join('');
+ document.getElementById('starsHud').textContent='★ '+stars;
+ document.getElementById('qnum').textContent=(idx+1)+' / '+run.length;
+ document.getElementById('bar').style.width=(idx/run.length*100)+'%';}
+function renderQ(){locked=false;const[lvl,sent,correct,opts]=run[idx];hud();
+ document.getElementById('levelTag').textContent=EN?LEVEL_EN[lvl]:LEVEL_NAME[lvl];
+ document.getElementById('sentence').innerHTML=sent.replace('___','<span class="blank" id="blank">؟</span>');
+ const fb=document.getElementById('feedback');fb.textContent='';fb.className='';
+ const box=document.getElementById('opts');box.innerHTML='';
+ shuffle(opts).forEach((w,i)=>{const b=document.createElement('button');b.className='opt';b.style.animationDelay=(i*.09)+'s';
+  b.innerHTML=`${imgsHtml(WORD_CHAR[w])}<div class="word">${w}</div>`;
+  b.onclick=()=>answer(b,w,correct);box.appendChild(b);});}
+function answer(btn,w,correct){if(locked)return;const fb=document.getElementById('feedback');
+ if(w===correct){locked=true;stars++;btn.classList.add('correct');sndGood();
+  const bl=document.getElementById('blank');bl.textContent=w;bl.classList.add('filled');
+  fb.textContent=T('أحسنتَ!','Well done!');fb.className='good';hud();
+  document.querySelectorAll('.opt').forEach(o=>o.disabled=true);
+  if(!window.__demo)setTimeout(()=>{idx++;idx<run.length?renderQ():win(true)},1350);
+ }else{hearts--;btn.classList.add('wrong');btn.disabled=true;sndBad();
+  fb.textContent=T('خطأ!','Wrong!');fb.className='bad';hud();
+  if(hearts<=0&&!window.__demo){locked=true;setTimeout(()=>win(false),1100);}}}
+function win(won){show('win');
+ document.getElementById('winTitle').textContent=won?T('أحسنتَ يا بطلُ!','Well done, hero!'):T('محاولةٌ جميلةٌ!','Nice try!');
+ const n=Math.min(5,Math.round(stars/3));
+ document.getElementById('winStars').innerHTML=[1,2,3,4,5].map(i=>`<span style="animation-delay:${i*.18}s">${i<=n?'★':'☆'}</span>`).join('');
+ document.getElementById('winText').innerHTML=EN
+  ?(`You collected <b>${stars}</b> stars in <b>${run.length}</b> questions.<br>`+(won?'You know the relative pronouns well now!':'Review the lesson, then play again. You will win!'))
+  :(`جمعتَ <b>${stars}</b> من النجومِ في <b>${run.length}</b> سؤالًا.<br>`+(won?'أنتَ الآنَ تعرفُ الأسماءَ الموصولةَ جيدًا!':'راجِعِ الدرسَ ثم العبْ من جديدٍ، وستفوزُ حتمًا!'));
+ if(won){sndWin();sparkles();}}
+function sparkles(){const scr=document.getElementById('scr-win');
+ for(let i=0;i<8;i++){const s=document.createElement('span');s.className='sparkle';s.textContent='★';
+  s.style.right=(4+Math.random()*90)+'%';s.style.top=(17+Math.random()*26)+'%';
+  s.style.animationDelay=(Math.random()*1.4)+'s';scr.appendChild(s);setTimeout(()=>s.remove(),6000);}}
+/* demo states for screenshots: ?demo=start|lesson|sheet|game|correct|wrong|win */
+(function(){const d=new URLSearchParams(location.search).get('demo');if(!d)return;window.__demo=d;
+ if(d==='lesson')show('lesson');
+ if(d==='sheet'){show('lesson');openSheet(1);}
+ if(d==='sheet-ma'){show('lesson');openSheet(7);}
+ if(d==='game'||d==='correct'||d==='wrong'){startGame();
+  if(d!=='game'){const correct=run[idx][2];
+   const btns=[...document.querySelectorAll('.opt')];
+   const target=d==='correct'?btns.find(b=>b.querySelector('.word').textContent===correct)
+                             :btns.find(b=>b.querySelector('.word').textContent!==correct);
+   answer(target,target.querySelector('.word').textContent,correct);}}
+ if(d==='win'){run=[1,2,3].flatMap(l=>Q.filter(q=>q[0]===l).slice(0,5));stars=14;win(true);}
+})();
+</script></body></html>

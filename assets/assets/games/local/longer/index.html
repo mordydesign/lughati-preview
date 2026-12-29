@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#123A63">
+<title>أيهما أطول صوتاً؟ — لغتي</title>
+<link rel="icon" href="assets/img/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-name">لغتي</span>
+      <span class="brand-dot"></span>
+    </div>
+    <button class="next-btn" id="nextBtn" type="button">صوت جديد</button>
+  </header>
+
+  <main class="panel" id="panel">
+    <div class="head">
+      <p class="counter" id="counter"></p>
+      <p class="explain" id="explain"></p>
+    </div>
+
+    <div class="lanes" id="lanes">
+      <div class="lane" data-lane="0">
+        <button class="option" type="button">
+          <span class="glyph"></span>
+          <span class="tag"></span>
+          <span class="ex"></span>
+        </button>
+        <div class="track">
+          <span class="sign"></span>
+          <div class="road">
+            <span class="flag"><span class="pole"></span><span class="pennant"></span></span>
+            <div class="car"><img src="assets/img/car.png" alt=""></div>
+          </div>
+        </div>
+      </div>
+      <div class="lane" data-lane="1">
+        <button class="option" type="button">
+          <span class="glyph"></span>
+          <span class="tag"></span>
+          <span class="ex"></span>
+        </button>
+        <div class="track">
+          <span class="sign"></span>
+          <div class="road">
+            <span class="flag"><span class="pole"></span><span class="pennant"></span></span>
+            <div class="car"><img src="assets/img/car.png" alt=""></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="hint" id="hint">اضغط على البطاقة لتسمع الصوت</p>
+
+    <div class="navrow">
+      <button class="go-btn" id="goBtn" type="button">التالي<span class="arrow" aria-hidden="true">←</span></button>
+    </div>
+  </main>
+
+  <div class="hero" aria-hidden="true">
+    <img src="assets/img/boy_standing.png" alt="">
+  </div>
+</div>
+
+<div class="overlay hidden" id="endScreen">
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="sheet end">
+    <h2 class="sheet-title big">أَحْسَنْتُمْ!</h2>
+    <p class="sheet-text" id="endText"></p>
+    <div class="sheet-hero"><img src="assets/img/boy_celebrating.png" alt=""></div>
+    <button class="big-btn" id="againBtn" type="button">من جديد</button>
+  </div>
+</div>
+
+<div class="overlay" id="startScreen">
+  <div class="sheet">
+    <h2 class="sheet-title">أيُّهما أطولُ صوتاً؟</h2>
+    <p class="sheet-text">اضغط على أي بطاقة تسمع صوتها، وشاهد العربية تمشي على طريقها. كلما طال الصوت مشيت العربية مسافة أطول.</p>
+    <div class="sheet-hero"><img src="assets/img/boy_pointing.png" alt=""></div>
+    <button class="big-btn" id="startBtn" type="button">ابدأ اللعب</button>
+    <p class="sheet-note">٩ أصوات</p>
+  </div>
+</div>
+
+<script src="game.js"></script>
+<!-- i18n -->
+<script>
+/* ===== طبقة لغة الواجهة — لغتي (٢٩ ديسمبر ٢٠٢٦) =====
+   الطفل العربي: كل حاجة زي ما هي بالحرف.
+   الطفل الأعجمي: الواجهة إنجليزي، والحروف والكلمات اللي بيتعلمها بس هي اللي تفضل عربي.
+   الترتيب: ?lang=en ← localStorage['learner_non_arabic'] ← لغة الجهاز ← عربي. */
+(function(){
+ var AD='٠١٢٣٤٥٦٧٨٩';
+ function pick(){
+  try{var q=new URLSearchParams(location.search).get('lang');if(q)return /^en/i.test(q)?'en':'ar';}catch(e){}
+  try{var v=localStorage.getItem('learner_non_arabic');
+   if(v!==null){v=String(v).toLowerCase().trim();
+    if(v==='true'||v==='1'||v==='yes'||v==='on')return 'en';
+    if(v==='false'||v==='0'||v==='no')return 'ar';}}catch(e){}
+  try{var l=(navigator.language||'').toLowerCase();if(l&&l.slice(0,2)!=='ar')return 'en';}catch(e){}
+  return 'ar';
+ }
+ var L=pick();window.__LANG=L;
+ if(L!=='en')return;
+ document.documentElement.lang='en';document.documentElement.dir='ltr';
+ var DICT={
+"أيهما أطول صوتاً؟ — لغتي": "Which sound is longer? — Lughati",
+"أيُّهما أطولُ صوتاً؟": "Which sound is longer?",
+"اضغط على أي بطاقة تسمع صوتها، وشاهد العربية تمشي على طريقها. كلما طال الصوت مشيت العربية مسافة أطول.": "Tap any card to hear its sound and watch the car drive along its road. The longer the sound, the further the car goes.",
+"ابدأ اللعب": "Play",
+"صوت جديد": "New sound",
+"التالي": "Next",
+"من جديد": "Play again",
+"٩ أصوات": "9 sounds",
+"اضغط على البطاقة لتسمع الصوت": "Tap a card to hear the sound",
+"طريق طويل": "Long way",
+"طريق قصير": "Short way",
+"اضغط على البطاقة الصح": "Tap the right card",
+"لَمْ تَسِرِ السَّيَّارَةُ، حَاوِلْ مَرَّةً أُخْرَى": "The car did not move. Try again!",
+"أَحْسَنْتُمْ!": "Great job!",
+"أَيُّ الطَّرِيقَيْنِ فِيهِ مَدٌّ بِالْأَلِفِ؟": "Which way has the long alif sound?",
+"أَيُّ الطَّرِيقَيْنِ فِيهِ مَدٌّ بِالْوَاوِ؟": "Which way has the long waw sound?",
+"أَيُّ الطَّرِيقَيْنِ فِيهِ مَدٌّ بِالْيَاءِ؟": "Which way has the long yaa sound?",
+"لغتي": "Lughati",
+"فتحة": "فَتْحَة (fatha)",
+"ضمة": "ضَمَّة (damma)",
+"كسرة": "كَسْرَة (kasra)",
+"مدّ بالألف": "مَدّ بِالأَلِف (madd alif)",
+"مدّ بالواو": "مَدّ بِالواو (madd waw)",
+"مدّ بالياء": "مَدّ بِالياء (madd yaa)",
+"الْفَتْحَة": "الفَتْحَة (fatha)",
+"الضَّمَّة": "الضَّمَّة (damma)",
+"الْكَسْرَة": "الكَسْرَة (kasra)",
+"بِالْأَلِف": "madd with alif",
+"بِالْوَاو": "madd with waw",
+"بِالْيَاء": "madd with yaa"
+}, RULES=[
+[/^(.+?): (.+?) صَوْتُهَا قَصِير، وَالْمَدّ (.+?): (.+?) صَوْتُهَا طَوِيل\.$/, function(m){return tr(m[1])+': '+m[2]+' is a short sound. '+tr(m[3])+': '+m[4]+' is a long sound.'}],
+[/^الجَوْلَة ([\d٠-٩]+) مِنْ ([\d٠-٩]+)$/, function(m){return 'Round '+num(m[1])+' of '+num(m[2])}],
+[/^السُّؤَال ([\d٠-٩]+) مِنْ ([\d٠-٩]+)$/, function(m){return 'Question '+num(m[1])+' of '+num(m[2])}],
+[/^نَتِيجَتُكَ: ([\d٠-٩]+) مِنْ ([\d٠-٩]+)$/, function(m){return 'Your score: '+num(m[1])+' of '+num(m[2])}],
+[/^بطاقة (.+)$/, function(m){return 'card '+m[1]}],
+[/^([\d٠-٩]+)$/, function(m){return num(m[1])}]
+], CONTENT={}, FIXES=null;
+ window.__i18n={lang:L,tr:function(x){return tr(x)},dict:DICT,walk:function(e){walk(e)},start:start};
+ function num(s){return String(s).replace(/[٠-٩]/g,function(c){return String(AD.indexOf(c))})}
+ function _tr(s){
+  var t=s.trim();if(!t)return s;
+  if(CONTENT&&CONTENT[t])return s;
+  var h=DICT[t];if(h!==undefined)return h;
+  for(var i=0;i<RULES.length;i++){var m=t.match(RULES[i][0]);if(m)return RULES[i][1].call(null,m)}
+  /* جملة مركّبة: «أ — ب — ج» أو «أ • ب» — نترجم كل جزء لوحده */
+  var seps=[' — ',' • ',' · ','، '];
+  for(var k=0;k<seps.length;k++){
+   if(t.indexOf(seps[k])<0)continue;
+   var parts=t.split(seps[k]),ch=false,outp=[];
+   for(var q=0;q<parts.length;q++){var one=parts[q].trim();var o2=_tr(one);if(o2!==one)ch=true;outp.push(o2)}
+   if(ch)return outp.join(seps[k]);
+  }
+  return s;
+ }
+ /* عزل اتجاهي: الحرف العربي داخل جملة إنجليزي بيلخبط ترتيب الأرقام والعلامات.
+    بنحط LRM بعد كل مقطع عربي في نص مختلط، فيثبت اتجاه الجملة لاتيني. */
+ function bidi(s){
+  if(typeof s!=='string')return s;
+  if(!/[\u0600-\u06FF]/.test(s)||!/[A-Za-z]/.test(s))return s;
+  s=String(s).replace(/\u200E/g,'');
+  return s.replace(/([\u0600-\u06FF]+)/g,'$1\u200E');
+ }
+ function tr(s){return bidi(_tr(String(s).replace(/\u200E/g,'')))}
+ var mine=new WeakMap();
+ function fixText(n){
+  if(n.nodeType!==3)return;
+  var cur=n.nodeValue;if(!cur||!cur.trim())return;
+  if(mine.get(n)===cur)return;
+  var lead=(cur.match(/^\s*/)||[''])[0], trail=(cur.match(/\s*$/)||[''])[0];
+  var out=lead+tr(cur)+trail;
+  if(out!==cur){mine.set(n,out);n.nodeValue=out;}
+ }
+ function fixAttr(e){
+  if(!e.getAttribute)return;
+  for(var i=0;i<ATTRS.length;i++){var a=ATTRS[i],v=e.getAttribute(a);
+   if(!v||!v.trim())continue;var o=tr(v);if(o!==v)e.setAttribute(a,o);}
+ }
+ var ATTRS=['aria-label','title','placeholder','alt'];
+ function walk(root){
+  if(!root)return;
+  if(root.nodeType===3){fixText(root);return}
+  if(root.nodeType!==1)return;
+  if(root.nodeName==='SCRIPT'||root.nodeName==='STYLE')return;
+  fixAttr(root);
+  var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,{
+   acceptNode:function(n){return (n.nodeName==='SCRIPT'||n.nodeName==='STYLE')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}
+  });
+  var n;while((n=tw.nextNode())){if(n.nodeType===3)fixText(n);else fixAttr(n);}
+ }
+ function start(){
+  if(!document.body)return;
+  walk(document.body);
+  document.title=tr(document.title);
+  try{FIXES&&FIXES()}catch(e){}
+  new MutationObserver(function(ms){
+   for(var i=0;i<ms.length;i++){var m=ms[i];
+    if(m.type==='characterData'){fixText(m.target);continue}
+    if(m.type==='attributes'){fixAttr(m.target);continue}
+    for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];
+     if(a.nodeType===3)fixText(a);else if(a.nodeType===1)walk(a);}
+   }
+  }).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','alt','placeholder']});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+
+<!-- /i18n -->
+</body>
+</html>

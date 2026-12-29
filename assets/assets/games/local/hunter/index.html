@@ -1,0 +1,1060 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>صيّاد الحروف المطوّر</title><link rel="icon" href="assets/gear-shield.webp">
+<style>
+@font-face{font-family:Cairo;src:url(assets/cairo-600.ttf);font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;background:#14092a;color:#fff;min-height:100dvh;display:flex;justify-content:center}
+#app{width:min(480px,100vw);height:100dvh;max-height:960px;position:relative;overflow:hidden;background:#241047 url(assets/bg-stage1.webp) center/cover no-repeat;margin:auto}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;padding:10px;z-index:5;overflow-y:auto}
+.screen.on{display:flex}
+.panel{background:rgba(26,14,48,.93);border:1px solid rgba(242,201,76,.45);border-radius:16px;padding:12px;color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+h1{font-size:32px;margin:2px 0 6px;color:#fff}
+h2{margin:6px 0}
+.sub{font-size:15px;text-align:center;line-height:1.65;color:#f3ecff}
+.small{font-size:13px;color:#ffe9a8;line-height:1.6}
+.btn{font-family:inherit;font-size:15px;font-weight:700;border:1px solid rgba(242,201,76,.55);background:#3a1c6e;color:#fff;border-radius:12px;padding:5px 12px;cursor:pointer;min-height:38px}
+.btn:active{transform:scale(.97)}
+.btn.gold{background:#f2c94c;color:#2a1454;border-color:#f2c94c}
+.btn:disabled{background:#241047;color:#cfc4f0;border-color:rgba(207,196,240,.4);cursor:not-allowed}
+.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.row .btn{font-size:15px}
+/* home opening: bright forest + royal list */
+#home{padding:0;overflow-y:auto;overflow-x:hidden;background:#0a3d28 url(assets/bg-stage1.webp) center 16%/cover no-repeat}
+#home::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,34,21,.58) 0%,rgba(3,34,21,.3) 27%,rgba(3,34,21,0) 47%);pointer-events:none}
+#home>*{position:relative;z-index:1}
+.homeTop{width:100%;display:flex;justify-content:space-between;align-items:center;padding:12px 16px 0}
+.creamPill{display:inline-flex;align-items:center;gap:7px;background:#fff6e3;color:#0b4d33;border:2px solid #f2c94c;border-radius:999px;font-family:inherit;font-size:16px;font-weight:800;padding:6px 16px;min-height:44px;box-shadow:0 3px 10px rgba(3,34,21,.4)}
+button.creamPill{cursor:pointer}
+button.creamPill:active{transform:scale(.97)}
+.creamPill svg{width:20px;height:20px;flex:none}
+.gemsPill{min-width:108px;justify-content:center}
+.homeTitle{margin:8px 0 0;font-size:52px;line-height:1.28;font-weight:800;color:#fff;text-align:center;text-shadow:0 3px 14px rgba(3,34,21,.75),0 1px 3px rgba(3,34,21,.9)}
+.homeSub{font-size:19px;font-weight:700;color:#fff6e3;text-align:center;text-shadow:0 2px 10px rgba(3,34,21,.85),0 1px 3px rgba(3,34,21,.95)}
+.homeHeroes{flex:1;min-height:150px;width:100%;display:flex;align-items:flex-end;justify-content:center;padding:4px 8px 0}
+.heroBtn{background:none;border:none;padding:0;cursor:pointer;height:100%;max-height:332px;display:flex;align-items:flex-end;position:relative}
+.heroBtn img{height:100%;width:auto;max-width:58vw;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(3,34,21,.45))}
+.heroBtn+.heroBtn{margin-right:-28px;z-index:2}
+.heroBtn:active img{transform:scale(.98)}
+.genderToggle{display:flex;background:#fff6e3;border:2px solid #f2c94c;border-radius:999px;padding:4px;margin:10px 0 12px;width:min(332px,84vw);box-shadow:0 4px 14px rgba(3,34,21,.4)}
+.genderToggle button{flex:1;font-family:inherit;font-size:19px;font-weight:800;border:none;background:transparent;color:#0b4d33;border-radius:999px;min-height:45px;cursor:pointer}
+.genderToggle button.sel{background:#0b5a3c;color:#fff;box-shadow:inset 0 0 0 2px rgba(242,201,76,.65)}
+.royalPanel{width:100%;background:linear-gradient(180deg,#07402f,#053325);border-top:2.5px solid #f2c94c;border-radius:28px 28px 0 0;padding:13px 16px calc(11px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px),44px));box-shadow:0 -8px 24px rgba(3,34,21,.45)}
+.royalHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+.royalHead b{font-size:21px;color:#fff}
+.stagesPill{background:#f2c94c;color:#06382a;font-size:14.5px;font-weight:800;border-radius:999px;padding:3px 13px}
+#stageList{display:flex;flex-direction:column;gap:7px}
+.stageRow{display:flex;align-items:center;gap:11px;width:100%;font-family:inherit;text-align:right;border-radius:999px;padding:5px 13px 5px 9px;min-height:51px;cursor:pointer;background:#0a4a36;border:1.5px solid rgba(255,246,227,.75);color:#fff6e3}
+.stageRow .num{width:38px;height:38px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;border:2px solid}
+.num.n1{background:#0b6b34;color:#fff;border-color:#f2c94c}
+.num.n2{background:#fff6e3;color:#0b4d33;border-color:#f2c94c}
+.num.n3{background:#fff6e3;color:#6d28a8;border-color:#6d28a8}
+.num.n4{background:#fff6e3;color:#8a1538;border-color:#8a1538}
+.stageRow .sName{font-size:18.5px;font-weight:800;flex:1;line-height:1.35}
+.stageRow .sStatus{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:700;color:#fff6e3;padding-left:6px}
+.stageRow .sStatus svg{width:17px;height:17px;flex:none}
+.stageRow.open{background:#fff6e3;border:2px solid #f2c94c;color:#0b4d33;box-shadow:0 3px 12px rgba(0,0,0,.28)}
+.stageRow .playPill{background:#f2c94c;color:#06382a;font-size:15.5px;font-weight:800;border-radius:999px;padding:4px 14px;display:inline-flex;gap:5px;align-items:center;white-space:nowrap}
+.stageRow .starsRow{font-size:20px;letter-spacing:2px;color:#8a5a00;padding-left:6px;white-space:nowrap}
+.stageRow .starsRow .off{color:#6b5b3e}
+.stageRow .doneLbl{font-size:15px;font-weight:800;color:#0b4d33;padding-left:6px;white-space:nowrap}
+.stageRow.locked{cursor:not-allowed}
+.stageRow:active{transform:scale(.985)}
+.challengeRow{display:flex;gap:10px;margin-top:11px}
+.chBtn{flex:1;font-family:inherit;border-radius:999px;min-height:55px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:5px 8px;border:2px solid #f2c94c}
+.chBtn:active{transform:scale(.97)}
+.chBtn .chMain{display:inline-flex;align-items:center;gap:7px;font-size:18px;font-weight:800;line-height:1.3}
+.chBtn svg{width:20px;height:20px;flex:none}
+.chBtn .chSub{font-size:11.5px;font-weight:700;line-height:1.35}
+.chBtn.gold{background:#f2c94c;color:#06382a}
+.chBtn.cream{background:#fff6e3;color:#0b4d33}
+/* game */
+#hud{position:relative;width:100%;display:flex;gap:4px;align-items:center;justify-content:space-between;z-index:6;flex-wrap:nowrap}
+.pill{background:rgba(26,14,48,.93);border:1px solid rgba(242,201,76,.45);color:#fff;border-radius:999px;padding:2px 8px;font-size:13px;font-weight:700;white-space:nowrap}
+.pill.urgent{background:#8f1220;border-color:#fff}
+.iconbtn{width:32px;height:32px;border-radius:50%;font-size:15px;padding:0;flex:none;min-height:32px}
+#target{position:relative;margin-top:6px;display:flex;align-items:center;justify-content:center;gap:9px;z-index:6;width:100%;padding:8px 10px}
+#target img{width:52px;height:52px;object-fit:contain;background:rgba(255,255,255,.95);border:1.5px solid rgba(242,201,76,.6);border-radius:12px;flex:none}
+#target .word{font-size:23px;font-weight:800;line-height:1.35}
+#target .word.long{font-size:19px;line-height:1.55}
+#target .ask{font-size:13px;color:#ffe9a8;line-height:1.4}
+#slots{display:flex;gap:6px 12px;margin-top:4px;flex-wrap:wrap;align-items:center}
+.wgroup{display:flex;gap:3px;align-items:center}
+.punct{font-size:20px;font-weight:800;color:#ffe9a8}
+.slot{min-width:29px;height:33px;padding:0 3px;border-radius:9px;background:#241047;border:1.5px dashed rgba(207,196,240,.65);color:#fff;font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center}
+#slots.sm .slot{min-width:25px;height:30px;font-size:17px;border-radius:8px}
+#slots.xs .slot{min-width:22px;height:27px;font-size:15px;border-radius:7px}
+.slot.filled{background:#0b6b34;border:1.5px solid #fff}
+.slot.next{border:2px solid #f2c94c;background:#3a1c6e}
+.slot.blank{background:#8f1220;border:2px solid #fff}
+#progress{width:100%;height:6px;background:rgba(26,14,48,.85);border-radius:99px;margin-top:6px;overflow:hidden;z-index:6;flex:none;position:relative}
+#bar{height:100%;width:0;background:#f2c94c;transition:width .3s}
+#field{position:absolute;inset:0;top:0;overflow:hidden;z-index:3;touch-action:none;cursor:grab;contain:layout paint}
+.tile{position:absolute;top:0;left:0;z-index:5;width:44px;height:44px;border-radius:13px;background:#2a1454;border:1.5px solid rgba(242,201,76,.75);color:#fff;font-size:24px;font-weight:800;display:flex;align-items:center;justify-content:center;cursor:pointer;user-select:none;touch-action:none;will-change:transform;contain:layout paint}
+.tile.good{background:#0b6b34;border-color:#fff}
+.tile.bad{background:#8f1220;border-color:#fff}
+.tile.golden{background:#f2c94c;border-color:#fff;color:#2a1454}
+.tile.bomb{background:#171717;border-color:#ff7a7a;font-size:22px}
+.tile.heart{background:#8f1220;border-color:#fff;font-size:22px}
+@keyframes shake{25%{transform:translateX(5px)}75%{transform:translateX(-5px)}}
+#heroWrap{position:absolute;top:0;left:0;height:132px;z-index:4;pointer-events:none;will-change:transform;transform:translate3d(0,0,0)}
+#hero{height:100%;display:block;position:relative;z-index:1}
+.heroStage{position:relative;display:inline-block;line-height:0}
+.heroStage>img.base{position:relative;z-index:1}
+.gear{position:absolute;pointer-events:none;display:none}
+/* worn gear anchored to the hero's body: sword fist covers the open palm,
+   shield covers the forearm, armor sits on the chest — king and princess */
+.g-cape{width:138%;left:-19%;top:25%;z-index:0}
+.g-armor{width:35%;left:32.5%;top:28%;z-index:2}
+.g-belt{width:40%;left:30%;top:50%;z-index:3}
+.g-boots{width:54%;left:21.5%;bottom:-4%;z-index:3}
+.g-helmet{width:26%;left:37%;top:-13%;z-index:4}
+.g-shield{width:40%;left:64%;top:30%;z-index:5}
+.g-sword{width:48%;left:-8.5%;top:13%;z-index:6}
+.girl .g-helmet{width:24%;left:38%;top:-12%}
+.girl .g-armor{width:33%;left:33.5%;top:27%}
+.girl .g-belt{width:38%;left:31%;top:49%}
+.girl .g-boots{width:48%;left:25%;bottom:-4%}
+.girl .g-shield{width:38%;left:65%;top:36%}
+.girl .g-sword{width:46%;left:4.5%;top:16.5%}
+/* princess cape/full poses sit lower in the frame: re-anchor gear */
+.girl[data-step="5"] .g-helmet{width:19%;left:40.5%;top:1%}
+.girl[data-step="5"] .g-armor{width:28%;left:36%;top:35%}
+.girl[data-step="5"] .g-belt{width:36%;left:32%;top:50%}
+.girl[data-step="5"] .g-boots{width:44%;left:28%;bottom:-2%}
+.girl[data-step="5"] .g-shield{width:36%;left:66%;top:38%}
+.girl[data-step="5"] .g-sword{width:44%;left:-5.5%;top:21%}
+.girl[data-step="6"] .g-cape{width:124%;left:-12%;top:28%}
+.girl[data-step="6"] .g-helmet{width:21%;left:39.5%;top:-4%}
+.girl[data-step="6"] .g-armor{width:31%;left:34.5%;top:31%}
+.girl[data-step="6"] .g-belt{width:34%;left:33%;top:50%}
+.girl[data-step="6"] .g-boots{width:42%;left:29%;bottom:-2%}
+.girl[data-step="6"] .g-shield{width:34%;left:66%;top:38%}
+.girl[data-step="6"] .g-sword{width:42%;left:-6%;top:19%}
+.girl[data-step="6"][data-hero="1"] .g-cape{width:120%;left:-10%;top:30%}
+.girl[data-step="6"][data-hero="1"] .g-helmet{width:22%;left:39%;top:2%}
+.girl[data-step="6"][data-hero="1"] .g-armor{width:30%;left:35%;top:34%}
+.girl[data-step="6"][data-hero="1"] .g-belt{top:52%}
+.girl[data-step="6"][data-hero="1"] .g-shield{top:40%}
+.girl[data-step="6"][data-hero="1"] .g-sword{left:-3.8%;top:21.4%}
+.heroGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:8px 0}
+.heroCard{background:#241047;border:1.5px solid rgba(207,196,240,.45);border-radius:14px;padding:5px 3px 7px;color:#fff}
+.heroCard.on{border-color:#f2c94c;box-shadow:inset 0 0 0 1px #f2c94c}
+.heroCard img{height:76px;max-width:100%;object-fit:contain;display:block;margin:auto}
+.heroCard .nm{font-size:13px;font-weight:800;line-height:1.35;margin:2px 0 5px}
+.heroCard .btn{width:100%;font-size:13px;min-height:34px;padding:3px 4px}
+.wardHead{margin:12px 0 2px;font-size:17px;color:#ffe9a8}
+#dragHint{position:absolute;bottom:calc(52px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));left:50%;transform:translateX(-50%);z-index:5;background:rgba(26,14,48,.92);border:1px solid rgba(242,201,76,.45);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;pointer-events:none;white-space:nowrap}
+#bottombar{position:absolute;bottom:calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));right:10px;left:10px;display:flex;gap:8px;justify-content:space-between;z-index:6;align-items:center}
+#bottombar .btn{font-size:14px;min-height:34px;padding:3px 10px}
+#msg{position:absolute;top:42%;left:50%;transform:translateX(-50%);width:max-content;max-width:92%;text-align:center;font-size:30px;font-weight:800;color:#fff;background:rgba(3,34,21,.9);border:1.5px solid #f2c94c;border-radius:999px;padding:4px 22px;z-index:8;pointer-events:none;opacity:0;transition:opacity .15s}
+#choices{position:absolute;top:170px;right:8px;left:8px;z-index:6;display:none;gap:8px;justify-content:center}
+#choices.on{display:flex}
+.choiceCard{flex:1;max-width:140px;background:rgba(26,14,48,.94);border:1.5px solid rgba(242,201,76,.6);border-radius:14px;color:#fff;font-family:inherit;font-size:18px;font-weight:800;padding:6px 4px;cursor:pointer;min-height:44px}
+.choiceCard img{width:100%;height:72px;object-fit:contain;background:rgba(255,255,255,.95);border-radius:10px;display:block;margin-bottom:5px}
+.choiceCard.good{background:#0b6b34;border-color:#fff}
+.choiceCard.bad{background:#8f1220;border-color:#fff;animation:shake .35s}
+.choiceCard:disabled{opacity:.55}
+.overlay{position:absolute;inset:0;background:rgba(14,6,32,.88);display:none;align-items:center;justify-content:center;z-index:10;padding:14px}
+.overlay.on{display:flex}
+.overlay .panel{width:min(430px,95vw);text-align:center;max-height:94dvh;overflow:auto}
+.overlay img.hero{height:158px;object-fit:contain}
+#largeOv{z-index:12;background:rgba(10,4,26,.94)}
+#largeOv .panel{padding:14px 12px}
+#largeImg{height:min(56dvh,520px);max-width:94%;object-fit:contain;display:block;margin:2px auto}
+#largePieces{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+#largePieces span{background:#3a1c6e;border:1px solid rgba(242,201,76,.6);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+#wardImg,#winImg{cursor:pointer}
+.wardWrap{position:relative;display:block;text-align:center}
+#wardOv .pill{display:block;width:fit-content;margin:4px auto}
+.stars{font-size:42px;letter-spacing:6px;color:rgba(207,196,240,.55)}
+.stars .lit{color:#f2c94c}
+.pieces{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:8px 0}
+.pieces .btn{font-size:14px;padding:5px 10px;min-height:38px}
+.shopGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.shopCard{background:#241047;border:1.5px solid rgba(207,196,240,.45);border-radius:14px;padding:6px 6px 8px;color:#fff}
+.shopCard.on{border-color:#f2c94c;box-shadow:inset 0 0 0 1px #f2c94c}
+.shopCard img{height:70px;max-width:100%;object-fit:contain;display:block;margin:auto}
+.shopCard .nm{font-size:15px;font-weight:800;line-height:1.35;margin:2px 0 5px}
+.shopCard .btn{width:100%;font-size:14px;min-height:36px;padding:4px 6px}
+ol.scores{text-align:right;font-size:17px;line-height:1.9;margin:8px auto;width:fit-content}
+.flash{animation:flash .6s}
+@keyframes flash{0%{transform:scale(1.06)}100%{transform:none}}
+@media(max-height:820px){.homeTitle{font-size:43px}.homeSub{font-size:17px}.homeHeroes{min-height:128px}.genderToggle{margin:7px 0 9px}.genderToggle button{min-height:40px;font-size:17.5px}.royalPanel{padding-top:11px;padding-bottom:calc(11px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px),86px))}.royalHead{margin-bottom:7px}.royalHead b{font-size:19.5px}.stageRow{min-height:46px}.challengeRow{margin-top:9px}.chBtn{min-height:50px}}
+@media(max-height:700px){#heroWrap{height:116px}.homeTitle{font-size:40px}.homeSub{font-size:16px}.homeHeroes{min-height:118px}.genderToggle button{min-height:39px;font-size:17px}.stageRow{min-height:45px}.stageRow .sName{font-size:16.5px}.chBtn{min-height:48px}.royalHead b{font-size:18.5px}.overlay img.hero{height:128px}.shopCard img{height:56px}}
+@media(max-width:440px){#stageName{display:none}.pill{padding:2px 6px;font-size:12px}#hud{gap:3px}}
+</style></head><body><div id="app">
+
+<div class="screen on" id="home">
+ <div class="homeTop">
+  <button class="creamPill" id="wardHomeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 5.6 16 3a4 4 0 0 1-8 0L3.6 5.6a2 2 0 0 0-1.4 2.3L3.5 12l2.5-.8V21h12v-9.8l2.5.8 1.3-4.1a2 2 0 0 0-1.4-2.3Z"/></svg><span id="wardHomeLbl">ملابس الملك</span></button>
+  <span class="creamPill gemsPill" aria-label="جواهرك"><span class="gemsVal">0</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l4 6-9 12L3 9Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 9h18M12 21 8.5 9 12 3l3.5 6L12 21" fill="none" stroke="#0369a1" stroke-width="1.3" stroke-linejoin="round"/></svg></span>
+ </div>
+ <h1 class="homeTitle">صيّاد الحروف</h1>
+ <div class="homeSub">اجمع حروف الكلمة بالترتيب</div>
+ <div class="homeHeroes">
+  <button class="heroBtn" id="heroGirl" aria-label="الأميرة — اضغط لعرضها كبيرة"><img src="assets/princess1-full.webp" alt="الأميرة بزي أخضر وذهبي بأجنحة"></button>
+  <button class="heroBtn" id="heroBoy" aria-label="الملك — اضغط لعرضه كبيرًا"><img src="assets/king1-full.webp" alt="الملك بزي أخضر وذهبي بأجنحة"></button>
+ </div>
+ <div class="genderToggle" role="group" aria-label="اختر بطلك">
+  <button id="pickBoy">ولد</button>
+  <button id="pickGirl">بنت</button>
+ </div>
+ <div class="royalPanel">
+  <div class="royalHead"><b>رحلة صيّاد الحروف</b><span class="stagesPill">٤ مراحل • ٢٠٠ سؤال</span></div>
+  <div id="stageList"></div>
+  <div class="challengeRow">
+   <button class="chBtn gold" id="dailyBtn"><span class="chMain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="8" cy="14.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="12" cy="14.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="16" cy="14.5" r="1.15" fill="currentColor" stroke="none"/></svg>تحدي اليوم</span><span class="chSub" id="dailySub">٦ أسئلة • مكافأة ٣٠ جوهرة</span></button>
+   <button class="chBtn cream" id="challengeBtn"><span class="chMain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>تحدي ٦٠ ثانية</span><span class="chSub">اجمع أكبر عدد من الكلمات</span></button>
+  </div>
+ </div>
+</div>
+
+<div class="screen" id="game">
+ <div id="hud">
+  <span class="pill" id="stageName"></span>
+  <span class="pill" id="heartsPill" aria-label="القلوب">❤️❤️❤️</span>
+  <span class="pill">★ <span id="score">0</span></span>
+  <span class="pill">💎 <span class="gemsVal">0</span></span>
+  <span class="pill" id="timerPill" aria-label="الوقت المتبقي"><span id="timer">90</span></span>
+  <button class="btn iconbtn" id="pauseBtn" aria-label="إيقاف مؤقت">⏸</button>
+  <button class="btn iconbtn" id="muteBtn" aria-label="الصوت">🔊</button>
+  <button class="btn iconbtn" id="homeBtn" aria-label="الرئيسية">⌂</button>
+ </div>
+ <div id="target" class="panel"><img id="tImg" alt=""><div style="min-width:0"><div class="word" id="tWord"></div><div class="ask" id="tAsk"></div><div id="slots"></div></div>
+ <button class="btn gold" id="listenBtn" style="display:none;flex:none;font-size:13px;min-height:34px;padding:3px 10px">اسمع اللحن</button></div>
+ <div id="progress"><div id="bar"></div></div>
+ <div id="field"></div><div id="heroWrap" data-gearlayer><img id="hero" class="base" alt=""></div>
+ <div id="choices"></div>
+ <div id="dragHint">حرّك الملك بالسحب</div>
+ <div id="bottombar"><button class="btn" id="wardBtn">ملابس الملك</button><span class="pill" id="wordCount"></span></div>
+</div>
+<div id="msg" aria-live="polite"></div>
+
+<div class="overlay" id="pauseOv"><div class="panel"><h2>إيقاف مؤقت</h2><div class="row"><button class="btn gold" id="resumeBtn">أكمل اللعب</button><button class="btn" id="restartBtn">العب من جديد</button><button class="btn" id="muteBtnPause" aria-label="الصوت">🔊 الصوت</button><button class="btn" id="pauseHomeBtn">الرئيسية</button></div></div></div>
+
+<div class="overlay" id="wardOv"><div class="panel">
+ <h2 id="wardTitle">ملابس الملك والمتجر</h2>
+ <span class="pill">💎 جواهرك: <span class="gemsVal">0</span></span>
+ <div class="wardWrap"><span class="heroStage" data-gearlayer><img class="hero base" id="wardImg" alt=""></span></div>
+ <div class="small">اشترِ القطعة بالجواهر أو اكسبها في المرحلة، ثم البسها أو اخلعها</div>
+ <div class="small" id="wardMsg" aria-live="polite"></div>
+ <h3 class="wardHead">اختر بطلك</h3>
+ <div class="heroGrid" id="heroPick"></div>
+ <div class="row"><button class="btn" id="heroAuto">البطل حسب المرحلة</button></div>
+ <h3 class="wardHead">قطع الملابس</h3>
+ <div class="shopGrid" id="shopItems"></div>
+ <h3 class="wardHead">أسلحة ودروع وملابس جديدة</h3>
+ <div class="shopGrid" id="gearItems"></div>
+ <div class="row"><button class="btn" id="undressAll">خلع كل الملابس</button></div>
+ <div class="row"><button class="btn gold" id="wardClose">إغلاق</button></div>
+</div></div>
+
+<div class="overlay" id="scoresOv"><div class="panel"><h2>أفضل النتائج</h2><div id="scoresList"></div>
+<div class="row"><button class="btn gold" id="scoresClose">إغلاق</button></div></div></div>
+
+<div class="overlay" id="winOv"><div class="panel"><span class="heroStage" data-gearlayer><img class="hero base flash" id="winImg" alt=""></span><h2 id="winText"></h2><div class="row"><button class="btn gold" id="winOk">أكمل</button></div></div></div>
+
+<div class="overlay" id="largeOv"><div class="panel">
+ <h2 id="largeTitle">الملك</h2>
+ <span class="heroStage" data-gearlayer><img id="largeImg" class="base" alt=""></span>
+ <div id="largePieces"></div>
+ <div class="row"><button class="btn" id="largeWard">ملابس الملك</button><button class="btn gold" id="largeClose">إغلاق</button></div>
+</div></div>
+
+<div class="overlay" id="resultOv"><div class="panel"><h2 id="resTitle">أحسنت!</h2><div class="stars" id="resStars"></div><div class="sub" id="resText"></div><div id="resScores"></div>
+<div class="row"><button class="btn gold" id="nextBtn">المرحلة التالية</button><button class="btn" id="againBtn">العب من جديد</button><button class="btn" id="scoresBtn">أفضل النتائج</button><button class="btn" id="resHomeBtn">الرئيسية</button></div></div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const store=(()=>{try{localStorage.setItem("__t","1");localStorage.removeItem("__t");return localStorage}
+catch(e){const m={};return{getItem:k=>k in m?m[k]:null,setItem:(k,v)=>m[k]=String(v),removeItem:k=>delete m[k]}}})();
+/* ===== 200 questions: 50 per stage pool, 25 drawn each entry =====
+   Rotation: a fresh entry never repeats the previous run's questions
+   (each stratum pool is at least twice its draw, so the draw can avoid
+   the whole previous run) and the order is shuffled every entry. */
+const S1_WORDS=[
+["أسد","pic-lion","حيوانات"],["تفاح","pic-w_apple","فواكه"],["قمر","pic-moon","سماء"],["بطة","pic-duck","طيور"],["سمكة","pic-fish","بحر"],["وردة","pic-w_rose","نباتات"],["طائرة","pic-w_plane","مواصلات"],["كلب","pic-dog","حيوانات"],["موز","pic-w_banana","فواكه"],["شمس","pic-w_sun","طبيعة"],["قطة","pic-cat","حيوانات"],["أرنب","pic-rabbit","حيوانات"],["حصان","pic-horse","حيوانات"],["فيل","pic-elephant","حيوانات"],["بومة","pic-owl","طيور"],["بقرة","pic-cow","مزرعة"],["دب","pic-w_bear","غابة"],["جمل","pic-w_camel","صحراء"],["ضفدع","pic-w_frog","طبيعة"],["نحلة","pic-bee","حشرات"],["عنب","pic-w_grapes","فواكه"],["خروف","pic-w_sheep","مزرعة"],["ثعلب","pic-w_fox","غابة"],["صقر","pic-w_falcon","طيور"],["غزال","pic-w_gazelle","حيوانات"],
+["نمر","pic-y_tiger","حيوانات"],["قرد","pic-y_monkey","حيوانات"],["دجاجة","pic-y_hen","مزرعة"],["عنزة","pic-y_goat","مزرعة"],["نملة","pic-y_ant","حشرات"],["حلزون","pic-y_snail","طبيعة"],["برتقال","pic-y_orange","فواكه"],["ليمون","pic-y_lemon","فواكه"],["فراولة","pic-y_strawberry","فواكه"],["بطيخ","pic-y_watermelon","فواكه"],["جزر","pic-y_carrot","خضار"],["طماطم","pic-y_tomato","خضار"],["بيضة","pic-y_egg","طعام"],["حليب","pic-y_milk","طعام"],["عسل","pic-y_honey","طعام"],["كعكة","pic-y_cake","طعام"],["كرة","pic-y_ball","لعب"],["حقيبة","pic-y_bag","مدرسة"],["مفتاح","pic-y_key","بيت"],["ساعة","pic-y_clock","بيت"],["كرسي","pic-y_chair","بيت"],["باب","pic-y_door","بيت"],["نجمة","pic-y_star","سماء"],["سحابة","pic-y_cloud","سماء"],["بالون","pic-y_balloon","لعب"]];
+const S2_ARRANGE=[
+["زرافة","pic-w_giraffe","حيوانات"],["رمان","pic-w_pomegranate","فواكه"],["هدهد","pic-w_hoopoe","طيور"],["ذئب","pic-w_wolf","غابة"],["كتاب","pic-x_book","مدرسة"],["مدرسة","pic-x_school","أماكن"],["سيارة","pic-x_car","مواصلات"],["فراشة","pic-x_butterfly","حشرات"],
+["سلحفاة","pic-y_turtle","حيوانات"],["بطريق","pic-y_penguin","طيور"],["أخطبوط","pic-y_octopus","بحر"],["أناناس","pic-y_pineapple","فواكه"],["نظارة","pic-y_glasses","أشياء"],["صاروخ","pic-y_rocket","فضاء"]];
+const S2_WORD=[
+["نافذة","pic-x_window","بيت"],["حذاء","pic-x_shoes","ملابس"],["قبعة","pic-x_hat","ملابس"],["خبز","pic-x_bread","طعام"],["جبن","pic-x_cheese","طعام"],["ديك","pic-y_rooster","مزرعة"]];
+const S2_SENT=[
+["الأسد قوي","pic-lion","جملة"],["القمر جميل","pic-moon","جملة"],["السمكة تسبح","pic-fish","جملة"],["الوردة حمراء","pic-w_rose","جملة"],["الطائرة سريعة","pic-w_plane","جملة"],["الشمس مشرقة","pic-w_sun","جملة"],["النحلة نشيطة","pic-bee","جملة"],["الزرافة طويلة","pic-w_giraffe","جملة"],["الخروف أبيض","pic-w_sheep","جملة"],["الصقر سريع","pic-w_falcon","جملة"],["البطة تسبح","pic-duck","جملة"],["القطة لطيفة","pic-cat","جملة"],
+["النمر سريع","pic-y_tiger","جملة"],["القرد مرح","pic-y_monkey","جملة"],["الدجاجة بيضاء","pic-y_hen","جملة"],["العنزة صغيرة","pic-y_goat","جملة"],["النملة نشيطة","pic-y_ant","جملة"],["الحلزون بطيء","pic-y_snail","جملة"],["البرتقال لذيذ","pic-y_orange","جملة"],["الليمون حامض","pic-y_lemon","جملة"],["الفراولة حمراء","pic-y_strawberry","جملة"],["البطيخ كبير","pic-y_watermelon","جملة"],["الجزر مفيد","pic-y_carrot","جملة"],["العسل حلو","pic-y_honey","جملة"],["الكعكة لذيذة","pic-y_cake","جملة"],["الكرة حمراء","pic-y_ball","جملة"],["الحقيبة كبيرة","pic-y_bag","جملة"],["الساعة جديدة","pic-y_clock","جملة"],["النجمة لامعة","pic-y_star","جملة"],["السحابة بيضاء","pic-y_cloud","جملة"]];
+const S3_LISTEN=[
+["شجرة","pic-x_tree","طبيعة"],["مكتبة","pic-x_library","أماكن"],["حاسوب","pic-x_computer","تقنية"],["دراجة","pic-x_bicycle","مواصلات"],["سفينة","pic-x_ship","بحر"],["قلعة","pic-x_castle","أماكن"],
+["كنغر","pic-y_kangaroo","حيوانات"],["قنفذ","pic-y_hedgehog","حيوانات"],["سلطعون","pic-y_crab","بحر"],["كمثرى","pic-y_pear","فواكه"],["مثلجات","pic-y_icecream","طعام"],["قطار","pic-y_train","مواصلات"]];
+const S3_ARRANGE=[
+["بركان","pic-x_volcano","طبيعة"],["جزيرة","pic-x_island","جغرافيا"],["فانوس","pic-x_lantern","بيت"],["تاج","pic-x_crown","ملوك"],["عاصفة","pic-x_storm","طقس"],
+["دولفين","pic-y_dolphin","بحر"],["عنكبوت","pic-y_spider","حشرات"],["فرشاة","pic-y_brush","أشياء"],["مسطرة","pic-y_ruler","مدرسة"],["منطاد","pic-y_balloon_hot","سماء"]];
+const S3_SENT=[
+["أنا أقرأ الكتاب","pic-x_book","جملة"],["الفراشة جميلة الألوان","pic-x_butterfly","جملة"],["السيارة تسير بسرعة","pic-x_car","جملة"],["أذهب إلى المدرسة","pic-x_school","جملة"],["الشجرة خضراء وكبيرة","pic-x_tree","جملة"],["النافذة مفتوحة الآن","pic-x_window","جملة"],["القبعة حمراء وجميلة","pic-x_hat","جملة"],["السفينة في البحر","pic-x_ship","جملة"],["الخبز لذيذ وطازج","pic-x_bread","جملة"],["الجزيرة جميلة وهادئة","pic-x_island","جملة"],["الحاسوب سريع ومفيد","pic-x_computer","جملة"],["الدراجة حمراء وسريعة","pic-x_bicycle","جملة"],["أحب قراءة القصص","pic-x_book","جملة"],["الأسد ملك الغابة","pic-lion","جملة"],
+["أنا أحب البرتقال","pic-y_orange","جملة"],["القرد يأكل الموز","pic-y_monkey","جملة"],["النمر يجري بسرعة","pic-y_tiger","جملة"],["السلحفاة تمشي ببطء","pic-y_turtle","جملة"],["الدولفين يقفز عاليًا","pic-y_dolphin","جملة"],["القطار يسير بسرعة","pic-y_train","جملة"],["الصاروخ يطير عاليًا","pic-y_rocket","جملة"],["أشرب الحليب صباحًا","pic-y_milk","جملة"],["آكل التفاح الأحمر","pic-w_apple","جملة"],["أرسم نجمة لامعة","pic-y_star","جملة"],["أفتح الباب بالمفتاح","pic-y_door","جملة"],["أجلس على الكرسي","pic-y_chair","جملة"],["العصفور يغرد صباحًا","pic-y_bird","جملة"],["أنا أحب القراءة","pic-x_book","جملة"]];
+const S4_TWO=[
+["الشمس مشرقة. القمر جميل.","pic-w_sun","جملتان"],["الأسد قوي. الزرافة طويلة.","pic-lion","جملتان"],["البطة لطيفة. السمكة تسبح.","pic-duck","جملتان"],["الفراشة جميلة. الوردة حمراء.","pic-x_butterfly","جملتان"],["السفينة كبيرة. البحر واسع.","pic-x_ship","جملتان"],["القلعة قديمة. الجزيرة جميلة.","pic-x_castle","جملتان"],["الفانوس مضيء. الليل هادئ.","pic-x_lantern","جملتان"],["القطة لطيفة. الكلب وفي.","pic-cat","جملتان"],["النحلة نشيطة. العسل لذيذ.","pic-bee","جملتان"],["أنا أقرأ الكتاب. أنا أحب المدرسة.","pic-x_book","جملتان"],
+["الشمس تشرق في الصباح. الطيور تغرد فوق الشجرة.","pic-w_sun","جملتان"],["أقرأ كتابًا جميلًا كل يوم. أتعلم كلمات جديدة ومفيدة.","pic-x_book","جملتان"],["السمكة تسبح في الماء. البطة تلعب قرب النهر.","pic-fish","جملتان"],["الزرافة تأكل أوراق الشجرة. الفيل يشرب الماء بهدوء.","pic-w_giraffe","جملتان"],["النحلة تصنع العسل اللذيذ. الفراشة تطير بين الأزهار.","pic-bee","جملتان"],["السفينة تسافر في البحر الواسع. الأمواج تتحرك بهدوء.","pic-x_ship","جملتان"],["أذهب إلى المدرسة في الصباح. ألعب مع أصدقائي في الساحة.","pic-x_school","جملتان"],["الحصان يجري في الحقل بسرعة. الأرنب يقفز بين العشب.","pic-horse","جملتان"],["الفانوس يضيء الطريق في الليل. القمر جميل في السماء.","pic-x_lantern","جملتان"],
+["النمر سريع وقوي. القرد مرح ولطيف.","pic-y_tiger","جملتان"],["آكل الفراولة الحمراء. أشرب الحليب في الصباح.","pic-y_strawberry","جملتان"],["السلحفاة تمشي ببطء. الأرنب يقفز بسرعة.","pic-y_turtle","جملتان"],["البطريق يعيش في الثلج. الدب يعيش في الغابة.","pic-y_penguin","جملتان"],["ألعب بالكرة الحمراء. أرسم نجمة لامعة.","pic-y_ball","جملتان"],["القطار يسير على القضبان. الحافلة تسير في الشارع.","pic-y_train","جملتان"],["الصاروخ يطير عاليًا. السحابة بيضاء وجميلة.","pic-y_rocket","جملتان"],["العصفور يغرد في الصباح. الشمس مشرقة وجميلة.","pic-y_bird","جملتان"],["أفتح الباب بالمفتاح. أجلس على الكرسي المريح.","pic-y_door","جملتان"],["الحقيبة كبيرة وثقيلة. الكتاب داخل الحقيبة.","pic-y_bag","جملتان"],["البرتقال لذيذ ومفيد. الليمون حامض ومنعش.","pic-y_orange","جملتان"],["الكعكة حلوة ولذيذة. العسل حلو أيضًا.","pic-y_cake","جملتان"],["الدولفين يقفز فوق الماء. السمكة تسبح في البحر.","pic-y_dolphin","جملتان"],["العنزة تأكل العشب الأخضر. الخروف أبيض وصوفه ناعم.","pic-y_goat","جملتان"],["أقرأ قصة جميلة قبل النوم. أحلم بأحلام سعيدة.","pic-x_book","جملتان"]];
+const S4_MISSING=[
+["القمر يضيء في الليل. النجوم تلمع في السماء.","pic-moon","جملتان"],["القلعة كبيرة وجميلة. الملك يسكن في القلعة.","pic-x_castle","جملتان"],
+["الباندا لطيفة وهادئة. الحمار صبور وقوي.","pic-y_panda","جملتان"],["الهدية جميلة ومفاجئة. البالون أحمر وكبير.","pic-y_gift","جملتان"],["الخوخ لذيذ وحلو. الخيار أخضر وطازج.","pic-y_peach","جملتان"],["البطاطس ساخنة ولذيذة. التمر حلو ومفيد.","pic-y_potato","جملتان"]];
+const S4_LONG=[
+["أحب اللعب مع الأصدقاء في الحديقة","pic-x_tree","جملة طويلة"],["أقرأ القصص الجميلة قبل النوم","pic-x_book","جملة طويلة"],["أحب اللعب في الحديقة مع أصدقائي كل يوم","pic-x_tree","جملة طويلة"],["أقرأ القصص الجميلة مع أمي قبل النوم كل ليلة","pic-x_book","جملة طويلة"],
+["أذهب مع أسرتي إلى الحديقة في يوم الجمعة","pic-x_tree","جملة طويلة"],["أقرأ كتاب القصص الجميل في المكتبة الهادئة","pic-x_library","جملة طويلة"],["أرسم صورة ملونة للشمس والسحابة والنجوم","pic-w_sun","جملة طويلة"],["أساعد أمي في ترتيب الغرفة كل صباح","pic-x_window","جملة طويلة"],["أتعلم حروف اللغة العربية وأحب القراءة والكتابة","pic-x_book","جملة طويلة"],["يطير العصفور الصغير فوق الأشجار الخضراء في الصباح","pic-y_bird","جملة طويلة"]];
+const EXTRA_WORDS=[["حمار","pic-y_donkey","مزرعة"],["عصفور","pic-y_bird","طيور"],["خوخ","pic-y_peach","فواكه"],["خيار","pic-y_cucumber","خضار"],["بطاطس","pic-y_potato","خضار"],["بسكويت","pic-y_biscuit","طعام"],["تمر","pic-y_dates","طعام"],["قلم رصاص","pic-y_pencil","مدرسة"],["حافلة","pic-y_bus","مواصلات"],["هدية","pic-y_gift","أشياء"],["باندا","pic-y_panda","حيوانات"]];
+const ALL_WORDS=[...S1_WORDS,...S2_ARRANGE,...S2_WORD,...S3_LISTEN,...S3_ARRANGE,...EXTRA_WORDS];
+const SENT2=S2_SENT,SENT3=S3_SENT;
+const shuffle=a=>[...a].sort(()=>Math.random()-.5);
+const W=(t,img,cat,kind="collect")=>({t,img,cat,kind});
+const pick=(pool,n,kind)=>shuffle(pool).slice(0,n).map(x=>W(x[0],x[1],x[2],kind));
+const Q=(t,img,cat,kind,grp)=>({t,img,cat,kind,grp});
+const STAGE_QUESTIONS=[
+ S1_WORDS.map(x=>Q(x[0],x[1],x[2],"collect","word")),
+ [...S2_ARRANGE.map(x=>Q(x[0],x[1],x[2],"arrange","arrange")),
+  ...S2_WORD.map(x=>Q(x[0],x[1],x[2],"collect","word")),
+  ...S2_SENT.map(x=>Q(x[0],x[1],x[2],"collect","sent"))],
+ [...S3_LISTEN.map(x=>Q(x[0],x[1],x[2],"listen","listen")),
+  ...S3_ARRANGE.map(x=>Q(x[0],x[1],x[2],"arrange","arrange")),
+  ...S3_SENT.map(x=>Q(x[0],x[1],x[2],"collect","sent"))],
+ [...S4_TWO.map(x=>Q(x[0],x[1],x[2],"collect","two")),
+  ...S4_MISSING.map(x=>Q(x[0],x[1],x[2],"missing","missing")),
+  ...S4_LONG.map(x=>Q(x[0],x[1],x[2],"collect","long"))]];
+/* draw plan per entry: 25 of the 50, same mission mix every time */
+const STAGE_PLAN=[{word:25},{arrange:7,word:3,sent:15},{listen:6,arrange:5,sent:14},{two:17,missing:3,long:5}];
+let lastRun={};
+try{lastRun=JSON.parse(store.getItem("huntLastRun")||"{}")}catch(e){lastRun={}}
+function buildStage(i){
+ const prev=new Set(lastRun[i]||[]),out=[];
+ for(const grp in STAGE_PLAN[i]){
+  const items=shuffle(STAGE_QUESTIONS[i].filter(q=>q.grp===grp));
+  items.sort((a,b)=>(prev.has(a.t)?1:0)-(prev.has(b.t)?1:0));
+  out.push(...items.slice(0,STAGE_PLAN[i][grp]))}
+ return out}
+const SIMILAR={"ب":"تثن","ت":"بثن","ث":"بت","ج":"حخ","ح":"جخ","د":"ذر","ر":"ز","س":"شص","ش":"س","ص":"ضس","ض":"ص","ط":"ظ","ع":"غ","غ":"ع","ف":"ق","ق":"ف","أ":"إا","ا":"أ","ة":"ه","ه":"ة"};
+const ALL="ابتثجحخدذرزسشصضطظعغفقكلمنهوي";
+const MISSIONS=["٢٥ سؤالًا كل مرة من ٥٠ كلمة متجددة","٢٥ سؤالًا من ٥٠: ترتيب الحروف وجمل قصيرة","٢٥ سؤالًا من ٥٠: استمع واختر وجمل أطول","٢٥ سؤالًا من ٥٠: جملتان والحرف الناقص"];
+const STAGE_SHORT=["صباح الغابة","ظهر الواحة","مدينة الكتب","ليل القصر"];
+const STAGES=[{name:"المرحلة ١: صباح الغابة",bg:"bg-stage1",speed:132,spawn:680,time:420},
+{name:"المرحلة ٢: ظهر الواحة",bg:"bg-stage2",speed:168,spawn:600,time:600},
+{name:"المرحلة ٣: عصر مدينة الكتب",bg:"bg-stage3",speed:198,spawn:545,time:750},
+{name:"المرحلة ٤: ليل القصر",bg:"bg-stage4",speed:242,spawn:490,time:900}];
+const PIECES=["الحزام","الحذاء","الصديري","الوشاح","العباءة","التاج والأجنحة"];
+const PIECE_AT=[4,8,12,16,20,25]; // questions completed in stage (of 25) — distributed across the whole stage
+const SHOP_PRICES=[20,30,45,60,85,120]; // belt, shoes, vest, sash, cape, crown — real worn pieces
+const GEAR=[
+ {id:"sword",name:"سيف الملك الذهبي",price:60},
+ {id:"shield",name:"ترس الملك",price:70},
+ {id:"armor",name:"درع الصدر الملكي",price:90},
+ {id:"helmet",name:"خوذة الفرسان",price:55},
+ {id:"cape",name:"عباءة الملوك",price:80},
+ {id:"boots",name:"حذاء الفرسان",price:50},
+ {id:"belt",name:"حزام الجوهرة",price:45}];
+const HERO_NAMES={boy:["الملك الأخضر","الملك الأزرق","ملك الليل","الملك الذهبي"],
+ girl:["الأميرة الخضراء","الأميرة الزرقاء","أميرة الليل","الأميرة الذهبية"]};
+/* persisted state */
+let gender=store.getItem("huntGender")||"boy";
+let unlocked=+(store.getItem("huntUnlocked")||1);
+let completed=JSON.parse(store.getItem("huntCompleted")||"[]");
+let gems=+(store.getItem("huntGems")||0);
+let shopOwned=JSON.parse(store.getItem("huntShopItems")||"[]");
+let earned=+(store.getItem("huntEarned")||0);
+let worn=+(store.getItem("huntWorn")||0);
+{const maxWorn=Math.max(earned,...shopOwned.map(i=>i+1),0);if(worn>maxWorn)worn=maxWorn}
+let scores=JSON.parse(store.getItem("huntScores")||"[]");
+let gearOwned=JSON.parse(store.getItem("huntGearOwned")||"[]");
+let gearWorn=JSON.parse(store.getItem("huntGearWorn")||"[]").filter(id=>gearOwned.includes(id));
+let heroPick=JSON.parse(store.getItem("huntHeroPick")||'{"boy":null,"girl":null}');
+let resume=JSON.parse(store.getItem("huntResume")||"null");
+function saveResume(){if(mode==="stage"&&playing&&wordIdx>0&&wordIdx<25){
+  resume={stage,order:order.map(o=>o.t),wordIdx,score,hearts};
+  store.setItem("huntResume",JSON.stringify(resume))}}
+function clearResume(){resume=null;store.removeItem("huntResume")}
+/* run state */
+let muted=false,lastHeartAt=0,mode="stage",stage=0,kind="collect",score=0,wordIdx=0,letterIdx=0,missingIdx=0,hearts=3,
+ correctTaps=0,wrongTaps=0,timeLeft=0,playing=false,paused=false,tiles=[],raf=0,lastT=0,
+ spawnAt=0,clockTimer=0,order=[],gemsRun=0,wordsDone=0,totalWords=25,dailyRewarded=false;
+const sndC=new Audio("assets/correct.wav"),sndR=new Audio("assets/retry.wav"),sndF=new Audio("assets/found.wav");
+function playSnd(a){if(muted)return;try{a.currentTime=0;a.play().catch(()=>{})}catch(e){}}
+/* ---------- audio: pleasant tones only, no voice ---------- */
+let AC=null;
+function audio(){if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();return AC}
+function tone(f,delay=0,dur=.22,type="sine",vol=.16){if(muted)return;try{const ac=audio(),o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+delay;
+ o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+dur);
+ o.connect(g).connect(ac.destination);o.start(t);o.stop(t+dur+.05)}catch(e){}}
+function chime(){[523.25,659.25,783.99,1046.5].forEach((f,i)=>tone(f,i*.11,.34,"triangle",.18))}       // word complete arpeggio
+function sparkle(){[1318.5,1568,2093].forEach((f,i)=>tone(f,i*.07,.25,"sine",.14))}                    // golden letter
+function bombTone(){tone(196,0,.35,"triangle",.2);tone(130.8,.14,.45,"triangle",.2)}                      // bomb: lose a heart
+function heartTone(){[659.25,880,1174.7].forEach((f,i)=>tone(f,i*.09,.3,"sine",.16))}                  // heart: extra try
+function melodyFor(word){const scale=[523.25,587.33,659.25,783.99,880,1046.5];let h=0;
+ return [...word].map(c=>{h=(h*31+c.charCodeAt(0))>>>0;return scale[h%scale.length]})}
+function playMelody(){melodyFor(curWord().t).forEach((f,i)=>tone(f,i*.3,.42,"triangle",.18))}
+/* ---------- helpers ---------- */
+function heroSrcFor(g,st,step){const pick=heroPick[g];const n=(pick==null?st:pick)+1;if(g==="boy")return step===0?`assets/ourking${n}-light.webp`:`assets/ourking${n}-stage${step}.webp`;return step===0?`assets/princess${n}-light.webp`:(step>=6?`assets/princess${n}-full.webp`:`assets/princess${n}-stage${step}.webp`)}
+function heroSrc(step){return heroSrcFor(gender,stage,step)}
+const preloaded=new Set();
+function preload(src){if(preloaded.has(src))return;preloaded.add(src);const im=new Image();im.src=src;if(im.decode)im.decode().catch(()=>{})}
+function preloadStage(){STAGES.forEach(s=>preload(`assets/${s.bg}.webp`));
+ for(let i=0;i<=6;i++)preload(heroSrc(i));GEAR.forEach(g=>preload('assets/gear-'+g.id+'.webp'));preload('assets/worn-sword.webp');
+ order.forEach(w=>preload(`assets/${w.img}.webp`))}
+function kingWord(){return gender==="boy"?"الملك":"الأميرة"}
+function curWord(){return order[wordIdx%order.length]}
+function letters(){return [...curWord().t].filter(c=>/[\u0621-\u064A]/.test(c))}
+function nextTarget(){const L=letters();return kind==="missing"?L[missingIdx]:L[letterIdx]}
+function saveGems(){store.setItem("huntGems",gems)}
+function addGems(n){gems+=n;gemsRun+=n;saveGems()}
+function ownsPiece(i){return i<earned||shopOwned.includes(i)}
+function setImg(el,src){if(el.dataset.src!==src){el.dataset.src=src;el.src=src}}
+function applyLook(){const src=heroSrc(worn);setImg($("hero"),src);setImg($("wardImg"),src);setImg($("winImg"),src);setImg($("largeImg"),src);
+ document.querySelectorAll("[data-gearlayer]").forEach(c=>{c.classList.toggle("girl",gender==="girl");
+  c.dataset.step=worn;c.dataset.hero=(heroPick[gender]==null?stage:heroPick[gender])+1});
+ document.querySelectorAll(".gear").forEach(el=>{
+  el.style.display=gearWorn.includes(el.dataset.gear)?"block":"none"})}
+function buildGearLayers(){document.querySelectorAll("[data-gearlayer]").forEach(c=>{
+ GEAR.forEach(g=>{const im=document.createElement("img");im.className="gear g-"+g.id;
+  im.dataset.gear=g.id;im.src=g.id==="sword"?"assets/worn-sword.webp":"assets/gear-"+g.id+".webp";
+  im.alt="";c.appendChild(im)})})}
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id))}
+function showMsg(m,ms=750){const e=$("msg");e.textContent=m;e.style.opacity=1;clearTimeout(showMsg._t);showMsg._t=setTimeout(()=>e.style.opacity=0,ms)}
+function seededShuffle(arr,seed){let s=seed>>>0;const rnd=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296};
+ const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function todayKey(){const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+/* ---------- home opening / royal stage list ---------- */
+function setGender(g){gender=g;store.setItem("huntGender",g);$("pickBoy").classList.toggle("sel",g==="boy");$("pickGirl").classList.toggle("sel",g==="girl");renderHome()}
+const HOME_STAGE_NAMES=["صيد الحروف","ترتيب الحروف","استمع واختر","الحرف الناقص"];
+let stageStars=JSON.parse(store.getItem("huntStageStars")||"{}");
+const LOCK_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.5" rx="2.2" fill="currentColor" stroke="none"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+function renderHome(){
+ $("wardHomeLbl").textContent=`ملابس ${kingWord()}`;
+ $("stageList").innerHTML=STAGES.map((s,i)=>{
+  const done=completed.includes(i),open=i+1<=unlocked;
+  const status=done?(stageStars[i]
+     ?`<span class="starsRow" aria-hidden="true">${[1,2,3].map(k=>k<=stageStars[i]?"★":'<span class="off">☆</span>').join("")}</span>`
+     :'<span class="doneLbl">مكتملة ✓</span>')
+   :open?(resume&&resume.stage===i&&resume.wordIdx>0?`<span class="playPill">أكمل ${resume.wordIdx+1} من ٢٥ <span aria-hidden="true">◀</span></span>`
+     :'<span class="playPill">العب الآن <span aria-hidden="true">◀</span></span>')
+   :`<span class="sStatus">${LOCK_SVG}مقفولة</span>`;
+  const label=`المرحلة ${"١٢٣٤"[i]}: ${HOME_STAGE_NAMES[i]} — ${MISSIONS[i]}`+
+   (done?" — مكتملة، اضغط للعب من جديد":open?" — العب الآن":" — مقفولة، أكمل المرحلة السابقة أولًا");
+  return `<button class="stageRow ${open?"open":"locked"}" data-stage="${i}" aria-label="${label}"><span class="num n${i+1}">${"١٢٣٤"[i]}</span><span class="sName">${HOME_STAGE_NAMES[i]}</span>${status}</button>`}).join("");
+ document.querySelectorAll("#stageList .stageRow").forEach(b=>b.onclick=()=>{
+  const i=+b.dataset.stage;
+  if(i+1<=unlocked)startStage(i);else showMsg("أكمل المرحلة السابقة أولًا")});
+ const doneToday=store.getItem("huntDailyDone")===todayKey();
+ $("dailySub").textContent=doneToday?"أنجزته اليوم ✓":"٦ أسئلة • مكافأة ٣٠ جوهرة";
+ saveGems();applyLook();gemsEls.forEach(e=>setText(e,gems))}
+$("pickBoy").onclick=()=>setGender("boy");
+$("pickGirl").onclick=()=>setGender("girl");
+$("heroBoy").onclick=()=>{if(gender!=="boy")setGender("boy");openLarge()};
+$("heroGirl").onclick=()=>{if(gender!=="girl")setGender("girl");openLarge()};
+/* ---------- run setup ---------- */
+let heroX=200,heroY=420,heroTX=200,heroTY=420,heroTilt=0,dragging=false,hintTimer=0;
+let appW=360,appH=640,playTopY=150,floor=600,heroW=84,heroH=132,appRect=null;
+function measure(){const app=$("app");appRect=app.getBoundingClientRect();appW=appRect.width;appH=appRect.height;
+ const p=$("progress");playTopY=p.offsetTop+p.offsetHeight+6;floor=$("bottombar").offsetTop-6;
+ heroH=$("heroWrap").clientHeight||132;heroW=$("hero").clientWidth||84}
+function playTop(){return playTopY}
+function floorY(){return floor}
+function clampHero(){heroTX=Math.max(heroW/2,Math.min(appW-heroW/2,heroTX));
+ heroTY=Math.max(playTopY+heroH/2,Math.min(floor-heroH/2,heroTY))}
+function placeHero(){$("heroWrap").style.transform=
+ `translate3d(${heroX-heroW/2}px,${heroY-heroH/2}px,0) rotate(${heroTilt}deg)`}
+function moveHeroTo(clientX,clientY){if(!appRect)measure();
+ heroTX=clientX-appRect.left;heroTY=clientY-appRect.top;clampHero()}
+window.addEventListener("resize",()=>{measure();clampHero();placeHero()});
+$("hero").addEventListener("load",()=>{heroW=$("hero").clientWidth||heroW;heroH=$("hero").clientHeight||heroH;clampHero()});
+function beginRun(res){score=res?res.score:0;wordIdx=res?res.wordIdx:0;wordsDone=res?res.wordIdx:0;
+ correctTaps=0;wrongTaps=0;hearts=res?res.hearts:3;gemsRun=0;lastHeartAt=0;
+ $("wardBtn").textContent=`ملابس ${kingWord()}`;
+ show("game");playing=true;paused=false;clearTiles();preloadStage();applyLook();newWord();measure();updateHud();
+ heroX=heroTX=appW/2;heroY=heroTY=floor-heroH/2-4;heroTilt=0;placeHero();
+ const hint=$("dragHint");hint.textContent=gender==="boy"?"حرّك الملك بالسحب":"حرّكي الأميرة بالسحب";
+ hint.style.display="";clearTimeout(hintTimer);hintTimer=setTimeout(()=>hint.style.display="none",4500);
+ clearInterval(clockTimer);clockTimer=setInterval(()=>{if(!playing||paused)return;timeLeft--;updateHud();
+  if(timeLeft<=0)finish(mode==="challenge"?"challenge":"time")},1000);
+ spawnAt=performance.now()+(mode==="challenge"?580:STAGES[stage].spawn);
+ cancelAnimationFrame(raf);lastT=performance.now();raf=requestAnimationFrame(loop);
+ if(kind!=="listen"){spawnTile();spawnTile();spawnTile()}}
+function startStage(i,fresh){mode="stage";stage=i;totalWords=25;timeLeft=STAGES[i].time;
+ let res=null;
+ if(fresh){if(resume&&resume.stage===i)clearResume()}
+ else if(resume&&resume.stage===i&&resume.wordIdx>0&&resume.wordIdx<25){
+  const byText={};STAGE_QUESTIONS[i].forEach(q=>byText[q.t]=q);
+  const restored=resume.order.map(t=>byText[t]).filter(Boolean);
+  if(restored.length===25){order=restored;res=resume}}
+ if(!res){order=buildStage(i);
+  lastRun[i]=order.map(o=>o.t);store.setItem("huntLastRun",JSON.stringify(lastRun))}
+ $("app").style.backgroundImage=`url(assets/${STAGES[i].bg}.webp)`;
+ $("stageName").textContent="المرحلة "+"١٢٣٤"[i];beginRun(res)}
+function startDaily(){mode="daily";stage=0;totalWords=6;timeLeft=240;
+ const d=new Date(),seed=d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate();
+ const ws=seededShuffle(ALL_WORDS,seed).slice(0,3).map(x=>W(x[0],x[1],x[2]));
+ const s2=seededShuffle(SENT2,seed+7).slice(0,2).map(x=>W(x[0],x[1],x[2]));
+ const s3=seededShuffle(SENT3,seed+13).slice(0,1).map(x=>W(x[0],x[1],x[2]));
+ order=[ws[0],s2[0],ws[1],s3[0],ws[2],s2[1]];
+ $("app").style.backgroundImage="url(assets/bg-stage2.webp)";
+ $("stageName").textContent="تحدي اليوم";beginRun()}
+function startChallenge(){mode="challenge";stage=1;totalWords=Infinity;timeLeft=60;
+ order=shuffle([...ALL_WORDS.map(x=>W(x[0],x[1],x[2])),...pick(SENT2,6)]);
+ $("app").style.backgroundImage="url(assets/bg-stage4.webp)";
+ $("stageName").textContent="٦٠ ثانية";beginRun()}
+$("dailyBtn").onclick=startDaily;
+$("challengeBtn").onclick=startChallenge;
+/* ---------- word / missions ---------- */
+function newWord(){letterIdx=0;const it=curWord(),w=it.t,L=letters();kind=it.kind;clearTiles();
+ $("choices").className="";$("choices").innerHTML="";$("listenBtn").style.display=kind==="listen"?"":"none";
+ $("tWord").classList.toggle("long",[...w].length>12);
+ if(kind==="listen"){$("tImg").style.display="none";$("tWord").textContent="اسمع واختر";
+  $("tAsk").textContent=`${it.cat} • ${L.length} حروف`}
+ else{$("tImg").style.display="";$("tImg").src=`assets/${it.img}.webp`;
+  if(kind==="collect"){$("tWord").textContent=w;
+   const nw=w.split(" ").length;
+   $("tAsk").textContent=nw>=4?`${it.cat} • اجمع حروف الجملتين بالترتيب`:nw>1?`${it.cat} • اجمع حروف الجملة بالترتيب`:`${it.cat} • بالترتيب`}
+  if(kind==="arrange"){let scr=shuffle(L);if(scr.join("")===w&&L.length>1)scr.reverse();
+   $("tWord").textContent=scr.join(" ");$("tAsk").textContent=`${it.cat} • رتّب حروف الكلمة`}
+  if(kind==="missing"){missingIdx=L.length>1?1+Math.floor(Math.random()*(L.length-1)):0;
+   $("tWord").textContent="الحرف الناقص";$("tAsk").textContent=it.cat}}
+ renderSlots();measure();updateHud();
+ if(kind==="listen"){buildChoices();setTimeout(()=>{if(playing&&!paused)playMelody()},350)}}
+function renderSlots(){const L=letters(),box=$("slots");
+ box.className=L.length>19?"xs":L.length>13?"sm":"";
+ let idx=0;
+ box.innerHTML=curWord().t.split(" ").map(word=>{
+  const parts=[...word].map(c=>{
+   if(!/[\u0621-\u064A]/.test(c))return `<span class="punct">${c}</span>`;
+   const i=idx++;
+   if(kind==="listen")return `<span class="slot ${letterIdx>=L.length?"filled":""}">${letterIdx>=L.length?c:"؟"}</span>`;
+   if(kind==="missing"){if(i===missingIdx)return `<span class="slot ${letterIdx?"filled":"blank"}">${letterIdx?c:"؟"}</span>`;
+    return `<span class="slot filled">${c}</span>`}
+   if(i<letterIdx)return `<span class="slot filled">${c}</span>`;
+   if(i===letterIdx)return `<span class="slot next">؟</span>`;
+   return `<span class="slot">ـ</span>`}).join("");
+  return `<span class="wgroup">${parts}</span>`}).join("")}
+function buildChoices(){const w=curWord().t;
+ const pool=ALL_WORDS.filter(x=>x[0]!==w);
+ pool.sort((a,b)=>(Math.abs([...b[0]].length-[...w].length))-(Math.abs([...a[0]].length-[...w].length)));
+ const opts=[[w,curWord().img],...pool.slice(0,6).sort(()=>Math.random()-.5).slice(0,2)].sort(()=>Math.random()-.5);
+ $("choices").innerHTML=opts.map(([ow,oimg])=>
+  `<button class="choiceCard" data-word="${ow}"><img src="assets/${oimg}.webp" alt="">${ow}</button>`).join("");
+ $("choices").classList.add("on");
+ $("choices").style.top=(playTopY+8)+"px";
+ document.querySelectorAll(".choiceCard").forEach(b=>b.onclick=()=>pickChoice(b))}
+$("listenBtn").onclick=()=>playMelody();
+function pickChoice(b){if(!playing||paused||b.disabled)return;
+ if(b.dataset.word===curWord().t){b.classList.add("good");score+=30;correctTaps++;letterIdx=letters().length;
+  renderSlots();updateHud();paused=true;setTimeout(()=>{paused=false;wordComplete()},650)}
+ else{b.classList.add("bad");b.disabled=true;wrongAnswer()}}
+const gemsEls=[...document.querySelectorAll(".gemsVal")];
+function setText(el,v){v=String(v);if(el.textContent!==v)el.textContent=v}
+function updateHud(){setText($("score"),score);setText($("timer"),Math.max(0,timeLeft));
+ $("timerPill").classList.toggle("urgent",timeLeft<=10&&playing);
+ setText($("heartsPill"),"❤️".repeat(Math.max(0,hearts))+"🖤".repeat(Math.max(0,3-hearts)));
+ setText($("wordCount"),mode==="challenge"?`أكملت ${wordsDone} سؤال`:`سؤال ${Math.min(wordIdx+1,totalWords)} من ${totalWords}`);
+ const bw=(mode==="challenge"?Math.min(100,wordsDone*10):(wordIdx/totalWords*100))+"%";
+ if($("bar").style.width!==bw)$("bar").style.width=bw;
+ applyLook();gemsEls.forEach(e=>setText(e,gems))}
+/* ---------- tiles ---------- */
+function clearTiles(){tiles.forEach(t=>t.el.remove());tiles=[]}
+function spawnTile(force){if(!playing||kind==="listen"||tiles.length>8)return null;
+ const target=nextTarget();let type=force||"normal";
+ if(!force){const r=Math.random();if(r<0.06)type="golden";else if(r<0.12)type="bomb";else if(r<0.135&&hearts<5&&performance.now()-lastHeartAt>40000){type="heart";lastHeartAt=performance.now()}}
+ let ch=target;
+ if(type==="normal"){const goodP=kind==="arrange"?0.36:letters().length>6?0.48:0.42;
+  if(Math.random()>=goodP){const L=letters(),sim=SIMILAR[target];
+   if(kind==="arrange"&&Math.random()<0.55){const others=L.filter(c=>c!==target);ch=others.length?others[Math.floor(Math.random()*others.length)]:ALL[Math.floor(Math.random()*ALL.length)]}
+   else if(sim&&Math.random()<0.65)ch=sim[Math.floor(Math.random()*sim.length)];
+   else ch=ALL[Math.floor(Math.random()*ALL.length)];
+   if(ch===target)ch=target==="م"?"ب":"م"}}
+ const el=document.createElement("div");
+ el.className="tile"+(type==="golden"?" golden":type==="bomb"?" bomb":type==="heart"?" heart":"");
+ el.textContent=type==="bomb"?"💣":type==="heart"?"❤️":ch;
+ el.setAttribute("aria-label",type==="bomb"?"قنبلة تنقص قلبًا":type==="heart"?"قلب يزيد محاولة":type==="golden"?"حرف ذهبي "+ch:"حرف "+ch);
+ const spawnY=playTopY+4;
+ let x=6+Math.random()*Math.max(40,appW-56);
+ for(let i=0;i<8;i++){const dx=x+22-heroX,dy=spawnY+22-heroY;
+  const clash=tiles.some(t=>Math.abs(t.x-x)<50&&Math.abs(t.y-spawnY)<58);
+  if(dx*dx+dy*dy>95*95&&!clash)break;x=6+Math.random()*Math.max(40,appW-56)}
+ el.style.transform=`translate3d(${x}px,${spawnY}px,0)`;
+ $("field").appendChild(el);
+ const base=mode==="challenge"?205:STAGES[stage].speed;
+ const t={el,ch,type,x,y:spawnY,speed:base*(0.88+Math.random()*0.34),dead:false};
+ el.addEventListener("pointerdown",e=>{e.preventDefault();e.stopPropagation();handleTile(t)});
+ tiles.push(t);return t}
+function handleTile(t){if(!playing||paused||t.dead)return;
+ if(t.type==="bomb"){t.dead=true;t.el.classList.add("bad");bombTone();
+  setTimeout(()=>t.el.remove(),250);tiles=tiles.filter(x=>x!==t);
+  wrongAnswer("💣 نقص قلب!",5);return}
+ if(t.type==="heart"){t.dead=true;t.el.classList.add("good");heartTone();
+  setTimeout(()=>t.el.remove(),200);tiles=tiles.filter(x=>x!==t);
+  if(hearts<5){hearts++;showMsg("❤️ محاولة زيادة")}else{score+=10;showMsg("قلوبك كاملة +١٠")}
+  updateHud();return}
+ if(t.ch===nextTarget()){t.dead=true;t.el.classList.add("good");correctTaps++;
+  if(t.type==="golden"){score+=25;addGems(5);sparkle();showMsg("+٥ جواهر")}
+  else score+=10;
+  setTimeout(()=>t.el.remove(),200);tiles=tiles.filter(x=>x!==t);
+  if(kind==="missing")letterIdx=1;else letterIdx++;
+  renderSlots();updateHud();
+  const done=kind==="missing"?letterIdx>=1:letterIdx>=letters().length;
+  if(!done&&t.type!=="golden")playSnd(sndF);   // per letter: soft ding only, no «ممتاز»
+  if(done){paused=true;setTimeout(()=>{paused=false;wordComplete()},350)}}
+ else{t.dead=true;t.el.classList.add("bad");setTimeout(()=>t.el.remove(),300);
+  tiles=tiles.filter(x=>x!==t);wrongAnswer()}}
+function wrongAnswer(msg="خطأ!",penalty=3){wrongTaps++;hearts--;score=Math.max(0,score-penalty);showMsg(msg);
+ if(!muted)sndR.play().catch(()=>{});updateHud();
+ if(hearts<=0){paused=true;setTimeout(()=>finish(mode==="challenge"?"challenge":"hearts"),800)}}
+function wordComplete(){if(!playing)return;chime();playSnd(sndC);score+=20;addGems(curWord().t.split(" ").length>=4?8:curWord().t.includes(" ")?5:3);wordsDone++;wordIdx++;
+ showMsg("ممتاز!",1600);   // «ممتاز» only when the word/sentence is complete
+ saveResume();
+ if(mode==="stage"){const pieceIdx=PIECE_AT.indexOf(wordIdx);
+  if(pieceIdx>=0&&pieceIdx>=earned){earned=pieceIdx+1;worn=earned;
+   store.setItem("huntEarned",earned);store.setItem("huntWorn",worn);
+   applyLook();
+   $("winText").textContent=`كسبتَ ${PIECES[pieceIdx]}`;
+   paused=true;$("winOv").classList.add("on");updateHud();return}}
+ nextWord()}
+function nextWord(){
+ if(mode==="challenge"){if(wordIdx>=order.length){const last=order[order.length-1].t;
+   order=shuffle([...ALL_WORDS.map(x=>W(x[0],x[1],x[2])),...pick(SENT2,6)]);
+   if(order[0].t===last)[order[0],order[1]]=[order[1],order[0]];wordIdx=0}
+  newWord();if(kind!=="listen"){spawnTile();spawnTile()}return}
+ if(wordIdx>=totalWords){finish("won");return}
+ newWord();if(kind!=="listen"){spawnTile();spawnTile()}}
+$("winOk").onclick=()=>{$("winOv").classList.remove("on");paused=false;nextWord()};
+/* ---------- main loop / king catch ---------- */
+function loop(now){if(!playing)return;const dt=Math.min(50,now-lastT)/1000;lastT=now;
+ clampHero();
+ const k=1-Math.exp(-dt*26);           // near-instant, frame-rate independent follow
+ const px=heroX;heroX+=(heroTX-heroX)*k;heroY+=(heroTY-heroY)*k;
+ heroX=Math.max(heroW/2,Math.min(appW-heroW/2,heroX));
+ heroY=Math.max(playTopY+heroH/2,Math.min(floor-heroH/2,heroY));
+ const tiltT=Math.max(-9,Math.min(9,(heroX-px)*0.9));
+ heroTilt+=(tiltT-heroTilt)*Math.min(1,dt*14);
+ placeHero();
+ if(!paused){
+  if(kind!=="listen"&&now>=spawnAt){spawnTile();
+   spawnAt=now+(mode==="challenge"?580:STAGES[stage].spawn)}
+  for(let i=tiles.length-1;i>=0;i--){const t=tiles[i];
+   if(t.dead){tiles.splice(i,1);continue}
+   t.y+=t.speed*dt;
+   t.el.style.transform=`translate3d(${t.x}px,${t.y}px,0)`;
+   const dx=(t.x+22-heroX)/50,dy=(t.y+22-(heroY-8))/66;
+   if(dx*dx+dy*dy<1){tiles.splice(i,1);handleTile(t);continue}
+   if(t.y>floor-18){t.el.remove();tiles.splice(i,1)}}}
+ raf=requestAnimationFrame(loop)}
+/* ---------- finish / results / leaderboard ---------- */
+function finish(reason){if(!playing&&reason!=="won")return;if(mode==="stage")clearResume();playing=false;paused=false;
+ clearInterval(clockTimer);cancelAnimationFrame(raf);clearTiles();
+ $("choices").className="";$("largeOv").classList.remove("on");
+ const won=reason==="won",acc=correctTaps+wrongTaps?correctTaps/(correctTaps+wrongTaps):0;
+ let stars=0,extra="";
+ if(won&&mode==="stage"){stars=1+(acc>=0.75?1:0)+(acc>=0.9&&hearts>=3?1:0);addGems(20);
+  stageStars[stage]=Math.max(stageStars[stage]||0,stars);store.setItem("huntStageStars",JSON.stringify(stageStars));
+  if(!completed.includes(stage)){completed.push(stage);store.setItem("huntCompleted",JSON.stringify(completed))}
+  if(stage+2>unlocked&&stage<3){unlocked=stage+2;store.setItem("huntUnlocked",unlocked)}
+  extra="<br>مكافأة إكمال المرحلة: +٢٠ جوهرة"}
+ if(won&&mode==="daily"){stars=1+(acc>=0.75?1:0)+(hearts>=3?1:0);
+  if(store.getItem("huntDailyDone")!==todayKey()){store.setItem("huntDailyDone",todayKey());
+   addGems(30);extra="<br>مكافأة تحدي اليوم: +٣٠ جوهرة"}
+  else extra="<br>مكافأة اليوم أخذتها من قبل"}
+ if(mode==="challenge"){stars=wordsDone>=6?3:wordsDone>=4?2:wordsDone>=2?1:0;
+  scores.push({score,words:wordsDone,date:todayKey()});
+  scores.sort((a,b)=>b.score-a.score);scores=scores.slice(0,8);
+  store.setItem("huntScores",JSON.stringify(scores))}
+ $("resTitle").textContent=won?"أحسنت! أكملت المهمة":
+  reason==="hearts"?"انتهت القلوب":reason==="challenge"?"انتهى التحدي":"انتهى الوقت";
+ $("resStars").innerHTML=[1,2,3].map(i=>`<span class="${i<=stars?"lit":""}">★</span>`).join("");
+ $("resText").innerHTML=`النقاط: ${score}<br>أسئلة مكتملة: ${wordsDone}${mode==="challenge"?"":" من "+totalWords}<br>إصابات صحيحة: ${correctTaps} — أخطاء: ${wrongTaps}<br>جواهر كسبتها: +${gemsRun}${extra}`;
+ $("resScores").innerHTML=mode==="challenge"?scoresHtml():"";
+ $("nextBtn").style.display=won&&mode==="stage"&&stage<3?"":"none";
+ $("resultOv").classList.add("on");renderHome()}
+function scoresHtml(){if(!scores.length)return '<div class="sub">لا توجد نتائج بعد</div>';
+ return "<h3>أفضل النتائج</h3><ol class='scores'>"+scores.map(s=>
+  `<li>★ ${s.score} — ${s.words} سؤال <span class="small">(${s.date})</span></li>`).join("")+"</ol>"}
+$("nextBtn").onclick=()=>{$("resultOv").classList.remove("on");startStage(stage+1,true)};
+$("againBtn").onclick=()=>{$("resultOv").classList.remove("on");
+ mode==="daily"?startDaily():mode==="challenge"?startChallenge():startStage(stage,true)};
+$("restartBtn").onclick=()=>{$("pauseOv").classList.remove("on");
+ mode==="daily"?startDaily():mode==="challenge"?startChallenge():startStage(stage,true)};
+function goHome(){saveResume();playing=false;paused=false;clearInterval(clockTimer);
+ cancelAnimationFrame(raf);clearTiles();$("choices").className="";
+ document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("on"));
+ $("app").style.backgroundImage="url(assets/bg-stage1.webp)";show("home");renderHome()}
+$("homeBtn").onclick=goHome;$("pauseHomeBtn").onclick=goHome;$("resHomeBtn").onclick=goHome;
+$("pauseBtn").onclick=()=>{if(playing){paused=true;saveResume();$("pauseOv").classList.add("on")}};
+$("resumeBtn").onclick=()=>{paused=false;$("pauseOv").classList.remove("on")};
+function setMuted(m){muted=m;$("muteBtn").textContent=m?"🔇":"🔊";$("muteBtnPause").textContent=m?"🔇 الصوت":"🔊 الصوت"}
+$("muteBtn").onclick=()=>setMuted(!muted);
+$("muteBtnPause").onclick=()=>setMuted(!muted);
+/* ---------- wardrobe + shop ---------- */
+function buyPiece(i){if(ownsPiece(i))return true;
+ if(i>0&&!ownsPiece(i-1)){$("wardMsg").textContent="البس القطع بالترتيب: اشترِ "+PIECES[i-1]+" أولًا";return false}
+ if(gems<SHOP_PRICES[i]){$("wardMsg").textContent="جواهرك لا تكفي بعد — أكمل كلمات واجمع جواهر";if(!muted)sndR.play().catch(()=>{});return false}
+ gems-=SHOP_PRICES[i];shopOwned.push(i);store.setItem("huntShopItems",JSON.stringify(shopOwned));
+ saveGems();sparkle();$("wardMsg").textContent="اشتريت "+PIECES[i]+" ولبستها ✓";return true}
+function togglePiece(i){if(!ownsPiece(i)){if(!buyPiece(i))return;worn=i+1}
+ else{worn=worn>i?i:i+1;$("wardMsg").textContent=worn>i?"لبست "+PIECES[i]+" ✓":"خلعت "+PIECES[i]}
+ store.setItem("huntWorn",worn);renderWard();updateHud()}
+function toggleGear(id){const g=GEAR.find(x=>x.id===id);
+ if(!gearOwned.includes(id)){
+  if(gems<g.price){$("wardMsg").textContent="جواهرك لا تكفي بعد — أكمل أسئلة واجمع جواهر";if(!muted)sndR.play().catch(()=>{});return}
+  gems-=g.price;gearOwned.push(id);store.setItem("huntGearOwned",JSON.stringify(gearOwned));
+  saveGems();sparkle();gearWorn.push(id);$("wardMsg").textContent="اشتريت "+g.name+" ولبسته ✓"}
+ else if(gearWorn.includes(id)){gearWorn=gearWorn.filter(x=>x!==id);$("wardMsg").textContent="خلعت "+g.name}
+ else{gearWorn.push(id);$("wardMsg").textContent="لبست "+g.name+" ✓"}
+ store.setItem("huntGearWorn",JSON.stringify(gearWorn));renderWard();updateHud()}
+function pickHero(i){heroPick[gender]=i;store.setItem("huntHeroPick",JSON.stringify(heroPick));
+ $("wardMsg").textContent="بطلك الآن: "+HERO_NAMES[gender][i]+" ✓";renderWard();updateHud()}
+function renderWard(){$("wardTitle").textContent=`ملابس ${kingWord()} والمتجر`;
+ applyLook();gemsEls.forEach(e=>setText(e,gems));
+ $("heroPick").innerHTML=HERO_NAMES[gender].map((nm,i)=>{
+  const on=heroPick[gender]===i;
+  const img=gender==="boy"?`assets/king${i+1}-full.webp`:`assets/princess${i+1}-full.webp`;
+  return `<div class="heroCard ${on?"on":""}"><img src="${img}" alt="">
+   <div class="nm">${nm}</div>
+   <button class="btn ${on?"gold":""}" data-hero="${i}">${on?"✓ بطلك":"اختره"}</button></div>`}).join("");
+ document.querySelectorAll("[data-hero]").forEach(b=>b.onclick=()=>pickHero(+b.dataset.hero));
+ $("gearItems").innerHTML=GEAR.map(g=>{const owned=gearOwned.includes(g.id),on=gearWorn.includes(g.id);
+  return `<div class="shopCard ${on?"on":""}"><img src="assets/gear-${g.id}.webp" alt="">
+   <div class="nm">${g.name}</div>
+   <button class="btn ${on?"gold":""}" data-gear="${g.id}">${on?"✓ ملبوس — اخلع":owned?"البسه":"اشترِ والبس 💎 "+g.price}</button></div>`}).join("");
+ document.querySelectorAll("[data-gear]").forEach(b=>b.onclick=()=>toggleGear(b.dataset.gear));
+ $("shopItems").innerHTML=PIECES.map((p,i)=>{const owned=ownsPiece(i),on=worn>i;
+  const locked=!owned&&i>0&&!ownsPiece(i-1);
+  return `<div class="shopCard ${on?"on":""}"><img src="${heroSrc(i+1)}" alt="">
+   <div class="nm">${p}</div>
+   <button class="btn ${on?"gold":""}" data-piece="${i}" ${locked?"disabled":""}>${on?(worn>i+1?"✓ ملبوسة — اخلعها وما فوقها":"✓ ملبوسة — اخلعها"):owned?"البسها":locked?"بعد "+PIECES[i-1]+" 💎 "+SHOP_PRICES[i]:"اشترِ والبس 💎 "+SHOP_PRICES[i]}</button></div>`}).join("");
+ document.querySelectorAll("[data-piece]").forEach(b=>b.onclick=()=>togglePiece(+b.dataset.piece))}
+$("undressAll").onclick=()=>{worn=0;store.setItem("huntWorn",0);
+ gearWorn=[];store.setItem("huntGearWorn","[]");renderWard();updateHud()};
+$("heroAuto").onclick=()=>{heroPick[gender]=null;store.setItem("huntHeroPick",JSON.stringify(heroPick));
+ $("wardMsg").textContent="سيتغير البطل حسب المرحلة";renderWard();updateHud()};
+function openWard(){if(playing)paused=true;renderWard();$("wardOv").classList.add("on")}
+$("wardBtn").onclick=openWard;
+$("wardHomeBtn").onclick=openWard;
+$("wardClose").onclick=()=>{$("wardOv").classList.remove("on");if(playing)paused=false;renderHome()};
+$("scoresBtn").onclick=()=>{$("scoresList").innerHTML=scoresHtml();$("scoresOv").classList.add("on")};
+$("scoresClose").onclick=()=>$("scoresOv").classList.remove("on");
+/* ---------- large hero view ---------- */
+let largeWasPlaying=false;
+function openLarge(){largeWasPlaying=playing&&!paused;if(playing)paused=true;
+ applyLook();
+ $("largeTitle").textContent=kingWord();
+ $("largeWard").textContent=`ملابس ${kingWord()}`;
+ const wornPieces=[...PIECES.slice(0,worn),...GEAR.filter(g=>gearWorn.includes(g.id)).map(g=>g.name)];
+ $("largePieces").innerHTML=wornPieces.length?wornPieces.map(p=>`<span>${p}</span>`).join(""):`<span>${gender==="boy"?"لم يلبس قطعًا بعد":"لم تلبس قطعًا بعد"}</span>`;
+ $("largeOv").classList.add("on")}
+function closeLarge(){$("largeOv").classList.remove("on");
+ if(largeWasPlaying&&playing&&!document.querySelector(".overlay.on"))paused=false;
+ largeWasPlaying=false}
+$("largeClose").onclick=closeLarge;
+$("largeOv").addEventListener("pointerdown",e=>{if(e.target===$("largeOv"))closeLarge()});
+$("largeWard").onclick=()=>{$("largeOv").classList.remove("on");largeWasPlaying=false;openWard()};
+$("wardImg").onclick=openLarge;
+$("winImg").onclick=openLarge;
+/* ---------- drag king (tap on king = large view) ---------- */
+const fieldEl=$("field");
+let downX=0,downY=0,downT=0,downOnHero=false;
+fieldEl.addEventListener("pointerdown",e=>{dragging=true;$("dragHint").style.display="none";
+ downX=e.clientX;downY=e.clientY;downT=performance.now();
+ if(!appRect)measure();
+ const lx=e.clientX-appRect.left,ly=e.clientY-appRect.top;
+ downOnHero=Math.abs(lx-heroX)<heroW*0.62&&Math.abs(ly-heroY)<heroH*0.55;
+ try{fieldEl.setPointerCapture(e.pointerId)}catch(err){}moveHeroTo(e.clientX,e.clientY)});
+fieldEl.addEventListener("pointermove",e=>{if(!dragging)return;const ev=e.getCoalescedEvents?e.getCoalescedEvents():[];const p=ev.length?ev[ev.length-1]:e;moveHeroTo(p.clientX,p.clientY)});
+fieldEl.addEventListener("pointerup",e=>{dragging=false;
+ const moved=Math.hypot(e.clientX-downX,e.clientY-downY);
+ if(downOnHero&&moved<12&&performance.now()-downT<400&&playing&&!paused)openLarge();
+ downOnHero=false});
+fieldEl.addEventListener("pointercancel",()=>{dragging=false;downOnHero=false});
+buildGearLayers();setGender(gender);renderHome();applyLook();preloadStage();measure();
+/* test hooks (headless verification) */
+window.__hunt={startStage,startDaily,startChallenge,spawnTile,handleTile,goHome,openWard,openLarge,closeLarge,clearTiles,moveHeroTo,buildStage,
+ hero:()=>({x:Math.round(heroX),y:Math.round(heroY),tx:Math.round(heroTX),ty:Math.round(heroTY),tilt:+heroTilt.toFixed(1)}),
+ state:()=>({mode,stage,kind,score,hearts,gems,wordIdx,wordsDone,letterIdx,playing,paused,totalWords,
+  word:order.length?curWord().t:null,target:order.length?nextTarget():null,tiles:tiles.map(t=>t.type+":"+t.ch),
+  order:order.map(o=>o.kind+":"+o.t),
+  largeOpen:$("largeOv").classList.contains("on"),
+  unlocked,completed,shopOwned,scores,earned,worn,gearOwned,gearWorn,heroPick,resume,
+  questions:STAGE_QUESTIONS.map(l=>l.length),
+  uniqueQuestions:new Set(STAGE_QUESTIONS.flat().map(q=>q.t)).size}),
+ tiles:()=>tiles,addGems:n=>{addGems(n);renderWard()},
+ unlockAll:()=>{unlocked=4;store.setItem("huntUnlocked",4);renderHome()},togglePiece,buyPiece,renderWard,toggleGear,pickHero,
+ setHearts:n=>{hearts=n;updateHud()},setTime:n=>{timeLeft=n;updateHud()}};
+</script><!-- i18n -->
+<script>
+/* ===== طبقة لغة الواجهة — لغتي (٢٩ ديسمبر ٢٠٢٦) =====
+   الطفل العربي: كل حاجة زي ما هي بالحرف.
+   الطفل الأعجمي: الواجهة إنجليزي، والحروف والكلمات اللي بيتعلمها بس هي اللي تفضل عربي.
+   الترتيب: ?lang=en ← localStorage['learner_non_arabic'] ← لغة الجهاز ← عربي. */
+(function(){
+ var AD='٠١٢٣٤٥٦٧٨٩';
+ function pick(){
+  try{var q=new URLSearchParams(location.search).get('lang');if(q)return /^en/i.test(q)?'en':'ar';}catch(e){}
+  try{var v=localStorage.getItem('learner_non_arabic');
+   if(v!==null){v=String(v).toLowerCase().trim();
+    if(v==='true'||v==='1'||v==='yes'||v==='on')return 'en';
+    if(v==='false'||v==='0'||v==='no')return 'ar';}}catch(e){}
+  try{var l=(navigator.language||'').toLowerCase();if(l&&l.slice(0,2)!=='ar')return 'en';}catch(e){}
+  return 'ar';
+ }
+ var L=pick();window.__LANG=L;
+ if(L!=='en')return;
+ document.documentElement.lang='en';document.documentElement.dir='ltr';
+ var DICT={
+"ملابس الملك": "King's clothes",
+"ملابس الأميرة": "Princess's clothes",
+"ملابس الملك والمتجر": "King's clothes and shop",
+"ملابس الأميرة والمتجر": "Princess's clothes and shop",
+"صيّاد الحروف": "Letter Hunter",
+"اجمع حروف الكلمة بالترتيب": "Collect the letters of the word in order",
+"ولد": "Boy",
+"بنت": "Girl",
+"رحلة صيّاد الحروف": "Letter Hunter's journey",
+"٤ مراحل • ٢٠٠ سؤال": "4 stages • 200 questions",
+"صيد الحروف": "Catch the letters",
+"ترتيب الحروف": "Letter order",
+"استمع واختر": "Listen and choose",
+"الحرف الناقص": "The missing letter",
+"العب الآن": "Play now",
+"مقفولة": "Locked",
+"مكتملة ✓": "Done ✓",
+"تحدي اليوم": "Daily challenge",
+"٦ أسئلة • مكافأة ٣٠ جوهرة": "6 questions • 30 gems reward",
+"تحدي ٦٠ ثانية": "60-second challenge",
+"اجمع أكبر عدد من الكلمات": "Collect as many words as you can",
+"أنجزته اليوم ✓": "Done today ✓",
+"أكمل المرحلة السابقة أولًا": "Finish the previous stage first",
+"صباح الغابة": "Forest morning",
+"ظهر الواحة": "Oasis noon",
+"مدينة الكتب": "Book city",
+"ليل القصر": "Palace night",
+"المرحلة ١: صباح الغابة": "Stage 1: Forest morning",
+"المرحلة ٢: ظهر الواحة": "Stage 2: Oasis noon",
+"المرحلة ٣: عصر مدينة الكتب": "Stage 3: Book city afternoon",
+"المرحلة ٤: ليل القصر": "Stage 4: Palace night",
+"٢٥ سؤالًا كل مرة من ٥٠ كلمة متجددة": "25 questions each time, from 50 fresh words",
+"٢٥ سؤالًا من ٥٠: ترتيب الحروف وجمل قصيرة": "25 questions from 50: letter order and short sentences",
+"٢٥ سؤالًا من ٥٠: استمع واختر وجمل أطول": "25 questions from 50: listen and choose, longer sentences",
+"٢٥ سؤالًا من ٥٠: جملتان والحرف الناقص": "25 questions from 50: two sentences and the missing letter",
+"حرّك الملك بالسحب": "Drag the King to move",
+"حرّكي الأميرة بالسحب": "Drag the Princess to move",
+"إيقاف مؤقت": "Paused",
+"أكمل اللعب": "Resume",
+"العب من جديد": "Play again",
+"🔊 الصوت": "🔊 Sound",
+"🔇 الصوت": "🔇 Sound",
+"الرئيسية": "Home",
+"خطأ!": "Wrong!",
+"ممتاز!": "Great!",
+"💣 نقص قلب!": "💣 Lost a heart!",
+"❤️ محاولة زيادة": "❤️ Extra try",
+"قلوبك كاملة +١٠": "Hearts are full +10",
+"+٥ جواهر": "+5 gems",
+"انتهت القلوب": "No hearts left",
+"انتهى التحدي": "Challenge over",
+"انتهى الوقت": "Time's up",
+"أحسنت! أكملت المهمة": "Well done! Mission complete",
+"أحسنت!": "Well done!",
+"قنبلة تنقص قلبًا": "A bomb takes a heart",
+"قلب يزيد محاولة": "A heart gives an extra try",
+"حرف ذهبي": "Golden letter",
+"حرف": "Letter",
+"💎 جواهرك:": "💎 Your gems:",
+"اشترِ القطعة بالجواهر أو اكسبها في المرحلة، ثم البسها أو اخلعها": "Buy the piece with gems or earn it in a stage, then wear it or take it off",
+"اختر بطلك": "Choose your hero",
+"البطل حسب المرحلة": "Hero by stage",
+"قطع الملابس": "Clothes",
+"أسلحة ودروع وملابس جديدة": "Weapons, shields and new clothes",
+"خلع كل الملابس": "Take all clothes off",
+"إغلاق": "Close",
+"اختره": "Choose",
+"✓ بطلك": "✓ Your hero",
+"البسه": "Wear it",
+"✓ ملبوس — اخلع": "✓ Worn — take off",
+"سيتغير البطل حسب المرحلة": "The hero changes with the stage",
+"بطلك الآن:": "Your hero now:",
+"جواهرك لا تكفي بعد — أكمل أسئلة واجمع جواهر": "Not enough gems yet — answer more questions and collect gems",
+"جواهرك لا تكفي بعد — أكمل كلمات واجمع جواهر": "Not enough gems yet — finish more words and collect gems",
+"الملك الأخضر": "Green King",
+"الملك الأزرق": "Blue King",
+"ملك الليل": "Night King",
+"الملك الذهبي": "Golden King",
+"الأميرة الخضراء": "Green Princess",
+"الأميرة الزرقاء": "Blue Princess",
+"أميرة الليل": "Night Princess",
+"الأميرة الذهبية": "Golden Princess",
+"الملك": "King",
+"الأميرة": "Princess",
+"الحزام": "Belt",
+"الحذاء": "Shoes",
+"الصديري": "Vest",
+"الوشاح": "Scarf",
+"العباءة": "Cloak",
+"التاج والأجنحة": "Crown and wings",
+"سيف الملك الذهبي": "The King's golden sword",
+"ترس الملك": "The King's shield",
+"درع الصدر الملكي": "Royal chest armour",
+"خوذة الفرسان": "Knight's helmet",
+"عباءة الملوك": "Kings' cloak",
+"حذاء الفرسان": "Knight's boots",
+"حزام الجوهرة": "Jewel belt",
+"أفضل النتائج": "Best scores",
+"لا توجد نتائج بعد": "No scores yet",
+"المرحلة التالية": "Next stage",
+"أكمل": "Continue",
+"مكافأة إكمال المرحلة: +٢٠ جوهرة": "Stage bonus: +20 gems",
+"مكافأة تحدي اليوم: +٣٠ جوهرة": "Daily challenge bonus: +30 gems",
+"مكافأة اليوم أخذتها من قبل": "You already took today's bonus",
+"حيوانات": "Animals",
+"فواكه": "Fruits",
+"خضار": "Vegetables",
+"طعام": "Food",
+"طيور": "Birds",
+"مزرعة": "Farm",
+"بيت": "House",
+"بحر": "Sea",
+"مواصلات": "Transport",
+"طبيعة": "Nature",
+"مدرسة": "School",
+"سماء": "Sky",
+"حشرات": "Insects",
+"غابة": "Forest",
+"أماكن": "Places",
+"أشياء": "Things",
+"ملابس": "Clothes",
+"لعب": "Toys",
+"نباتات": "Plants",
+"فضاء": "Space",
+"تقنية": "Technology",
+"جغرافيا": "Geography",
+"طقس": "Weather",
+"ملوك": "Kings",
+"جملة": "sentence",
+"جملتان": "two sentences",
+"جملة طويلة": "long sentence",
+"اسمع واختر": "Listen and choose",
+"اسمع اللحن": "Hear the tune",
+"جواهرك": "Your gems",
+"الأميرة — اضغط لعرضها كبيرة": "Princess — tap to see her big",
+"الملك — اضغط لعرضه كبيرًا": "King — tap to see him big",
+"الأميرة بزي أخضر وذهبي بأجنحة": "Princess in a green and gold outfit with wings",
+"الملك بزي أخضر وذهبي بأجنحة": "King in a green and gold outfit with wings",
+"القلوب": "Hearts",
+"الوقت المتبقي": "Time left",
+"الصوت": "Sound"
+}, RULES=[
+[/^سؤال (\d+) من (\d+)$/, function(m){return 'Question '+num(m[1])+' of '+num(m[2])}],
+ [/^أكمل (\d+) من ([\d٠-٩]+)$/, function(m){return 'Continue '+num(m[1])+' of '+num(m[2])}],
+ [/^المرحلة ([\d٠-٩]+): (.+)$/, function(m){return 'Stage '+num(m[1])+': '+tr(m[2])}],
+ [/^(.+) • (\d+) حروف$/, function(m){return tr(m[1])+' • '+num(m[2])+' letters'}],
+ [/^(.+) • بالترتيب$/, function(m){return tr(m[1])+' • in order'}],
+ [/^(.+) • رتّب حروف الكلمة$/, function(m){return tr(m[1])+' • put the letters in order'}],
+ [/^(.+) • اجمع حروف الجملة بالترتيب$/, function(m){return tr(m[1])+' • collect the letters of the sentence in order'}],
+ [/^(.+) • اجمع حروف الجملتين بالترتيب$/, function(m){return tr(m[1])+' • collect the letters of both sentences in order'}],
+ [/^(.+) — مكتملة، اضغط للعب من جديد$/, function(m){return tr(m[1])+' — done, tap to play again'}],
+ [/^(.+) — العب الآن$/, function(m){return tr(m[1])+' — play now'}],
+ [/^(.+) — مقفولة، أكمل المرحلة السابقة أولًا$/, function(m){return tr(m[1])+' — locked, finish the previous stage first'}],
+ [/^النقاط: (\d+)$/, function(m){return 'Score: '+num(m[1])}],
+ [/^أسئلة مكتملة: (\d+)(?: من ([\d٠-٩]+))?$/, function(m){return 'Questions done: '+num(m[1])+(m[2]?(' of '+num(m[2])):'')}],
+ [/^إصابات صحيحة: (\d+) — أخطاء: (\d+)$/, function(m){return 'Correct taps: '+num(m[1])+' — wrong: '+num(m[2])}],
+ [/^جواهر كسبتها: \+(\d+)$/, function(m){return 'Gems earned: +'+num(m[1])}],
+ [/^كسبتَ (.+)$/, function(m){return 'You earned '+tr(m[1])}],
+ [/^أكملت (\d+) سؤال$/, function(m){return 'You finished '+num(m[1])+' questions'}],
+ [/^البس القطع بالترتيب: اشترِ (.+) أولًا$/, function(m){return 'Wear the pieces in order: buy '+tr(m[1])+' first'}],
+ [/^(.+) ولبسته ✓$/, function(m){return tr(m[1])+' — bought and worn ✓'}],
+ [/^(.+) ولبستها ✓$/, function(m){return tr(m[1])+' — bought and worn ✓'}],
+ [/^ملابس (.+) والمتجر$/, function(m){return tr(m[1])+' and shop'}],
+ [/^اشترِ والبس 💎 (\d+)$/, function(m){return 'Buy & wear 💎 '+num(m[1])}],
+ [/^بعد (.+) 💎 (\d+)$/, function(m){return 'After '+tr(m[1])+' 💎 '+num(m[1+1])}],
+ [/^المرحلة ([\d٠-٩]+) من ([\d٠-٩]+)$/, function(m){return 'Stage '+num(m[1])+' of '+num(m[2])}],
+ [/^(\d+) سؤال$/, function(m){return num(m[1])+' questions'}],
+ [/^★ (\d+) — (\d+) سؤال$/, function(m){return '★ '+num(m[1])+' — '+num(m[2])+' questions'}],
+ [/^[٠-٩]+$/, function(m){return num(m[0])}],
+ [/^حرف ذهبي (.+)$/, function(m){return 'golden letter '+m[1]}],
+ [/^حرف (.+)$/, function(m){return 'letter '+m[1]}],
+ [/^المرحلة ([\d٠-٩]+)$/, function(m){return 'Stage '+num(m[1])}],
+ [/^(.+) — مقفولة، أكمل المرحلة السابقة أولًا$/, function(m){return tr(m[1])+' — locked, finish the previous stage first'}]
+]
+, CONTENT={}, FIXES=
+function(){
+ var st=document.createElement('style');
+ st.textContent='html[lang="en"] .homeTitle{font-size:42px}'
+  +'html[lang="en"] .homeSub{font-size:15px}'
+  +'html[lang="en"] .stagesPill{white-space:nowrap;font-size:10.5px}'
+  +'html[lang="en"] .chSub{font-size:10.5px}'
+  +'html[lang="en"] .chMain{font-size:14px}'
+  +'html[lang="en"] #stageList button{padding-top:2px;padding-bottom:2px}';
+ document.head.appendChild(st);
+}
+;
+ window.__i18n={lang:L,tr:function(x){return tr(x)},dict:DICT,walk:function(e){walk(e)},start:start};
+ function num(s){return String(s).replace(/[٠-٩]/g,function(c){return String(AD.indexOf(c))})}
+ function _tr(s){
+  var t=s.trim();if(!t)return s;
+  if(CONTENT&&CONTENT[t])return s;
+  var h=DICT[t];if(h!==undefined)return h;
+  for(var i=0;i<RULES.length;i++){var m=t.match(RULES[i][0]);if(m)return RULES[i][1].call(null,m)}
+  /* جملة مركّبة: «أ — ب — ج» أو «أ • ب» — نترجم كل جزء لوحده */
+  var seps=[' — ',' • ',' · ','، '];
+  for(var k=0;k<seps.length;k++){
+   if(t.indexOf(seps[k])<0)continue;
+   var parts=t.split(seps[k]),ch=false,outp=[];
+   for(var q=0;q<parts.length;q++){var one=parts[q].trim();var o2=_tr(one);if(o2!==one)ch=true;outp.push(o2)}
+   if(ch)return outp.join(seps[k]);
+  }
+  return s;
+ }
+ /* عزل اتجاهي: الحرف العربي داخل جملة إنجليزي بيلخبط ترتيب الأرقام والعلامات.
+    بنحط LRM بعد كل مقطع عربي في نص مختلط، فيثبت اتجاه الجملة لاتيني. */
+ function bidi(s){
+  if(typeof s!=='string')return s;
+  if(!/[\u0600-\u06FF]/.test(s)||!/[A-Za-z]/.test(s))return s;
+  s=String(s).replace(/\u200E/g,'');
+  return s.replace(/([\u0600-\u06FF]+)/g,'$1\u200E');
+ }
+ function tr(s){return bidi(_tr(String(s).replace(/\u200E/g,'')))}
+ var mine=new WeakMap();
+ function fixText(n){
+  if(n.nodeType!==3)return;
+  var cur=n.nodeValue;if(!cur||!cur.trim())return;
+  if(mine.get(n)===cur)return;
+  var lead=(cur.match(/^\s*/)||[''])[0], trail=(cur.match(/\s*$/)||[''])[0];
+  var out=lead+tr(cur)+trail;
+  if(out!==cur){mine.set(n,out);n.nodeValue=out;}
+ }
+ function fixAttr(e){
+  if(!e.getAttribute)return;
+  for(var i=0;i<ATTRS.length;i++){var a=ATTRS[i],v=e.getAttribute(a);
+   if(!v||!v.trim())continue;var o=tr(v);if(o!==v)e.setAttribute(a,o);}
+ }
+ var ATTRS=['aria-label','title','placeholder','alt'];
+ function walk(root){
+  if(!root)return;
+  if(root.nodeType===3){fixText(root);return}
+  if(root.nodeType!==1)return;
+  if(root.nodeName==='SCRIPT'||root.nodeName==='STYLE')return;
+  fixAttr(root);
+  var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,{
+   acceptNode:function(n){return (n.nodeName==='SCRIPT'||n.nodeName==='STYLE')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}
+  });
+  var n;while((n=tw.nextNode())){if(n.nodeType===3)fixText(n);else fixAttr(n);}
+ }
+ function start(){
+  if(!document.body)return;
+  walk(document.body);
+  document.title=tr(document.title);
+  try{FIXES&&FIXES()}catch(e){}
+  new MutationObserver(function(ms){
+   for(var i=0;i<ms.length;i++){var m=ms[i];
+    if(m.type==='characterData'){fixText(m.target);continue}
+    if(m.type==='attributes'){fixAttr(m.target);continue}
+    for(var j=0;j<m.addedNodes.length;j++){var a=m.addedNodes[j];
+     if(a.nodeType===3)fixText(a);else if(a.nodeType===1)walk(a);}
+   }
+  }).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','alt','placeholder']});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+
+<!-- /i18n -->
+</body></html>

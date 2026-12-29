@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لعبة تجميع الاسم</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#0D3B26;overflow:hidden}
+  #g{display:block;position:absolute;top:0;left:0;border:0;
+      width:100%;height:100%}
+  /* أزرار الحاوية: سهم رجوع + «من غير اسم». ملفات اللعبة نفسها مش متلمسة،
+     والحاوية هي اللي بترسمهم فوق الإطار (طلب الوالد ٢٩ ديسمبر ٢٠٢٦). */
+  #hostBar{position:absolute;top:0;right:0;left:0;z-index:5;
+      display:flex;align-items:center;justify-content:space-between;
+      /* الشريط تحت حلقات اللعبة اللي في الركن (كان «من غير اسم» بيتغطى
+         بحلقة اللعبة الخضرا — ٢٩ ديسمبر ٢٠٢٦). */
+      padding:54px 12px 0;pointer-events:none;
+      font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+  #hostBar>*{pointer-events:auto}
+  #hostBack{width:42px;height:42px;border-radius:50%;border:0;
+      background:rgba(4,32,20,.72);color:#EAF7F1;font-size:20px;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 2px 8px rgba(0,0,0,.35);cursor:pointer;
+      -webkit-tap-highlight-color:transparent}
+  #hostSkip{border:1px solid rgba(234,247,241,.45);border-radius:999px;
+      background:rgba(4,32,20,.72);color:#EAF7F1;font-size:14px;font-weight:600;
+      padding:9px 16px;cursor:pointer;
+      -webkit-tap-highlight-color:transparent}
+  #hostBack:active,#hostSkip:active{transform:scale(.96)}
+</style>
+</head>
+<body>
+<iframe id="g" title="لعبة تجميع الاسم" allow="autoplay; fullscreen"></iframe>
+<div id="hostBar">
+  <button id="hostBack" type="button" aria-label="رجوع" title="رجوع">&#8594;</button>
+  <button id="hostSkip" type="button">من غير اسم</button>
+</div>
+<script>
+/* حاوية اللعبة — ملف من برّه اللعبة، ملفات اللعبة نفسها مش متلمسة.
+   بتقرا حالة اللعبة من الـDOM وتبعتّها للتطبيق:
+   - على الويب: postMessage للأب.
+   - على الموبايل (WebView): قناة LughatiHost + window.__lughati.probe(). */
+(function(){
+  var g = document.getElementById('g');
+  var last = '';
+  // مصدر اللعبة: الأونلاين (افتراضي) أو نسخة الأصول المحلية (احتياطي/للمشتري).
+  var q = new URLSearchParams(location.search);
+  g.src = q.get('src') || 'name/index.html';
+  // لغة اللعبة: التطبيق بيبعت `lang=en` للحاوية لما الطفل أعجمي، والحاوية
+  // بتنقلها للعبة في لينكها. الحاوية مش بتغيّر أي حاجة في اللعبة نفسها —
+  // لو اللعبة مش فاهمة الباراميتر بتتجاهله زي ما هو.
+  var lang = q.get('lang') || '';
+  if (lang) {
+    g.src += (g.src.indexOf('?') >= 0 ? '&' : '?') + 'lang=' + encodeURIComponent(lang);
+  }
+  // تصغير بسيط لمقاس اللعبة (من غير أي لمس للعبة): الإطار بيتوسّع منطقيًا
+  // وبعدين بيتصغّر بصريًا، فالمحتوى يبان أصغر ومريح في نفس المساحة.
+  // تصغير الحاوية اتشال (قرار محمد ٢٩ ديسمبر: «ما تصغرهاش كده»). الشاشة
+  // بقت بمقاسها الكامل زي الأصل، واللي بيتغيّر هو كاميرا اللعبة نفسها.
+  //
+  // «تبعيد الكاميرا» = تصغير CAM بتاعة اللعبة (كاميرا اللعبة: كل ما CAM
+  // يقل، العالم يبان أوسع). CAM متغير عام في سكربت اللعبة، فبنعدّله من
+  // هنا من غير أي لمس لملفاتها. العناصر اللي مش على الكانفس (الأزرار
+  // والعداد) بتفضل بمقاسها لأنها DOM مش بتتأثر بـCAM.
+  var cam = parseFloat(q.get('cam') || '');
+  if (!(cam >= 0.6 && cam <= 1.6)) cam = 0;
+  function applyCam(){
+    try {
+      var w = g.contentWindow;
+      if (!w || typeof w.CAM === 'undefined') return false;
+      if (!cam) return true;
+      if (Math.abs(w.CAM - cam) > 0.001) {
+        w.CAM = cam;
+        try { w.VW = w.innerWidth / cam; w.VH = w.innerHeight / cam; } catch(e) {}
+      }
+      return true;
+    } catch(e) { return false; }
+  }
+  g.addEventListener('load', function(){
+    applyCam();
+    try { g.contentWindow.addEventListener('resize', applyCam); } catch(e) {}
+    var tries = 0;
+    var t = setInterval(function(){ if (applyCam() || ++tries > 40) clearInterval(t); }, 250);
+  });
+
+  function send(msg){
+    try { if (window.LughatiHost) window.LughatiHost.postMessage(msg); } catch(e) {}
+    try { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); } catch(e) {}
+    // على الويب التطبيق بيقرا الحالة من localStorage (نفس الأصل) — أبسط وأوثق.
+    try {
+      if (msg.indexOf('LUGHATI_NAME:') === 0) localStorage.setItem('lughati_game_name', msg.slice(13));
+      else if (msg === 'LUGHATI_ENTER') localStorage.setItem('lughati_game_enter', '1');
+    } catch(e) {}
+  }
+  function doc(){
+    try { return g.contentDocument || null; } catch(e) { return null; }
+  }
+  function probe(){
+    var d = doc(); if (!d) return null;
+    var n = d.getElementById('nameInput');
+    var s = d.getElementById('startScreen');
+    var e = d.getElementById('endScreen');
+    return {
+      n: n ? n.value : '',
+      started: s ? !s.classList.contains('hidden') : false,
+      ended: e ? !e.classList.contains('hidden') : false
+    };
+  }
+  // سهم الرجوع و«من غير اسم»: بيبلّغوا التطبيق من برّه اللعبة.
+  // اللعبة نفسها مش عارفة بيهم ومفيش أي تعديل فيها.
+  function hostSignal(kind){
+    try { if (window.LughatiHost) window.LughatiHost.postMessage('LUGHATI_' + kind); } catch(e) {}
+    try { if (window.parent && window.parent !== window) window.parent.postMessage('LUGHATI_' + kind, '*'); } catch(e) {}
+    try {
+      if (kind === 'BACK') localStorage.setItem('lughati_game_back', '1');
+      else localStorage.setItem('lughati_game_skip', '1');
+    } catch(e) {}
+  }
+  var bBack = document.getElementById('hostBack');
+  if (bBack) bBack.addEventListener('click', function(){ hostSignal('BACK'); });
+  var bSkip = document.getElementById('hostSkip');
+  if (bSkip) bSkip.addEventListener('click', function(){ hostSignal('SKIP'); });
+
+  window.__lughati = {
+    probe: function(){ var st = probe(); return st ? JSON.stringify(st) : ''; }
+  };
+
+  setInterval(function(){
+    var st = probe(); if (!st) return;
+    if ((st.started || st.ended) && st.n && st.n !== last) {
+      last = st.n;
+      send('LUGHATI_NAME:' + st.n);
+    }
+  }, 350);
+
+  setInterval(function(){
+    var d = doc(); if (!d) return;
+    var b = d.getElementById('enterBtn');
+    if (b && !b.__lughatiHost) {
+      b.__lughatiHost = 1;
+      b.addEventListener('click', function(){ send('LUGHATI_ENTER'); });
+    }
+  }, 400);
+})();
+</script>
+</body>
+</html>
