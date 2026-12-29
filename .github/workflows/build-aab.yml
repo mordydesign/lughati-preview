@@ -20,6 +20,13 @@ jobs:
         with:
           flutter-version: 3.50.3
           channel: stable
+      - name: Tune Gradle for CI
+        working-directory: src
+        run: |
+          sed -i '/^org.gradle.jvmargs/d' android/gradle.properties
+          echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" >> android/gradle.properties
+          echo "org.gradle.workers.max=4" >> android/gradle.properties
+          cat android/gradle.properties
       - name: Build signed AAB
         working-directory: src
         run: |
