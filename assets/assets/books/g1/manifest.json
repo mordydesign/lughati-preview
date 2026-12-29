@@ -1,0 +1,286 @@
+{
+  "id": "g1",
+  "title": "كتاب اللغة العربية — الصف الأول",
+  "grade": "G1",
+  "pages": 540,
+  "pageWidth": 1280,
+  "pageHeight": 720,
+  "format": "webp",
+  "base": null,
+  "sample": [
+    "a",
+    "b"
+  ],
+  "units": [
+    {
+      "id": "a",
+      "title": "حرف الألف",
+      "letter": 0,
+      "first": 19,
+      "last": 31,
+      "pages": 13,
+      "kind": "letter"
+    },
+    {
+      "id": "b",
+      "title": "حرف الباء",
+      "letter": 1,
+      "first": 32,
+      "last": 43,
+      "pages": 12,
+      "kind": "letter"
+    },
+    {
+      "id": "m",
+      "title": "حرف الميم",
+      "letter": 23,
+      "first": 44,
+      "last": 59,
+      "pages": 16,
+      "kind": "letter"
+    },
+    {
+      "id": "h",
+      "title": "حرف الحاء",
+      "letter": 5,
+      "first": 60,
+      "last": 76,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "j",
+      "title": "حرف الجيم",
+      "letter": 4,
+      "first": 77,
+      "last": 93,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "d",
+      "title": "حرف الدال",
+      "letter": 7,
+      "first": 94,
+      "last": 110,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "kh",
+      "title": "حرف الخاء",
+      "letter": 6,
+      "first": 111,
+      "last": 127,
+      "pages": 17,
+      "kind": "letter"
+    },
+    {
+      "id": "t",
+      "title": "حرف التاء",
+      "letter": 2,
+      "first": 128,
+      "last": 156,
+      "pages": 29,
+      "kind": "letter"
+    },
+    {
+      "id": "l",
+      "title": "حرف اللام",
+      "letter": 22,
+      "first": 157,
+      "last": 171,
+      "pages": 15,
+      "kind": "letter"
+    },
+    {
+      "id": "s",
+      "title": "حرف السين",
+      "letter": 11,
+      "first": 172,
+      "last": 190,
+      "pages": 19,
+      "kind": "letter"
+    },
+    {
+      "id": "n",
+      "title": "حرف النون",
+      "letter": 24,
+      "first": 191,
+      "last": 209,
+      "pages": 19,
+      "kind": "letter"
+    },
+    {
+      "id": "r",
+      "title": "حرف الراء",
+      "letter": 9,
+      "first": 210,
+      "last": 229,
+      "pages": 20,
+      "kind": "letter"
+    },
+    {
+      "id": "f",
+      "title": "حرف الفاء",
+      "letter": 19,
+      "first": 230,
+      "last": 248,
+      "pages": 19,
+      "kind": "letter"
+    },
+    {
+      "id": "k",
+      "title": "حرف الكاف",
+      "letter": 21,
+      "first": 249,
+      "last": 267,
+      "pages": 19,
+      "kind": "letter"
+    },
+    {
+      "id": "q",
+      "title": "حرف القاف",
+      "letter": 20,
+      "first": 268,
+      "last": 286,
+      "pages": 19,
+      "kind": "letter"
+    },
+    {
+      "id": "body",
+      "title": "وحدة أحب جسمي",
+      "letter": -1,
+      "first": 287,
+      "last": 300,
+      "pages": 14,
+      "kind": "theme"
+    },
+    {
+      "id": "y",
+      "title": "حرف الياء",
+      "letter": 27,
+      "first": 301,
+      "last": 313,
+      "pages": 13,
+      "kind": "letter"
+    },
+    {
+      "id": "ain",
+      "title": "حرف العين",
+      "letter": 17,
+      "first": 314,
+      "last": 327,
+      "pages": 14,
+      "kind": "letter"
+    },
+    {
+      "id": "sh",
+      "title": "حرف الشين",
+      "letter": 12,
+      "first": 328,
+      "last": 345,
+      "pages": 18,
+      "kind": "letter"
+    },
+    {
+      "id": "w",
+      "title": "حرف الواو",
+      "letter": 26,
+      "first": 346,
+      "last": 366,
+      "pages": 21,
+      "kind": "letter"
+    },
+    {
+      "id": "ha",
+      "title": "حرف الهاء",
+      "letter": 25,
+      "first": 367,
+      "last": 384,
+      "pages": 18,
+      "kind": "letter"
+    },
+    {
+      "id": "dh",
+      "title": "حرف الذال",
+      "letter": 8,
+      "first": 385,
+      "last": 406,
+      "pages": 22,
+      "kind": "letter"
+    },
+    {
+      "id": "za",
+      "title": "حرف الظاء",
+      "letter": 16,
+      "first": 407,
+      "last": 427,
+      "pages": 21,
+      "kind": "letter"
+    },
+    {
+      "id": "school",
+      "title": "وحدة مدرستي",
+      "letter": -1,
+      "first": 428,
+      "last": 451,
+      "pages": 24,
+      "kind": "theme"
+    },
+    {
+      "id": "z",
+      "title": "حرف الزاي",
+      "letter": 10,
+      "first": 452,
+      "last": 464,
+      "pages": 13,
+      "kind": "letter"
+    },
+    {
+      "id": "ta",
+      "title": "حرف الطاء",
+      "letter": 15,
+      "first": 465,
+      "last": 478,
+      "pages": 14,
+      "kind": "letter"
+    },
+    {
+      "id": "sa",
+      "title": "حرف الصاد",
+      "letter": 13,
+      "first": 479,
+      "last": 494,
+      "pages": 16,
+      "kind": "letter"
+    },
+    {
+      "id": "da",
+      "title": "حرف الضاد",
+      "letter": 14,
+      "first": 495,
+      "last": 508,
+      "pages": 14,
+      "kind": "letter"
+    },
+    {
+      "id": "tha",
+      "title": "حرف الثاء",
+      "letter": 3,
+      "first": 509,
+      "last": 517,
+      "pages": 9,
+      "kind": "letter"
+    },
+    {
+      "id": "gh",
+      "title": "حرف الغين",
+      "letter": 18,
+      "first": 518,
+      "last": 540,
+      "pages": 23,
+      "kind": "letter"
+    }
+  ]
+}

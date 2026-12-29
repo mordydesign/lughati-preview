@@ -1,0 +1,3202 @@
+{
+ "version": 1,
+ "generated_at": "2026-12-09T01:40:40Z",
+ "base": "https://mordy-templates.pages.dev",
+ "source_page": "https://mordy-templates.pages.dev/lessons",
+ "count": 88,
+ "sections": [
+  {
+   "id": "books",
+   "label": "الكتب",
+   "count": 49,
+   "label_en": "Books"
+  },
+  {
+   "id": "teachers",
+   "label": "مدرسين",
+   "count": 32,
+   "label_en": "Teachers"
+  },
+  {
+   "id": "uni",
+   "label": "جامعي وأبحاث",
+   "count": 5,
+   "label_en": "University & research"
+  },
+  {
+   "id": "students",
+   "label": "طلاب",
+   "count": 2,
+   "label_en": "Students"
+  }
+ ],
+ "note": "Relative fields (thumbnail) resolve against base. url/file_url are null until a lesson has its own page or file; set them in lessons-meta.json.",
+ "lessons": [
+  {
+   "id": "l-b87cb578",
+   "title": "كتاب الصف الأول — المنهج السعودي",
+   "section": "books",
+   "section_label": "الكتب",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": null,
+   "thumbnail": "/assets/book-saudi.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/book-saudi.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1",
+   "path": "/book/saudi-g1",
+   "file_url": "https://mordy-templates.pages.dev/dl/saudi-g1-sample.pdf",
+   "description": "كتاب الحروف للصف الأول بمنهج السعودية: ٣٤٦ شريحة و١٨ درسًا.",
+   "keywords": "كتاب الصف الأول المنهج السعودي اللغة العربية الصف الأول عربي ٣٤٦ شريحة ١٨ حرفًا تحميل PDF الصف الأول اللغة العربية عربي",
+   "title_en": "Grade 1 Book: Saudi Curriculum",
+   "description_en": "A letters book for Grade 1 following the Saudi curriculum: 346 slides and 18 lessons.",
+   "keywords_en": "Grade 1 book، Saudi curriculum، Arabic letters، Grade 1، Arabic language، 346 slides، 18 letters، PDF download"
+  },
+  {
+   "id": "l-023521a5",
+   "title": "كتاب الصف الأول — المنهج المصري",
+   "section": "books",
+   "section_label": "الكتب",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": null,
+   "thumbnail": "/assets/book-egy.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/book-egy.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1",
+   "path": "/book/egy-g1",
+   "file_url": "https://mordy-templates.pages.dev/dl/egy-g1-sample.pdf",
+   "description": "كتاب الحروف للصف الأول بمنهج مصر: ٥٤٠ شريحة و٢٨ حرفًا.",
+   "keywords": "كتاب الصف الأول المنهج المصري اللغة العربية الصف الأول عربي ٥٤٠ شريحة ٢٨ حرفًا تحميل PDF الصف الأول اللغة العربية عربي",
+   "title_en": "Grade 1 Book: Egyptian Curriculum",
+   "description_en": "A letters book for Grade 1 following the Egyptian curriculum: 540 slides and 28 letters.",
+   "keywords_en": "Grade 1 book، Egyptian curriculum، Arabic letters، Grade 1، Arabic language، 540 slides، 28 letters، PDF download"
+  },
+  {
+   "id": "l-ac23b409",
+   "title": "حروفي العربية — نموذج معاينة (١٣ صفحة)",
+   "section": "books",
+   "section_label": "الكتب",
+   "group": "sample",
+   "group_label": "نماذج",
+   "grade": null,
+   "grade_code": null,
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": null,
+   "thumbnail": "/assets/kg1-L95j7z-5.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/kg1-L95j7z-5.webp",
+   "url": "https://mordy-templates.pages.dev/dl/hurufi-13-pages.pdf",
+   "path": "/lesson/l-ac23b409",
+   "file_url": "https://mordy-templates.pages.dev/dl/hurufi-13-pages.pdf",
+   "description": "أول ١٣ صفحة من كتاب «حروفي العربية»: الغلاف و١٢ حرفًا، تحميل PDF مباشر.",
+   "keywords": "حروفي العربية نموذج 13 صفحة روضة رياض أطفال اللغة العربية عربي تحميل PDF روضة اللغة العربية عربي",
+   "title_en": "My Arabic Letters: 13-Page Sample",
+   "description_en": "The first 13 pages of the My Arabic Letters book: the cover and 12 letters, with a direct PDF download.",
+   "keywords_en": "My Arabic Letters، 13-page sample، kindergarten، preschool، Arabic letters، PDF download"
+  },
+  {
+   "id": "l-426bdfb9",
+   "title": "Saudi Aramco PMS",
+   "section": "students",
+   "section_label": "طلاب",
+   "group": "students",
+   "group_label": null,
+   "grade": null,
+   "grade_code": null,
+   "subject": "الإنجليزية",
+   "subject_code": "english",
+   "curriculum": null,
+   "language": "en",
+   "slides": 17,
+   "thumbnail": "/assets/08-5c8eeca3-s3-CuHyK5lY.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/08-5c8eeca3-s3-CuHyK5lY.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-426bdfb9",
+   "path": "/lesson/l-426bdfb9",
+   "file_url": null,
+   "description": "عرض للطلاب بتصميم جاهز للتعديل.",
+   "keywords": "Saudi Aramco PMS للطلاب عرض للطلاب بتصميم جاهز للتعديل. للطلاب إنجليزي",
+   "title_en": "Saudi Aramco PMS",
+   "description_en": "A presentation for students with a design ready to edit.",
+   "keywords_en": "Saudi Aramco PMS، student presentation، for students، ready to edit، English"
+  },
+  {
+   "id": "l-b0fe09a6",
+   "title": "الذكاء الاصطناعي والتنمية المستدامة",
+   "section": "uni",
+   "section_label": "جامعي وأبحاث",
+   "group": "research",
+   "group_label": null,
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 15,
+   "thumbnail": "/assets/06-be36ef89-s1-BgMm93tG.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/06-be36ef89-s1-BgMm93tG.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-b0fe09a6",
+   "path": "/lesson/l-b0fe09a6",
+   "file_url": null,
+   "description": "عرض بحثي بتصميم احترافي للجامعة.",
+   "keywords": "الذكاء الاصطناعي والتنمية المستدامة جامعي وأبحاث عرض بحثي بتصميم احترافي للجامعة. جامعي وأبحاث عربي",
+   "title_en": "Artificial Intelligence and Sustainable Development",
+   "description_en": "A research presentation with a professional design for university.",
+   "keywords_en": "Artificial intelligence، sustainable development، university research، research presentation، university، Arabic"
+  },
+  {
+   "id": "l-2b28b3c1",
+   "title": "الحوسبة السحابية وأثرها في تطوير نظم المعلومات",
+   "section": "uni",
+   "section_label": "جامعي وأبحاث",
+   "group": "research",
+   "group_label": null,
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 15,
+   "thumbnail": "/assets/05-bf841ad6-s1-BGCClh1x.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/05-bf841ad6-s1-BGCClh1x.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-2b28b3c1",
+   "path": "/lesson/l-2b28b3c1",
+   "file_url": null,
+   "description": "عرض بحثي بتصميم احترافي للجامعة.",
+   "keywords": "الحوسبة السحابية وأثرها في تطوير نظم المعلومات جامعي وأبحاث عرض بحثي بتصميم احترافي للجامعة. جامعي وأبحاث عربي",
+   "title_en": "Cloud Computing and Its Impact on Developing Information Systems",
+   "description_en": "A research presentation with a professional design for university.",
+   "keywords_en": "Cloud computing، information systems، university research، research presentation، university، Arabic"
+  },
+  {
+   "id": "l-2c398fd7",
+   "title": "مضيق هرمز والصراعات الدولية",
+   "section": "uni",
+   "section_label": "جامعي وأبحاث",
+   "group": "research",
+   "group_label": null,
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 11,
+   "thumbnail": "/assets/04-86d8c796-s1-Cwv_al14.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/04-86d8c796-s1-Cwv_al14.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-2c398fd7",
+   "path": "/lesson/l-2c398fd7",
+   "file_url": null,
+   "description": "عرض بحثي بتصميم احترافي للجامعة.",
+   "keywords": "مضيق هرمز والصراعات الدولية جامعي وأبحاث عرض بحثي بتصميم احترافي للجامعة. جامعي وأبحاث عربي",
+   "title_en": "The Strait of Hormuz and International Conflicts",
+   "description_en": "A research presentation with a professional design for university.",
+   "keywords_en": "Strait of Hormuz، international conflicts، university research، research presentation، university، Arabic"
+  },
+  {
+   "id": "l-b496f8bc",
+   "title": "لعبة الأمثال",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "games",
+   "group_label": "مسابقات وألعاب",
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 18,
+   "thumbnail": "/assets/02-2ee3b4a8-s1-CHRp9YLJ.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/02-2ee3b4a8-s1-CHRp9YLJ.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-b496f8bc",
+   "path": "/lesson/l-b496f8bc",
+   "file_url": null,
+   "description": "عرض تفاعلي بأسئلة وتحدي، مناسب للفصل.",
+   "keywords": "لعبة الأمثال مسابقات وألعاب عرض تفاعلي بأسئلة وتحدي، مناسب للفصل. مسابقات وألعاب عربي",
+   "title_en": "The Proverbs Game",
+   "description_en": "An interactive presentation with questions and a challenge, suitable for the classroom.",
+   "keywords_en": "Proverbs game، quizzes and games، interactive presentation، questions and challenge، classroom، Arabic"
+  },
+  {
+   "id": "l-92a7dd1e",
+   "title": "Restore X",
+   "section": "uni",
+   "section_label": "جامعي وأبحاث",
+   "group": "research",
+   "group_label": null,
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 15,
+   "thumbnail": "/assets/07-64558f3a-s1-D6f643_E.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/07-64558f3a-s1-D6f643_E.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-92a7dd1e",
+   "path": "/lesson/l-92a7dd1e",
+   "file_url": null,
+   "description": "عرض بحثي بتصميم احترافي للجامعة.",
+   "keywords": "Restore X جامعي وأبحاث عرض بحثي بتصميم احترافي للجامعة. جامعي وأبحاث عربي",
+   "title_en": "Restore X",
+   "description_en": "A research presentation with a professional design for university.",
+   "keywords_en": "Restore X، university research، research presentation، university، Arabic"
+  },
+  {
+   "id": "l-792d7a6b",
+   "title": "أساسيات الحاسب الآلي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "general",
+   "group_label": "عروض متنوعة",
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 37,
+   "thumbnail": "/assets/09-d7183400-s1-D4Yjmlls.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/09-d7183400-s1-D4Yjmlls.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-792d7a6b",
+   "path": "/lesson/l-792d7a6b",
+   "file_url": null,
+   "description": "عرض جاهز للفصل بتصميم متناسق.",
+   "keywords": "أساسيات الحاسب الآلي عروض متنوعة عرض جاهز للفصل بتصميم متناسق. عروض متنوعة عربي",
+   "title_en": "Computer Basics",
+   "description_en": "A presentation ready for the classroom with a consistent design.",
+   "keywords_en": "Computer basics، general presentations، ready for the classroom، consistent design، Arabic"
+  },
+  {
+   "id": "l-13156b27",
+   "title": "كويز المد بالياء",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "games",
+   "group_label": "مسابقات وألعاب",
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/01-caa8ce43-s1-Dtj63pVX.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/01-caa8ce43-s1-Dtj63pVX.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-13156b27",
+   "path": "/lesson/l-13156b27",
+   "file_url": null,
+   "description": "عرض تفاعلي بأسئلة وتحدي، مناسب للفصل.",
+   "keywords": "كويز المد بالياء مسابقات وألعاب عرض تفاعلي بأسئلة وتحدي، مناسب للفصل. مسابقات وألعاب عربي",
+   "title_en": "Long Vowel with Yaa Quiz",
+   "description_en": "An interactive presentation with questions and a challenge, suitable for the classroom.",
+   "keywords_en": "Long vowel with yaa، quiz، quizzes and games، interactive presentation، classroom، Arabic"
+  },
+  {
+   "id": "l-a0f732bb",
+   "title": "النقد الأكاديمي (أثر البيئة المدرسية على جودة التعليم الابتدائي)",
+   "section": "uni",
+   "section_label": "جامعي وأبحاث",
+   "group": "research",
+   "group_label": null,
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 11,
+   "thumbnail": "/assets/03-4f4f554e-s1-B0Zu-1IV.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/03-4f4f554e-s1-B0Zu-1IV.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-a0f732bb",
+   "path": "/lesson/l-a0f732bb",
+   "file_url": null,
+   "description": "عرض بحثي بتصميم احترافي للجامعة.",
+   "keywords": "النقد الأكاديمي (أثر البيئة المدرسية على جودة التعليم الابتدائي) جامعي وأبحاث عرض بحثي بتصميم احترافي للجامعة. جامعي وأبحاث عربي",
+   "title_en": "Academic Critique (The Impact of the School Environment on Primary Education Quality)",
+   "description_en": "A research presentation with a professional design for university.",
+   "keywords_en": "Academic critique، school environment، primary education quality، university research، research presentation، university، Arabic"
+  },
+  {
+   "id": "l-71f17413",
+   "title": "استراتيجية التعلم التعاوني",
+   "section": "students",
+   "section_label": "طلاب",
+   "group": "students",
+   "group_label": null,
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 32,
+   "thumbnail": "/assets/10-7d635aae-s1-BaNwNhQ2.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/10-7d635aae-s1-BaNwNhQ2.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-71f17413",
+   "path": "/lesson/l-71f17413",
+   "file_url": null,
+   "description": "عرض للطلاب بتصميم جاهز للتعديل.",
+   "keywords": "استراتيجية التعلم التعاوني للطلاب عرض للطلاب بتصميم جاهز للتعديل. للطلاب عربي",
+   "title_en": "Cooperative Learning Strategy",
+   "description_en": "A presentation for students with a design ready to edit.",
+   "keywords_en": "Cooperative learning strategy، student presentation، for students، ready to edit، Arabic"
+  },
+  {
+   "id": "l-d492a8cf",
+   "title": "الماء كمذيب قوي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "general",
+   "group_label": "عروض متنوعة",
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/11-a263cdd2-s1-DWKiSJYk.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/11-a263cdd2-s1-DWKiSJYk.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-d492a8cf",
+   "path": "/lesson/l-d492a8cf",
+   "file_url": null,
+   "description": "عرض جاهز للفصل بتصميم متناسق.",
+   "keywords": "الماء كمذيب قوي عروض متنوعة عرض جاهز للفصل بتصميم متناسق. عروض متنوعة عربي",
+   "title_en": "Water as a Strong Solvent",
+   "description_en": "A presentation ready for the classroom with a consistent design.",
+   "keywords_en": "Water as a solvent، general presentations، ready for the classroom، consistent design، Arabic"
+  },
+  {
+   "id": "l-c915ea37",
+   "title": "Quick Quiz: States of Matter",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "games",
+   "group_label": "مسابقات وألعاب",
+   "grade": null,
+   "grade_code": null,
+   "subject": "الإنجليزية",
+   "subject_code": "english",
+   "curriculum": null,
+   "language": "en",
+   "slides": 13,
+   "thumbnail": "/assets/12-a263cdd2-s15-Ct-txVoE.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/12-a263cdd2-s15-Ct-txVoE.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-c915ea37",
+   "path": "/lesson/l-c915ea37",
+   "file_url": null,
+   "description": "عرض تفاعلي بأسئلة وتحدي، مناسب للفصل.",
+   "keywords": "Quick Quiz: States of Matter مسابقات وألعاب عرض تفاعلي بأسئلة وتحدي، مناسب للفصل. مسابقات وألعاب إنجليزي",
+   "title_en": "Quick Quiz: States of Matter",
+   "description_en": "An interactive presentation with questions and a challenge, suitable for the classroom.",
+   "keywords_en": "States of matter، quick quiz، quizzes and games، interactive presentation، classroom، English"
+  },
+  {
+   "id": "l-1d69dacf",
+   "title": "مسابقة عملة السعودية",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "games",
+   "group_label": "مسابقات وألعاب",
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 5,
+   "thumbnail": "/assets/13-8c2b3d43-s1-CQYfRdf7.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/13-8c2b3d43-s1-CQYfRdf7.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-1d69dacf",
+   "path": "/lesson/l-1d69dacf",
+   "file_url": null,
+   "description": "عرض تفاعلي بأسئلة وتحدي، مناسب للفصل.",
+   "keywords": "مسابقة عملة السعودية مسابقات وألعاب عرض تفاعلي بأسئلة وتحدي، مناسب للفصل. مسابقات وألعاب عربي",
+   "title_en": "Saudi Currency Quiz",
+   "description_en": "An interactive presentation with questions and a challenge, suitable for the classroom.",
+   "keywords_en": "Saudi currency، currency quiz، quizzes and games، interactive presentation، classroom، Arabic"
+  },
+  {
+   "id": "l-77190dce",
+   "title": "مسابقة عملة الكويت",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "games",
+   "group_label": "مسابقات وألعاب",
+   "grade": null,
+   "grade_code": null,
+   "subject": null,
+   "subject_code": null,
+   "curriculum": null,
+   "language": "ar",
+   "slides": 5,
+   "thumbnail": "/assets/14-8c2b3d43-s6-BUKoih5D.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/14-8c2b3d43-s6-BUKoih5D.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-77190dce",
+   "path": "/lesson/l-77190dce",
+   "file_url": null,
+   "description": "عرض تفاعلي بأسئلة وتحدي، مناسب للفصل.",
+   "keywords": "مسابقة عملة الكويت مسابقات وألعاب عرض تفاعلي بأسئلة وتحدي، مناسب للفصل. مسابقات وألعاب عربي",
+   "title_en": "Kuwaiti Currency Quiz",
+   "description_en": "An interactive presentation with questions and a challenge, suitable for the classroom.",
+   "keywords_en": "Kuwaiti currency، currency quiz، quizzes and games، interactive presentation، classroom، Arabic"
+  },
+  {
+   "id": "l-a7d94203",
+   "title": "يوم جميل",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 8,
+   "thumbnail": "/assets/15-09a0ead3-s2-CF1_ZTdt.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/15-09a0ead3-s2-CF1_ZTdt.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-a7d94203",
+   "path": "/lesson/l-a7d94203",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "يوم جميل الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "A Beautiful Day",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "Beautiful day، Grade 2، Arabic language lesson، characters and pictures، Arabic"
+  },
+  {
+   "id": "l-240246c6",
+   "title": "كلماتي الجميلة",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 16,
+   "thumbnail": "/assets/16-09a0ead3-s9-B083G4tm.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/16-09a0ead3-s9-B083G4tm.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-240246c6",
+   "path": "/lesson/l-240246c6",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "كلماتي الجميلة الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "My Beautiful Words",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "My beautiful words، words، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-2340958f",
+   "title": "أحب أصدقائي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 15,
+   "thumbnail": "/assets/17-09a0ead3-s25-XyIfgjyN.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/17-09a0ead3-s25-XyIfgjyN.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-2340958f",
+   "path": "/lesson/l-2340958f",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "أحب أصدقائي الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "I Love My Friends",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "I love my friends، friends، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-0430f65b",
+   "title": "الطفل المهذّب",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 15,
+   "thumbnail": "/assets/18-09a0ead3-s40-Bq5aZ2ar.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/18-09a0ead3-s40-Bq5aZ2ar.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-0430f65b",
+   "path": "/lesson/l-0430f65b",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "الطفل المهذّب الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "The Polite Child",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "The polite child، good manners، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-8ce7b8a2",
+   "title": "عادات صحية",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 4,
+   "thumbnail": "/assets/19-09a0ead3-s55-Ai4EsV5T.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/19-09a0ead3-s55-Ai4EsV5T.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-8ce7b8a2",
+   "path": "/lesson/l-8ce7b8a2",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "عادات صحية الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "Healthy Habits",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "Healthy habits، health، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-45ffe4b4",
+   "title": "أسناني قوية",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/20-09a0ead3-s59-Bj2Ib6GT.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/20-09a0ead3-s59-Bj2Ib6GT.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-45ffe4b4",
+   "path": "/lesson/l-45ffe4b4",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "أسناني قوية الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "My Strong Teeth",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "My strong teeth، teeth، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-4b3c0fa9",
+   "title": "طعامي الصحي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 10,
+   "thumbnail": "/assets/21-09a0ead3-s73-CKjJwFfd.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/21-09a0ead3-s73-CKjJwFfd.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-4b3c0fa9",
+   "path": "/lesson/l-4b3c0fa9",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "طعامي الصحي الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "My Healthy Food",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "My healthy food، healthy food، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-868490a9",
+   "title": "البطل الصغير",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/22-09a0ead3-s83-CEJU3gqc.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/22-09a0ead3-s83-CEJU3gqc.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-868490a9",
+   "path": "/lesson/l-868490a9",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "البطل الصغير الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "The Little Hero",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "The little hero، hero، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-5ed6b278",
+   "title": "الرياضة لنا جميعًا",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 13,
+   "thumbnail": "/assets/23-09a0ead3-s97-zcDVQUyN.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/23-09a0ead3-s97-zcDVQUyN.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-5ed6b278",
+   "path": "/lesson/l-5ed6b278",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "الرياضة لنا جميعًا الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "Sports Are for All of Us",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "Sports for everyone، sports، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-3348acd4",
+   "title": "في النادي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 15,
+   "thumbnail": "/assets/24-09a0ead3-s110-AbOfH-W4.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/24-09a0ead3-s110-AbOfH-W4.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-3348acd4",
+   "path": "/lesson/l-3348acd4",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "في النادي الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "At the Club",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "At the club، club، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-e06623d6",
+   "title": "رياضتي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "g2",
+   "group_label": "الصف الثاني",
+   "grade": "الصف الثاني",
+   "grade_code": "g2",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/25-09a0ead3-s125-DfvIGIE3.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/25-09a0ead3-s125-DfvIGIE3.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-e06623d6",
+   "path": "/lesson/l-e06623d6",
+   "file_url": null,
+   "description": "درس لغة عربية للصف الثاني بشخصيات وصور جاهزة.",
+   "keywords": "رياضتي الصف الثاني درس لغة عربية للصف الثاني بشخصيات وصور جاهزة. الصف الثاني عربي",
+   "title_en": "My Sport",
+   "description_en": "An Arabic language lesson for Grade 2 with ready-made characters and pictures.",
+   "keywords_en": "My sport، sports، Grade 2، Arabic language lesson، Arabic"
+  },
+  {
+   "id": "l-37ff671c",
+   "title": "الله ربي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 7,
+   "thumbnail": "/assets/26-c335927e-s1-DbQMotny.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/26-c335927e-s1-DbQMotny.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-37ff671c",
+   "path": "/lesson/l-37ff671c",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "الله ربي تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Allah Is My Lord",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Allah is my Lord، faith، Islamic education، Arabic"
+  },
+  {
+   "id": "l-4e010b91",
+   "title": "سورة الفاتحة",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 7,
+   "thumbnail": "/assets/27-c335927e-s8-CYStR6Hq.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/27-c335927e-s8-CYStR6Hq.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-4e010b91",
+   "path": "/lesson/l-4e010b91",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "سورة الفاتحة تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Surat Al-Fatihah",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Surat Al-Fatihah، Quran، Islamic education، Arabic"
+  },
+  {
+   "id": "l-25fc6d12",
+   "title": "قصار السور",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 3,
+   "thumbnail": "/assets/28-c335927e-s15-DEAyeGmH.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/28-c335927e-s15-DEAyeGmH.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-25fc6d12",
+   "path": "/lesson/l-25fc6d12",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "قصار السور تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Short Surahs",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Short surahs، Quran، Islamic education، Arabic"
+  },
+  {
+   "id": "l-3410ef0f",
+   "title": "أركان الإسلام",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 7,
+   "thumbnail": "/assets/29-c335927e-s18-CuZbNzmn.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/29-c335927e-s18-CuZbNzmn.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-3410ef0f",
+   "path": "/lesson/l-3410ef0f",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "أركان الإسلام تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "The Pillars of Islam",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Pillars of Islam، Islamic education، Arabic"
+  },
+  {
+   "id": "l-438d10e5",
+   "title": "مولد النبي",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 7,
+   "thumbnail": "/assets/30-c335927e-s25-D0sEs17T.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/30-c335927e-s25-D0sEs17T.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-438d10e5",
+   "path": "/lesson/l-438d10e5",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "مولد النبي تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "The Prophet's Birthday",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "The Prophet's birthday، Islamic education، Arabic"
+  },
+  {
+   "id": "l-367fc3bd",
+   "title": "قصة آدم",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 7,
+   "thumbnail": "/assets/31-c335927e-s32-BxZyYmEd.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/31-c335927e-s32-BxZyYmEd.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-367fc3bd",
+   "path": "/lesson/l-367fc3bd",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "قصة آدم تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "The Story of Adam",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "The story of Adam، prophets، Islamic education، Arabic"
+  },
+  {
+   "id": "l-058956d1",
+   "title": "إلقاء السلام",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 5,
+   "thumbnail": "/assets/32-c335927e-s39-BLBjM3TB.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/32-c335927e-s39-BLBjM3TB.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-058956d1",
+   "path": "/lesson/l-058956d1",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "إلقاء السلام تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Greeting with Peace",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Greeting with peace، greeting، manners، Islamic education، Arabic"
+  },
+  {
+   "id": "l-2c569ffb",
+   "title": "شكر النعم",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 6,
+   "thumbnail": "/assets/33-c335927e-s44-CJV7H5BK.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/33-c335927e-s44-CJV7H5BK.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-2c569ffb",
+   "path": "/lesson/l-2c569ffb",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "شكر النعم تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Thanking for Blessings",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Thanking for blessings، gratitude، Islamic education، Arabic"
+  },
+  {
+   "id": "l-85dd18b4",
+   "title": "سورة المسد",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 6,
+   "thumbnail": "/assets/34-c335927e-s50-DPo8gQrE.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/34-c335927e-s50-DPo8gQrE.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-85dd18b4",
+   "path": "/lesson/l-85dd18b4",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "سورة المسد تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Surat Al-Masad",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Surat Al-Masad، Quran، Islamic education، Arabic"
+  },
+  {
+   "id": "l-75260780",
+   "title": "النصر والكافرون",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 2,
+   "thumbnail": "/assets/35-c335927e-s56-B5FskPc-.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/35-c335927e-s56-B5FskPc-.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-75260780",
+   "path": "/lesson/l-75260780",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "النصر والكافرون تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Surat An-Nasr and Al-Kafirun",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Surat An-Nasr، Surat Al-Kafirun، Quran، Islamic education، Arabic"
+  },
+  {
+   "id": "l-55907ee1",
+   "title": "الطهارة والوضوء",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 12,
+   "thumbnail": "/assets/36-c335927e-s58-DDJnkEpL.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/36-c335927e-s58-DDJnkEpL.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-55907ee1",
+   "path": "/lesson/l-55907ee1",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "الطهارة والوضوء تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Purity and Ablution",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Purity and ablution، ablution، Islamic education، Arabic"
+  },
+  {
+   "id": "l-5ac55fb0",
+   "title": "قريش والماعون والكوثر",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 6,
+   "thumbnail": "/assets/37-c335927e-s70-DnvRElMS.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/37-c335927e-s70-DnvRElMS.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-5ac55fb0",
+   "path": "/lesson/l-5ac55fb0",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "قريش والماعون والكوثر تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "Surat Quraysh, Al-Ma'un and Al-Kawthar",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "Surat Quraysh، Surat Al-Ma'un، Surat Al-Kawthar، Quran، Islamic education، Arabic"
+  },
+  {
+   "id": "l-19911a16",
+   "title": "الصلاة",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 13,
+   "thumbnail": "/assets/lx-138.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lx-138.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-19911a16",
+   "path": "/lesson/l-19911a16",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "الصلاة تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "The Prayer",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "The prayer، prayer، Islamic education، Arabic"
+  },
+  {
+   "id": "l-94459ae5",
+   "title": "طفولة النبي ونوح",
+   "section": "teachers",
+   "section_label": "مدرسين",
+   "group": "islamic",
+   "group_label": "تربية إسلامية",
+   "grade": null,
+   "grade_code": null,
+   "subject": "التربية الإسلامية",
+   "subject_code": "islamic",
+   "curriculum": null,
+   "language": "ar",
+   "slides": 7,
+   "thumbnail": "/assets/39-c335927e-s89-DtrsxQjj.webp",
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/39-c335927e-s89-DtrsxQjj.webp",
+   "url": "https://mordy-templates.pages.dev/lesson/l-94459ae5",
+   "path": "/lesson/l-94459ae5",
+   "file_url": null,
+   "description": "درس تربية إسلامية بتصميم هادئ وواضح.",
+   "keywords": "طفولة النبي ونوح تربية إسلامية درس تربية إسلامية بتصميم هادئ وواضح. تربية إسلامية عربي",
+   "title_en": "The Prophet's Childhood and Prophet Nuh",
+   "description_en": "An Islamic education lesson with a calm, clear design.",
+   "keywords_en": "The Prophet's childhood، Prophet Nuh، prophets، Islamic education، Arabic"
+  },
+  {
+   "id": "l-saudi1-01",
+   "title": "حرف ميم",
+   "letter": "ميم",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 18,
+   "thumbnail": "/assets/lesson-saudi-01.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-1",
+   "file_url": "https://mordy-templates.pages.dev/dl/saudi-g1/sample-l01.pdf",
+   "from": 56,
+   "to": 73,
+   "description": "درس حرف ميم من كتاب الصف الأول (المنهج السعودي) — الشرائح 56–73. — عينة مجانية.",
+   "locked": false,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-01.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Meem",
+   "description_en": "The letter Meem lesson from the Grade 1 book (Saudi curriculum), slides 56-73. Free sample.",
+   "keywords_en": "Letter Meem، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "مَاء",
+     "en": "water"
+    },
+    {
+     "ar": "مَوْز",
+     "en": "banana"
+    },
+    {
+     "ar": "مِفْتَاح",
+     "en": "key"
+    },
+    {
+     "ar": "مِصْبَاح",
+     "en": "lamp"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-02",
+   "title": "حرف باء",
+   "letter": "باء",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-saudi-02.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-2",
+   "file_url": "https://mordy-templates.pages.dev/dl/saudi-g1/sample-l02.pdf",
+   "from": 74,
+   "to": 90,
+   "description": "درس حرف باء من كتاب الصف الأول (المنهج السعودي) — الشرائح 74–90. — عينة مجانية.",
+   "locked": false,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-02.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Baa",
+   "description_en": "The letter Baa lesson from the Grade 1 book (Saudi curriculum), slides 74-90. Free sample.",
+   "keywords_en": "Letter Baa، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "بَاب",
+     "en": "door"
+    },
+    {
+     "ar": "بَيْت",
+     "en": "house"
+    },
+    {
+     "ar": "بَطَّة",
+     "en": "duck"
+    },
+    {
+     "ar": "بَقَرَة",
+     "en": "cow"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-03",
+   "title": "حرف لام",
+   "letter": "لام",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 16,
+   "thumbnail": "/assets/lesson-saudi-03.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-3",
+   "file_url": null,
+   "from": 91,
+   "to": 106,
+   "description": "درس حرف لام من كتاب الصف الأول (المنهج السعودي) — الشرائح 91–106. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-03.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Laam",
+   "description_en": "The letter Laam lesson from the Grade 1 book (Saudi curriculum), slides 91-106. Available in the full version.",
+   "keywords_en": "Letter Laam، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "لَيْمُون",
+     "en": "lemon"
+    },
+    {
+     "ar": "لَوْن",
+     "en": "color"
+    },
+    {
+     "ar": "لِسَان",
+     "en": "tongue"
+    },
+    {
+     "ar": "لَحْم",
+     "en": "meat"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-04",
+   "title": "حرف دال",
+   "letter": "دال",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 19,
+   "thumbnail": "/assets/lesson-saudi-04.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-4",
+   "file_url": null,
+   "from": 107,
+   "to": 125,
+   "description": "درس حرف دال من كتاب الصف الأول (المنهج السعودي) — الشرائح 107–125. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-04.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Daal",
+   "description_en": "The letter Daal lesson from the Grade 1 book (Saudi curriculum), slides 107-125. Available in the full version.",
+   "keywords_en": "Letter Daal، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "دَار",
+     "en": "home"
+    },
+    {
+     "ar": "دُبّ",
+     "en": "bear"
+    },
+    {
+     "ar": "دَجَاجَة",
+     "en": "hen"
+    },
+    {
+     "ar": "دِيك",
+     "en": "rooster"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-05",
+   "title": "حرف نون",
+   "letter": "نون",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-saudi-05.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-5",
+   "file_url": null,
+   "from": 126,
+   "to": 142,
+   "description": "درس حرف نون من كتاب الصف الأول (المنهج السعودي) — الشرائح 126–142. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-05.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Noon",
+   "description_en": "The letter Noon lesson from the Grade 1 book (Saudi curriculum), slides 126-142. Available in the full version.",
+   "keywords_en": "Letter Noon، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "نَار",
+     "en": "fire"
+    },
+    {
+     "ar": "نَجْم",
+     "en": "star"
+    },
+    {
+     "ar": "نَحْلَة",
+     "en": "bee"
+    },
+    {
+     "ar": "نَافِذَة",
+     "en": "window"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-06",
+   "title": "حرف راء",
+   "letter": "راء",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 26,
+   "thumbnail": "/assets/lesson-saudi-06.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-6",
+   "file_url": null,
+   "from": 143,
+   "to": 168,
+   "description": "درس حرف راء من كتاب الصف الأول (المنهج السعودي) — الشرائح 143–168. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-06.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Raa",
+   "description_en": "The letter Raa lesson from the Grade 1 book (Saudi curriculum), slides 143-168. Available in the full version.",
+   "keywords_en": "Letter Raa، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "رَجُل",
+     "en": "man"
+    },
+    {
+     "ar": "رَأْس",
+     "en": "head"
+    },
+    {
+     "ar": "رُمَّان",
+     "en": "pomegranate"
+    },
+    {
+     "ar": "رِيشَة",
+     "en": "feather"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-07",
+   "title": "حرف صاد",
+   "letter": "صاد",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 10,
+   "thumbnail": "/assets/lesson-saudi-07.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-7",
+   "file_url": null,
+   "from": 169,
+   "to": 178,
+   "description": "درس حرف صاد من كتاب الصف الأول (المنهج السعودي) — الشرائح 169–178. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-07.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Saad",
+   "description_en": "The letter Saad lesson from the Grade 1 book (Saudi curriculum), slides 169-178. Available in the full version.",
+   "keywords_en": "Letter Saad، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "صَقْر",
+     "en": "falcon"
+    },
+    {
+     "ar": "صَابُون",
+     "en": "soap"
+    },
+    {
+     "ar": "صُورَة",
+     "en": "picture"
+    },
+    {
+     "ar": "صَحْن",
+     "en": "plate"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-08",
+   "title": "حرف فاء",
+   "letter": "فاء",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/lesson-saudi-08.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-8",
+   "file_url": null,
+   "from": 179,
+   "to": 192,
+   "description": "درس حرف فاء من كتاب الصف الأول (المنهج السعودي) — الشرائح 179–192. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-08.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Faa",
+   "description_en": "The letter Faa lesson from the Grade 1 book (Saudi curriculum), slides 179-192. Available in the full version.",
+   "keywords_en": "Letter Faa، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "فِيل",
+     "en": "elephant"
+    },
+    {
+     "ar": "فَرَاشَة",
+     "en": "butterfly"
+    },
+    {
+     "ar": "فَم",
+     "en": "mouth"
+    },
+    {
+     "ar": "فَأْر",
+     "en": "mouse"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-09",
+   "title": "حرف سين",
+   "letter": "سين",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 18,
+   "thumbnail": "/assets/lesson-saudi-09.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-9",
+   "file_url": null,
+   "from": 193,
+   "to": 210,
+   "description": "درس حرف سين من كتاب الصف الأول (المنهج السعودي) — الشرائح 193–210. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-09.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Seen",
+   "description_en": "The letter Seen lesson from the Grade 1 book (Saudi curriculum), slides 193-210. Available in the full version.",
+   "keywords_en": "Letter Seen، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "سَمَك",
+     "en": "fish"
+    },
+    {
+     "ar": "سَيَّارَة",
+     "en": "car"
+    },
+    {
+     "ar": "سَلَام",
+     "en": "peace"
+    },
+    {
+     "ar": "سُكَّر",
+     "en": "sugar"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-10",
+   "title": "حرف قاف",
+   "letter": "قاف",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-saudi-10.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-10",
+   "file_url": null,
+   "from": 211,
+   "to": 227,
+   "description": "درس حرف قاف من كتاب الصف الأول (المنهج السعودي) — الشرائح 211–227. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-10.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Qaaf",
+   "description_en": "The letter Qaaf lesson from the Grade 1 book (Saudi curriculum), slides 211-227. Available in the full version.",
+   "keywords_en": "Letter Qaaf، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "قَمَر",
+     "en": "moon"
+    },
+    {
+     "ar": "قَلَم",
+     "en": "pen"
+    },
+    {
+     "ar": "قِطّ",
+     "en": "cat"
+    },
+    {
+     "ar": "قَلْب",
+     "en": "heart"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-11",
+   "title": "حرف تاء",
+   "letter": "تاء",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 16,
+   "thumbnail": "/assets/lesson-saudi-11.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-11",
+   "file_url": null,
+   "from": 228,
+   "to": 243,
+   "description": "درس حرف تاء من كتاب الصف الأول (المنهج السعودي) — الشرائح 228–243. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-11.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Taa (ت)",
+   "description_en": "The letter Taa lesson from the Grade 1 book (Saudi curriculum), slides 228-243. Available in the full version.",
+   "keywords_en": "Letter Taa، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "تَمْر",
+     "en": "dates (fruit)"
+    },
+    {
+     "ar": "تِمْسَاح",
+     "en": "crocodile"
+    },
+    {
+     "ar": "تُفَّاح",
+     "en": "apple"
+    },
+    {
+     "ar": "تَاج",
+     "en": "crown"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-12",
+   "title": "حرف حاء",
+   "letter": "حاء",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 19,
+   "thumbnail": "/assets/lesson-saudi-12.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-12",
+   "file_url": null,
+   "from": 244,
+   "to": 262,
+   "description": "درس حرف حاء من كتاب الصف الأول (المنهج السعودي) — الشرائح 244–262. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-12.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Haa (ح)",
+   "description_en": "The letter Haa lesson from the Grade 1 book (Saudi curriculum), slides 244-262. Available in the full version.",
+   "keywords_en": "Letter Haa، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "حَجَر",
+     "en": "stone"
+    },
+    {
+     "ar": "حِصَان",
+     "en": "horse"
+    },
+    {
+     "ar": "حَلِيب",
+     "en": "milk"
+    },
+    {
+     "ar": "حُوت",
+     "en": "whale"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-13",
+   "title": "حرف ألف",
+   "letter": "ألف",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 10,
+   "thumbnail": "/assets/lesson-saudi-13.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-13",
+   "file_url": null,
+   "from": 263,
+   "to": 272,
+   "description": "درس حرف ألف من كتاب الصف الأول (المنهج السعودي) — الشرائح 263–272. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-13.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Alif",
+   "description_en": "The letter Alif lesson from the Grade 1 book (Saudi curriculum), slides 263-272. Available in the full version.",
+   "keywords_en": "Letter Alif، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "أَسَد",
+     "en": "lion"
+    },
+    {
+     "ar": "أَرْنَب",
+     "en": "rabbit"
+    },
+    {
+     "ar": "أُمّ",
+     "en": "mother"
+    },
+    {
+     "ar": "أُذُن",
+     "en": "ear"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-14",
+   "title": "حرف طاء",
+   "letter": "طاء",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/lesson-saudi-14.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-14",
+   "file_url": null,
+   "from": 273,
+   "to": 286,
+   "description": "درس حرف طاء من كتاب الصف الأول (المنهج السعودي) — الشرائح 273–286. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-14.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Taa (ط)",
+   "description_en": "The letter Taa lesson from the Grade 1 book (Saudi curriculum), slides 273-286. Available in the full version.",
+   "keywords_en": "Letter Taa، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "طَائِر",
+     "en": "bird"
+    },
+    {
+     "ar": "طَمَاطِم",
+     "en": "tomato"
+    },
+    {
+     "ar": "طَبَق",
+     "en": "dish"
+    },
+    {
+     "ar": "طِفْل",
+     "en": "child"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-15",
+   "title": "حرف زاي",
+   "letter": "زاي",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 11,
+   "thumbnail": "/assets/lesson-saudi-15.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-15",
+   "file_url": null,
+   "from": 287,
+   "to": 297,
+   "description": "درس حرف زاي من كتاب الصف الأول (المنهج السعودي) — الشرائح 287–297. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-15.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Zay",
+   "description_en": "The letter Zay lesson from the Grade 1 book (Saudi curriculum), slides 287-297. Available in the full version.",
+   "keywords_en": "Letter Zay، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "زَهْرَة",
+     "en": "flower"
+    },
+    {
+     "ar": "زَرَافَة",
+     "en": "giraffe"
+    },
+    {
+     "ar": "زَيْتُون",
+     "en": "olive"
+    },
+    {
+     "ar": "زُجَاج",
+     "en": "glass"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-16",
+   "title": "حرف واو",
+   "letter": "واو",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-saudi-16.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-16",
+   "file_url": null,
+   "from": 298,
+   "to": 314,
+   "description": "درس حرف واو من كتاب الصف الأول (المنهج السعودي) — الشرائح 298–314. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-16.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Waaw",
+   "description_en": "The letter Waaw lesson from the Grade 1 book (Saudi curriculum), slides 298-314. Available in the full version.",
+   "keywords_en": "Letter Waaw، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "وَرْدَة",
+     "en": "rose"
+    },
+    {
+     "ar": "وَلَد",
+     "en": "boy"
+    },
+    {
+     "ar": "وَجْه",
+     "en": "face"
+    },
+    {
+     "ar": "وَطَن",
+     "en": "homeland"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-17",
+   "title": "حرف جيم",
+   "letter": "جيم",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/lesson-saudi-17.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-17",
+   "file_url": null,
+   "from": 315,
+   "to": 328,
+   "description": "درس حرف جيم من كتاب الصف الأول (المنهج السعودي) — الشرائح 315–328. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-17.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Jeem",
+   "description_en": "The letter Jeem lesson from the Grade 1 book (Saudi curriculum), slides 315-328. Available in the full version.",
+   "keywords_en": "Letter Jeem، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "جَمَل",
+     "en": "camel"
+    },
+    {
+     "ar": "جَبَل",
+     "en": "mountain"
+    },
+    {
+     "ar": "جُبْن",
+     "en": "cheese"
+    },
+    {
+     "ar": "جَرَس",
+     "en": "bell"
+    }
+   ]
+  },
+  {
+   "id": "l-saudi1-18",
+   "title": "حرف شين",
+   "letter": "شين",
+   "section": "books",
+   "group": "saudi-g1",
+   "group_label": "المنهج السعودي",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "saudi",
+   "language": "ar",
+   "slides": 18,
+   "thumbnail": "/assets/lesson-saudi-18.webp",
+   "url": "https://mordy-templates.pages.dev/book/saudi-g1#lesson-18",
+   "file_url": null,
+   "from": 329,
+   "to": 346,
+   "description": "درس حرف شين من كتاب الصف الأول (المنهج السعودي) — الشرائح 329–346. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-saudi-18.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Sheen",
+   "description_en": "The letter Sheen lesson from the Grade 1 book (Saudi curriculum), slides 329-346. Available in the full version.",
+   "keywords_en": "Letter Sheen، Arabic letters، Grade 1، Saudi curriculum، Arabic",
+   "words": [
+    {
+     "ar": "شَمْس",
+     "en": "sun"
+    },
+    {
+     "ar": "شَجَرَة",
+     "en": "tree"
+    },
+    {
+     "ar": "شَمْعَة",
+     "en": "candle"
+    },
+    {
+     "ar": "شَرَاب",
+     "en": "drink"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-01",
+   "title": "حرف الألف",
+   "letter": "الألف",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 13,
+   "thumbnail": "/assets/lesson-egy-01.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-1",
+   "file_url": "https://mordy-templates.pages.dev/dl/egy-g1/sample-l01.pdf",
+   "from": 19,
+   "to": 31,
+   "description": "درس حرف الألف من كتاب الصف الأول (المنهج المصري) — الشرائح 19–31. — عينة مجانية.",
+   "locked": false,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-01.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Alif",
+   "description_en": "The letter Alif lesson from the Grade 1 book (Egyptian curriculum), slides 19-31. Free sample.",
+   "keywords_en": "Letter Alif، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "أَسَد",
+     "en": "lion"
+    },
+    {
+     "ar": "أَرْنَب",
+     "en": "rabbit"
+    },
+    {
+     "ar": "أُمّ",
+     "en": "mother"
+    },
+    {
+     "ar": "أُذُن",
+     "en": "ear"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-02",
+   "title": "حرف الباء",
+   "letter": "الباء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 12,
+   "thumbnail": "/assets/lesson-egy-02.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-2",
+   "file_url": "https://mordy-templates.pages.dev/dl/egy-g1/sample-l02.pdf",
+   "from": 32,
+   "to": 43,
+   "description": "درس حرف الباء من كتاب الصف الأول (المنهج المصري) — الشرائح 32–43. — عينة مجانية.",
+   "locked": false,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-02.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Baa",
+   "description_en": "The letter Baa lesson from the Grade 1 book (Egyptian curriculum), slides 32-43. Free sample.",
+   "keywords_en": "Letter Baa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "بَاب",
+     "en": "door"
+    },
+    {
+     "ar": "بَيْت",
+     "en": "house"
+    },
+    {
+     "ar": "بَطَّة",
+     "en": "duck"
+    },
+    {
+     "ar": "بَقَرَة",
+     "en": "cow"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-03",
+   "title": "حرف الميم",
+   "letter": "الميم",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 16,
+   "thumbnail": "/assets/lesson-egy-03.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-3",
+   "file_url": null,
+   "from": 44,
+   "to": 59,
+   "description": "درس حرف الميم من كتاب الصف الأول (المنهج المصري) — الشرائح 44–59. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-03.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Meem",
+   "description_en": "The letter Meem lesson from the Grade 1 book (Egyptian curriculum), slides 44-59. Available in the full version.",
+   "keywords_en": "Letter Meem، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "مَاء",
+     "en": "water"
+    },
+    {
+     "ar": "مَوْز",
+     "en": "banana"
+    },
+    {
+     "ar": "مِفْتَاح",
+     "en": "key"
+    },
+    {
+     "ar": "مِصْبَاح",
+     "en": "lamp"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-04",
+   "title": "حرف الحاء",
+   "letter": "الحاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-egy-04.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-4",
+   "file_url": null,
+   "from": 60,
+   "to": 76,
+   "description": "درس حرف الحاء من كتاب الصف الأول (المنهج المصري) — الشرائح 60–76. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-04.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Haa (ح)",
+   "description_en": "The letter Haa lesson from the Grade 1 book (Egyptian curriculum), slides 60-76. Available in the full version.",
+   "keywords_en": "Letter Haa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "حَجَر",
+     "en": "stone"
+    },
+    {
+     "ar": "حِصَان",
+     "en": "horse"
+    },
+    {
+     "ar": "حَلِيب",
+     "en": "milk"
+    },
+    {
+     "ar": "حُوت",
+     "en": "whale"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-05",
+   "title": "حرف الجيم",
+   "letter": "الجيم",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-egy-05.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-5",
+   "file_url": null,
+   "from": 77,
+   "to": 93,
+   "description": "درس حرف الجيم من كتاب الصف الأول (المنهج المصري) — الشرائح 77–93. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-05.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Jeem",
+   "description_en": "The letter Jeem lesson from the Grade 1 book (Egyptian curriculum), slides 77-93. Available in the full version.",
+   "keywords_en": "Letter Jeem، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "جَمَل",
+     "en": "camel"
+    },
+    {
+     "ar": "جَبَل",
+     "en": "mountain"
+    },
+    {
+     "ar": "جُبْن",
+     "en": "cheese"
+    },
+    {
+     "ar": "جَرَس",
+     "en": "bell"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-06",
+   "title": "حرف الدال",
+   "letter": "الدال",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-egy-06.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-6",
+   "file_url": null,
+   "from": 94,
+   "to": 110,
+   "description": "درس حرف الدال من كتاب الصف الأول (المنهج المصري) — الشرائح 94–110. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-06.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Daal",
+   "description_en": "The letter Daal lesson from the Grade 1 book (Egyptian curriculum), slides 94-110. Available in the full version.",
+   "keywords_en": "Letter Daal، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "دَار",
+     "en": "home"
+    },
+    {
+     "ar": "دُبّ",
+     "en": "bear"
+    },
+    {
+     "ar": "دَجَاجَة",
+     "en": "hen"
+    },
+    {
+     "ar": "دِيك",
+     "en": "rooster"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-07",
+   "title": "حرف الخاء",
+   "letter": "الخاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 17,
+   "thumbnail": "/assets/lesson-egy-07.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-7",
+   "file_url": null,
+   "from": 111,
+   "to": 127,
+   "description": "درس حرف الخاء من كتاب الصف الأول (المنهج المصري) — الشرائح 111–127. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-07.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Khaa",
+   "description_en": "The letter Khaa lesson from the Grade 1 book (Egyptian curriculum), slides 111-127. Available in the full version.",
+   "keywords_en": "Letter Khaa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "خُبْز",
+     "en": "bread"
+    },
+    {
+     "ar": "خَرُوف",
+     "en": "lamb"
+    },
+    {
+     "ar": "خِيَار",
+     "en": "cucumber"
+    },
+    {
+     "ar": "خَيْمَة",
+     "en": "tent"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-08",
+   "title": "حرف التاء",
+   "letter": "التاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 28,
+   "thumbnail": "/assets/lesson-egy-08.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-8",
+   "file_url": null,
+   "from": 128,
+   "to": 155,
+   "description": "درس حرف التاء من كتاب الصف الأول (المنهج المصري) — الشرائح 128–155. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-08.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Taa (ت)",
+   "description_en": "The letter Taa lesson from the Grade 1 book (Egyptian curriculum), slides 128-155. Available in the full version.",
+   "keywords_en": "Letter Taa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "تَمْر",
+     "en": "dates (fruit)"
+    },
+    {
+     "ar": "تِمْسَاح",
+     "en": "crocodile"
+    },
+    {
+     "ar": "تُفَّاح",
+     "en": "apple"
+    },
+    {
+     "ar": "تَاج",
+     "en": "crown"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-09",
+   "title": "حرف اللام",
+   "letter": "اللام",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 15,
+   "thumbnail": "/assets/lesson-egy-09.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-9",
+   "file_url": null,
+   "from": 156,
+   "to": 170,
+   "description": "درس حرف اللام من كتاب الصف الأول (المنهج المصري) — الشرائح 156–170. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-09.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Laam",
+   "description_en": "The letter Laam lesson from the Grade 1 book (Egyptian curriculum), slides 156-170. Available in the full version.",
+   "keywords_en": "Letter Laam، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "لَيْمُون",
+     "en": "lemon"
+    },
+    {
+     "ar": "لَوْن",
+     "en": "color"
+    },
+    {
+     "ar": "لِسَان",
+     "en": "tongue"
+    },
+    {
+     "ar": "لَحْم",
+     "en": "meat"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-10",
+   "title": "حرف السين",
+   "letter": "السين",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 19,
+   "thumbnail": "/assets/lesson-egy-10.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-10",
+   "file_url": null,
+   "from": 171,
+   "to": 189,
+   "description": "درس حرف السين من كتاب الصف الأول (المنهج المصري) — الشرائح 171–189. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-10.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Seen",
+   "description_en": "The letter Seen lesson from the Grade 1 book (Egyptian curriculum), slides 171-189. Available in the full version.",
+   "keywords_en": "Letter Seen، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "سَمَك",
+     "en": "fish"
+    },
+    {
+     "ar": "سَيَّارَة",
+     "en": "car"
+    },
+    {
+     "ar": "سَلَام",
+     "en": "peace"
+    },
+    {
+     "ar": "سُكَّر",
+     "en": "sugar"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-11",
+   "title": "حرف النون",
+   "letter": "النون",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 19,
+   "thumbnail": "/assets/lesson-egy-11.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-11",
+   "file_url": null,
+   "from": 190,
+   "to": 208,
+   "description": "درس حرف النون من كتاب الصف الأول (المنهج المصري) — الشرائح 190–208. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-11.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Noon",
+   "description_en": "The letter Noon lesson from the Grade 1 book (Egyptian curriculum), slides 190-208. Available in the full version.",
+   "keywords_en": "Letter Noon، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "نَار",
+     "en": "fire"
+    },
+    {
+     "ar": "نَجْم",
+     "en": "star"
+    },
+    {
+     "ar": "نَحْلَة",
+     "en": "bee"
+    },
+    {
+     "ar": "نَافِذَة",
+     "en": "window"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-12",
+   "title": "حرف الراء",
+   "letter": "الراء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 20,
+   "thumbnail": "/assets/lesson-egy-12.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-12",
+   "file_url": null,
+   "from": 209,
+   "to": 228,
+   "description": "درس حرف الراء من كتاب الصف الأول (المنهج المصري) — الشرائح 209–228. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-12.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Raa",
+   "description_en": "The letter Raa lesson from the Grade 1 book (Egyptian curriculum), slides 209-228. Available in the full version.",
+   "keywords_en": "Letter Raa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "رَجُل",
+     "en": "man"
+    },
+    {
+     "ar": "رَأْس",
+     "en": "head"
+    },
+    {
+     "ar": "رُمَّان",
+     "en": "pomegranate"
+    },
+    {
+     "ar": "رِيشَة",
+     "en": "feather"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-13",
+   "title": "حرف الفاء",
+   "letter": "الفاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 19,
+   "thumbnail": "/assets/lesson-egy-13.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-13",
+   "file_url": null,
+   "from": 229,
+   "to": 247,
+   "description": "درس حرف الفاء من كتاب الصف الأول (المنهج المصري) — الشرائح 229–247. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-13.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Faa",
+   "description_en": "The letter Faa lesson from the Grade 1 book (Egyptian curriculum), slides 229-247. Available in the full version.",
+   "keywords_en": "Letter Faa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "فِيل",
+     "en": "elephant"
+    },
+    {
+     "ar": "فَرَاشَة",
+     "en": "butterfly"
+    },
+    {
+     "ar": "فَم",
+     "en": "mouth"
+    },
+    {
+     "ar": "فَأْر",
+     "en": "mouse"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-14",
+   "title": "حرف الكاف",
+   "letter": "الكاف",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 19,
+   "thumbnail": "/assets/lesson-egy-14.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-14",
+   "file_url": null,
+   "from": 248,
+   "to": 266,
+   "description": "درس حرف الكاف من كتاب الصف الأول (المنهج المصري) — الشرائح 248–266. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-14.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Kaaf",
+   "description_en": "The letter Kaaf lesson from the Grade 1 book (Egyptian curriculum), slides 248-266. Available in the full version.",
+   "keywords_en": "Letter Kaaf، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "كِتَاب",
+     "en": "book"
+    },
+    {
+     "ar": "كَلْب",
+     "en": "dog"
+    },
+    {
+     "ar": "كَأْس",
+     "en": "cup"
+    },
+    {
+     "ar": "كُرَة",
+     "en": "ball"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-15",
+   "title": "حرف القاف",
+   "letter": "القاف",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 32,
+   "thumbnail": "/assets/lesson-egy-15.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-15",
+   "file_url": null,
+   "from": 267,
+   "to": 298,
+   "description": "درس حرف القاف من كتاب الصف الأول (المنهج المصري) — الشرائح 267–298. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-15.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Qaaf",
+   "description_en": "The letter Qaaf lesson from the Grade 1 book (Egyptian curriculum), slides 267-298. Available in the full version.",
+   "keywords_en": "Letter Qaaf، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "قَمَر",
+     "en": "moon"
+    },
+    {
+     "ar": "قَلَم",
+     "en": "pen"
+    },
+    {
+     "ar": "قِطّ",
+     "en": "cat"
+    },
+    {
+     "ar": "قَلْب",
+     "en": "heart"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-16",
+   "title": "حرف الياء",
+   "letter": "الياء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 13,
+   "thumbnail": "/assets/lesson-egy-16.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-16",
+   "file_url": null,
+   "from": 299,
+   "to": 311,
+   "description": "درس حرف الياء من كتاب الصف الأول (المنهج المصري) — الشرائح 299–311. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-16.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Yaa",
+   "description_en": "The letter Yaa lesson from the Grade 1 book (Egyptian curriculum), slides 299-311. Available in the full version.",
+   "keywords_en": "Letter Yaa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "يَد",
+     "en": "hand"
+    },
+    {
+     "ar": "يَاسَمِين",
+     "en": "jasmine"
+    },
+    {
+     "ar": "يَقْطِين",
+     "en": "pumpkin"
+    },
+    {
+     "ar": "يَمَامَة",
+     "en": "dove"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-17",
+   "title": "حرف العين",
+   "letter": "العين",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/lesson-egy-17.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-17",
+   "file_url": null,
+   "from": 312,
+   "to": 325,
+   "description": "درس حرف العين من كتاب الصف الأول (المنهج المصري) — الشرائح 312–325. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-17.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Ayn",
+   "description_en": "The letter Ayn lesson from the Grade 1 book (Egyptian curriculum), slides 312-325. Available in the full version.",
+   "keywords_en": "Letter Ayn، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "عَيْن",
+     "en": "eye"
+    },
+    {
+     "ar": "عُصْفُور",
+     "en": "bird"
+    },
+    {
+     "ar": "عِنَب",
+     "en": "grapes"
+    },
+    {
+     "ar": "عَسَل",
+     "en": "honey"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-18",
+   "title": "حرف الشين",
+   "letter": "الشين",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 18,
+   "thumbnail": "/assets/lesson-egy-18.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-18",
+   "file_url": null,
+   "from": 326,
+   "to": 343,
+   "description": "درس حرف الشين من كتاب الصف الأول (المنهج المصري) — الشرائح 326–343. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-18.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Sheen",
+   "description_en": "The letter Sheen lesson from the Grade 1 book (Egyptian curriculum), slides 326-343. Available in the full version.",
+   "keywords_en": "Letter Sheen، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "شَمْس",
+     "en": "sun"
+    },
+    {
+     "ar": "شَجَرَة",
+     "en": "tree"
+    },
+    {
+     "ar": "شَمْعَة",
+     "en": "candle"
+    },
+    {
+     "ar": "شَرَاب",
+     "en": "drink"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-19",
+   "title": "حرف الواو",
+   "letter": "الواو",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 21,
+   "thumbnail": "/assets/lesson-egy-19.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-19",
+   "file_url": null,
+   "from": 344,
+   "to": 364,
+   "description": "درس حرف الواو من كتاب الصف الأول (المنهج المصري) — الشرائح 344–364. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-19.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Waaw",
+   "description_en": "The letter Waaw lesson from the Grade 1 book (Egyptian curriculum), slides 344-364. Available in the full version.",
+   "keywords_en": "Letter Waaw، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "وَرْدَة",
+     "en": "rose"
+    },
+    {
+     "ar": "وَلَد",
+     "en": "boy"
+    },
+    {
+     "ar": "وَجْه",
+     "en": "face"
+    },
+    {
+     "ar": "وَطَن",
+     "en": "homeland"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-20",
+   "title": "حرف الهاء",
+   "letter": "الهاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 18,
+   "thumbnail": "/assets/lesson-egy-20.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-20",
+   "file_url": null,
+   "from": 365,
+   "to": 382,
+   "description": "درس حرف الهاء من كتاب الصف الأول (المنهج المصري) — الشرائح 365–382. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-20.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Haa (ه)",
+   "description_en": "The letter Haa lesson from the Grade 1 book (Egyptian curriculum), slides 365-382. Available in the full version.",
+   "keywords_en": "Letter Haa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "هِلَال",
+     "en": "crescent"
+    },
+    {
+     "ar": "هَاتِف",
+     "en": "phone"
+    },
+    {
+     "ar": "هَدِيَّة",
+     "en": "gift"
+    },
+    {
+     "ar": "هَرَم",
+     "en": "pyramid"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-21",
+   "title": "حرف الذال",
+   "letter": "الذال",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 22,
+   "thumbnail": "/assets/lesson-egy-21.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-21",
+   "file_url": null,
+   "from": 383,
+   "to": 404,
+   "description": "درس حرف الذال من كتاب الصف الأول (المنهج المصري) — الشرائح 383–404. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-21.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Dhaal",
+   "description_en": "The letter Dhaal lesson from the Grade 1 book (Egyptian curriculum), slides 383-404. Available in the full version.",
+   "keywords_en": "Letter Dhaal، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "ذَهَب",
+     "en": "gold"
+    },
+    {
+     "ar": "ذِئْب",
+     "en": "wolf"
+    },
+    {
+     "ar": "ذُرَة",
+     "en": "corn"
+    },
+    {
+     "ar": "ذَيْل",
+     "en": "tail"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-22",
+   "title": "حرف الظاء",
+   "letter": "الظاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 44,
+   "thumbnail": "/assets/lesson-egy-22.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-22",
+   "file_url": null,
+   "from": 405,
+   "to": 448,
+   "description": "درس حرف الظاء من كتاب الصف الأول (المنهج المصري) — الشرائح 405–448. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-22.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Dhaa",
+   "description_en": "The letter Dhaa lesson from the Grade 1 book (Egyptian curriculum), slides 405-448. Available in the full version.",
+   "keywords_en": "Letter Dhaa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "ظِلّ",
+     "en": "shadow"
+    },
+    {
+     "ar": "ظَرْف",
+     "en": "envelope"
+    },
+    {
+     "ar": "ظَبْي",
+     "en": "gazelle"
+    },
+    {
+     "ar": "ظُفْر",
+     "en": "fingernail"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-23",
+   "title": "حرف الزاي",
+   "letter": "الزاي",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 13,
+   "thumbnail": "/assets/lesson-egy-23.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-23",
+   "file_url": null,
+   "from": 449,
+   "to": 461,
+   "description": "درس حرف الزاي من كتاب الصف الأول (المنهج المصري) — الشرائح 449–461. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-23.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Zay",
+   "description_en": "The letter Zay lesson from the Grade 1 book (Egyptian curriculum), slides 449-461. Available in the full version.",
+   "keywords_en": "Letter Zay، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "زَهْرَة",
+     "en": "flower"
+    },
+    {
+     "ar": "زَرَافَة",
+     "en": "giraffe"
+    },
+    {
+     "ar": "زَيْتُون",
+     "en": "olive"
+    },
+    {
+     "ar": "زُجَاج",
+     "en": "glass"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-24",
+   "title": "حرف الطاء",
+   "letter": "الطاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/lesson-egy-24.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-24",
+   "file_url": null,
+   "from": 462,
+   "to": 475,
+   "description": "درس حرف الطاء من كتاب الصف الأول (المنهج المصري) — الشرائح 462–475. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-24.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Taa (ط)",
+   "description_en": "The letter Taa lesson from the Grade 1 book (Egyptian curriculum), slides 462-475. Available in the full version.",
+   "keywords_en": "Letter Taa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "طَائِر",
+     "en": "bird"
+    },
+    {
+     "ar": "طَمَاطِم",
+     "en": "tomato"
+    },
+    {
+     "ar": "طَبَق",
+     "en": "dish"
+    },
+    {
+     "ar": "طِفْل",
+     "en": "child"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-25",
+   "title": "حرف الصاد",
+   "letter": "الصاد",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 16,
+   "thumbnail": "/assets/lesson-egy-25.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-25",
+   "file_url": null,
+   "from": 476,
+   "to": 491,
+   "description": "درس حرف الصاد من كتاب الصف الأول (المنهج المصري) — الشرائح 476–491. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-25.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Saad",
+   "description_en": "The letter Saad lesson from the Grade 1 book (Egyptian curriculum), slides 476-491. Available in the full version.",
+   "keywords_en": "Letter Saad، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "صَقْر",
+     "en": "falcon"
+    },
+    {
+     "ar": "صَابُون",
+     "en": "soap"
+    },
+    {
+     "ar": "صُورَة",
+     "en": "picture"
+    },
+    {
+     "ar": "صَحْن",
+     "en": "plate"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-26",
+   "title": "حرف الضاد",
+   "letter": "الضاد",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 14,
+   "thumbnail": "/assets/lesson-egy-26.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-26",
+   "file_url": null,
+   "from": 492,
+   "to": 505,
+   "description": "درس حرف الضاد من كتاب الصف الأول (المنهج المصري) — الشرائح 492–505. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-26.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Daad",
+   "description_en": "The letter Daad lesson from the Grade 1 book (Egyptian curriculum), slides 492-505. Available in the full version.",
+   "keywords_en": "Letter Daad، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "ضِفْدَع",
+     "en": "frog"
+    },
+    {
+     "ar": "ضَوْء",
+     "en": "light"
+    },
+    {
+     "ar": "ضِرْس",
+     "en": "tooth"
+    },
+    {
+     "ar": "ضَحْك",
+     "en": "laughter"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-27",
+   "title": "حرف الثاء",
+   "letter": "الثاء",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 9,
+   "thumbnail": "/assets/lesson-egy-27.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-27",
+   "file_url": null,
+   "from": 506,
+   "to": 514,
+   "description": "درس حرف الثاء من كتاب الصف الأول (المنهج المصري) — الشرائح 506–514. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-27.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Thaa",
+   "description_en": "The letter Thaa lesson from the Grade 1 book (Egyptian curriculum), slides 506-514. Available in the full version.",
+   "keywords_en": "Letter Thaa، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "ثَوْر",
+     "en": "bull"
+    },
+    {
+     "ar": "ثَلْج",
+     "en": "snow"
+    },
+    {
+     "ar": "ثَمَرَة",
+     "en": "fruit"
+    },
+    {
+     "ar": "ثَعْلَب",
+     "en": "fox"
+    }
+   ]
+  },
+  {
+   "id": "l-egy1-28",
+   "title": "حرف الغين",
+   "letter": "الغين",
+   "section": "books",
+   "group": "egy-g1",
+   "group_label": "المنهج المصري",
+   "grade": "الصف الأول",
+   "grade_code": "g1",
+   "subject": "اللغة العربية",
+   "subject_code": "arabic",
+   "curriculum": "egyptian",
+   "language": "ar",
+   "slides": 26,
+   "thumbnail": "/assets/lesson-egy-28.webp",
+   "url": "https://mordy-templates.pages.dev/book/egy-g1#lesson-28",
+   "file_url": null,
+   "from": 515,
+   "to": 540,
+   "description": "درس حرف الغين من كتاب الصف الأول (المنهج المصري) — الشرائح 515–540. — متاح في النسخة الكاملة.",
+   "locked": true,
+   "thumbnail_url": "https://mordy-templates.pages.dev/assets/lesson-egy-28.webp",
+   "section_label": "الكتب",
+   "keywords": null,
+   "title_en": "The Letter Ghayn",
+   "description_en": "The letter Ghayn lesson from the Grade 1 book (Egyptian curriculum), slides 515-540. Available in the full version.",
+   "keywords_en": "Letter Ghayn، Arabic letters، Grade 1، Egyptian curriculum، Arabic",
+   "words": [
+    {
+     "ar": "غَزَال",
+     "en": "gazelle"
+    },
+    {
+     "ar": "غَيْم",
+     "en": "cloud"
+    },
+    {
+     "ar": "غَابَة",
+     "en": "forest"
+    },
+    {
+     "ar": "غُرَاب",
+     "en": "crow"
+    }
+   ]
+  }
+ ]
+}
