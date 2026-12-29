@@ -1,0 +1,41 @@
+name: build-aab
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout private repo
+        uses: actions/checkout@v4
+        with:
+          repository: mordydesign/lughati
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: src
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.3
+          channel: stable
+      - name: Build signed AAB
+        working-directory: src
+        run: |
+          flutter --version
+          flutter pub get
+          flutter build appbundle --release --target-platform android-arm64 --no-tree-shake-icons
+          ls -l build/app/outputs/bundle/release
+      - name: Verify signature
+        working-directory: src
+        run: |
+          AAB=build/app/outputs/bundle/release/app-release.aab
+          keytool -printcert -jarfile "$AAB" | grep -E 'Owner|SHA256'
+          unzip -l "$AAB" | grep -E 'lib/arm64-v8a/libapp.so|flutter_assets/AssetManifest' | head -5
+      - name: Publish AAB to private release
+        working-directory: src
+        env:
+          GH_TOKEN: ${{ secrets.PRIVATE_REPO_TOKEN }}
+        run: |
+          gh release create "aab-${{ github.run_number }}" build/app/outputs/bundle/release/app-release.aab --repo mordydesign/lughati --title "AAB ${{ github.run_number }}" --notes "signed release AAB built by CI"
