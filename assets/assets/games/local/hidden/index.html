@@ -103,7 +103,7 @@ button.pill:active{transform:scale(.95)}
 .slot span{line-height:1}
 </style></head><body>
 <div id="stage">
- <div id="hud"><div class="pill" id="levelPill">المستوى ١</div><div class="pill" id="starsPill">⭐ ٠</div><button class="pill" id="hintBtn">💡 تلميح</button><button class="pill" id="soundBtn">🔊</button></div><div id="stageSel" style="position:absolute;left:8px;z-index:8;display:flex;flex-direction:column;gap:5px"></div>
+ <div id="hud"><div class="pill" id="levelPill">المستوى ١</div><div class="pill" id="starsPill">★ ٠</div><button class="pill" id="hintBtn">💡 تلميح</button><button class="pill" id="soundBtn">🔊</button></div><div id="stageSel" style="position:absolute;left:8px;z-index:8;display:flex;flex-direction:column;gap:5px"></div>
  <div id="top"><div id="pic"><img class="animal" id="animal" alt=""><div id="fog"></div><div id="wordName"></div></div><div id="slots"></div></div>
  <div id="heroWrap"><div id="heroShadow"></div><div id="flash"></div><div id="heroInner">
   <img id="heroBase" src="assets/king1-full.png" alt="">
@@ -113,7 +113,7 @@ button.pill:active{transform:scale(.95)}
  <div id="toast"></div><div id="reveal" style="position:absolute;inset:0;z-index:70;display:none;align-items:center;justify-content:center;flex-direction:column;padding-bottom:max(14px,calc(env(safe-area-inset-bottom,0px) + var(--bottom-padding,0px) + 14px));background:radial-gradient(circle,rgba(122,84,180,.97),rgba(34,20,80,.98) 72%)"><img id="revealImg" style="height:min(66vh,640px);max-width:84vw;object-fit:contain;filter:drop-shadow(0 0 3px rgba(34,20,80,.95)) drop-shadow(0 0 16px rgba(255,243,214,.95)) drop-shadow(0 18px 34px rgba(0,0,0,.5))"><div id="revealTxt" style="color:#FFF3D6;font-size:22px;text-align:center;margin:0 14px;background:#221450;border:2px solid #FFC46E;border-radius:999px;padding:4px 24px"></div><button class="pill" id="revealBtn" style="margin-top:12px;font-size:17px">رائع! أكمل ▶</button></div>
 <div id="wardPanel" style="position:absolute;inset:0;z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(circle,rgba(122,84,180,.97),rgba(34,20,80,.98) 72%);padding:14px"><div id="wardTitle" style="color:#FFF3D6;font-size:19px;text-align:center;background:#221450;border:2px solid #FFC46E;border-radius:999px;padding:4px 26px">👑 ملابس الملك</div><div id="wardStage"></div><div style="color:#FFF3D6;font-size:14px;background:#221450;border:1.5px solid #FFC46E;border-radius:999px;padding:1px 16px;margin-bottom:8px">اضغط على قطعة لتلبسها أو تخلعها 👗</div><div id="wardItems" style="display:flex;flex-wrap:wrap;gap:7px;justify-content:center;max-width:96vw"></div><div id="wardBtns"><button class="pill" id="wardAllOn">لبس الكل 👑</button><button class="pill" id="wardAllOff">خلع الكل</button><button class="pill" id="switchHero">تبديل البطل 🔄</button><button class="pill" id="wardClose" style="font-size:15px">إغلاق ✖</button></div></div>
  <div id="itemPop" style="position:absolute;inset:0;z-index:85;display:none;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(circle,rgba(122,84,180,.97),rgba(34,20,80,.98) 72%);padding:16px"><div id="itemTxt" style="color:#3A1D00;font-size:27px;font-weight:bold;background:linear-gradient(180deg,#FFE1A0,#F5A623);border:2px solid #221450;border-radius:999px;padding:5px 28px;box-shadow:0 0 0 2px #FFF3D6,0 10px 26px rgba(0,0,0,.5);text-align:center"></div><img id="itemImg" style="height:min(60vh,600px);max-width:84vw;object-fit:contain;filter:drop-shadow(0 0 3px rgba(34,20,80,.95)) drop-shadow(0 0 16px rgba(255,243,214,.95)) drop-shadow(0 18px 34px rgba(0,0,0,.5))"><button class="pill" id="itemBtn" style="font-size:18px">رائع! أكمل ▶</button></div>
-<div id="startScreen"><div id="startTitle">اختر بطلك ⭐</div><div id="startSub">من سيجمع الحروف المخفية؟</div><div id="heroCards"><button class="heroCard" id="cardBoy"><img src="assets/king1-full.png" alt="ولد"><b>ولد 👑</b><span>الملك الصغير</span></button><button class="heroCard" id="cardGirl"><img src="assets/princess1-full.webp" alt="بنت"><b>بنت 👑</b><span>الأميرة الصغيرة</span></button></div><div id="startSub2" style="color:#FFF3D6;font-size:13px;background:#221450;border:1.5px solid #FFC46E;border-radius:999px;padding:1px 14px">اضغط على بطلك لتبدأ اللعب 🎮</div></div>
+<div id="startScreen"><div id="startTitle">اختر بطلك ★</div><div id="startSub">من سيجمع الحروف المخفية؟</div><div id="heroCards"><button class="heroCard" id="cardBoy"><img src="assets/king1-full.png" alt="ولد"><b>ولد</b><span>الملك الصغير</span></button><button class="heroCard" id="cardGirl"><img src="assets/princess1-full.webp" alt="بنت"><b>بنت</b><span>الأميرة الصغيرة</span></button></div><div id="startSub2" style="color:#FFF3D6;font-size:13px;background:#221450;border:1.5px solid #FFC46E;border-radius:999px;padding:1px 14px">اضغط على بطلك لتبدأ اللعب 🎮</div></div>
 </div><div id="wrong"></div>
 <script>
 const ROUNDS=[
@@ -286,7 +286,7 @@ function load(i){level=((i%ROUNDS.length)+ROUNDS.length)%ROUNDS.length;found=0;h
  $('levelPill').textContent='مرحلة '+arNum(L.stage)+' من ٤ • سؤال '+arNum(level%PER_STAGE+1)+' من '+arNum(PER_STAGE);
  $('stage').style.backgroundImage=`linear-gradient(rgba(12,14,50,.16),rgba(12,14,50,.30)),url(${BG[L.stage]})`;
  worn=earnedCount(L.stage);wearUpTo(worn);renderStageSel();saveState();
- $('starsPill').textContent='⭐ '+arNum(stars);
+ $('starsPill').textContent='★ '+arNum(stars);
  $('hintBtn').textContent='💡 تلميح '+arNum(hints);
  $('animal').src=L.img;$('wordName').textContent=L.words.join(' ');$('pic').classList.remove('done');
  {const _wf=innerWidth>=560?1.5:1;const _pw=(letters.length>10?190:letters.length>6?220:258)*_wf;$('pic').style.maxWidth=Math.round(_pw)+'px';}
@@ -323,7 +323,7 @@ function tap(btn){if(busy||btn.classList.contains('gone'))return;
   filledSet.add(idx);found++;fogStep();markNext();
   busy=false;armIdle();
   if(nextIdx()>=lettersOf().length)win();else toast(H().well+'! الضباب يقل 🌤️')},580);}
-function win(){play(snd.done);stars+=3;$('starsPill').textContent='⭐ '+arNum(stars);
+function win(){play(snd.done);stars+=3;$('starsPill').textContent='★ '+arNum(stars);
  $('pic').classList.add('done');clearTimeout(idleTimer);markNext();
  const isNew=!doneRounds.has(level);doneRounds.add(level);
  const beforeWorn=worn;saveState();renderStageSel();
