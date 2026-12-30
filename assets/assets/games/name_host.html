@@ -7,6 +7,8 @@
 <style>
   html, body { margin:0; padding:0; height:100%; width:100%; background:#0D3B26; overflow:hidden; }
   #g { display:block; width:100%; height:100%; border:0; background:#0D3B26; }
+  #msg { position:fixed; inset:0; z-index:8; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:24px; background:#0D3B26; color:#fff; font-family:system-ui,-apple-system,sans-serif; font-size:18px; text-align:center; }
+  #msg[hidden] { display:none; }
 </style>
 </head>
 <body>
@@ -23,6 +25,7 @@
     * iframe بالـid `g` — نسخة الويب بتقرا منه (نفس الجسر القديم).
 -->
 <iframe id="g" src="name/index.html" allow="autoplay; fullscreen; microphone" title="لعبة الاسم"></iframe>
+<div id="msg" hidden><p>اللعبة مش متاحة دلوقتي</p><p style="font-size:14px;opacity:.8">دوس السهم اللي فوق عشان ترجع</p></div>
 <script>
 (function () {
   var frame = document.getElementById('g');
@@ -78,6 +81,22 @@
       if (window.LughatiHost && window.LughatiHost.postMessage) window.LughatiHost.postMessage(msg);
     } catch (e) {}
   }
+
+  // لو صفحة اللعبة فاضية (ملف صفر بايت زي اللي عمل الشاشة الخضرا)، بنقول
+  // للطفل إن اللعبة مش متاحة بدل ما يقعد قدام شاشة فاضية.
+  frame.addEventListener('load', function () {
+    setTimeout(function () {
+      var d = gameDoc();
+      var txt = '';
+      var hasInput = false;
+      try { txt = d && d.body ? String(d.body.innerText || '') : ''; } catch (e) {}
+      try { hasInput = !!(d && d.getElementById('nameInput')); } catch (e) {}
+      if (!hasInput && txt.replace(/\s/g, '').length < 5) {
+        var msg = document.getElementById('msg');
+        if (msg) msg.hidden = false;
+      }
+    }, 1800);
+  });
 
   window.__lughati = {
     probe: function () {
