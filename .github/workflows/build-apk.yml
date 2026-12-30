@@ -33,6 +33,8 @@ jobs:
           sed -i '/^org.gradle.jvmargs/d' android/gradle.properties
           echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" >> android/gradle.properties
           echo "org.gradle.workers.max=4" >> android/gradle.properties
+          grep -n '^version:' pubspec.yaml
+          grep -n 'versionCode = if\|versionName = if' android/app/build.gradle.kts
       - name: Build store APK (com.mordy.lughati)
         working-directory: src
         env:
@@ -41,13 +43,13 @@ jobs:
           flutter --version
           flutter pub get
           flutter build apk --release --target-platform android-arm64 --no-tree-shake-icons
-          cp build/app/outputs/flutter-apk/app-release.apk /tmp/lughati-2140-store.apk
-          ls -l /tmp/lughati-2140-store.apk
+          cp build/app/outputs/flutter-apk/app-release.apk /tmp/lughati-2141-store.apk
+          ls -l /tmp/lughati-2141-store.apk
       - name: Verify package, version and signature
         run: |
           BT=$(ls -d "$ANDROID_HOME"/build-tools/* | tail -1)
-          APK=/tmp/lughati-2140-store.apk
-          "$BT/aapt2" dump badging "$APK" | grep -E "^package:|^application-label:|^native-code:" 
+          APK=/tmp/lughati-2141-store.apk
+          "$BT/aapt2" dump badging "$APK" | grep -E "^package:|^application-label:|^native-code:"
           keytool -printcert -jarfile "$APK" | grep -E 'Owner:|SHA256:' | head -2
           sha256sum "$APK"
           echo "| store APK | $(stat -c%s "$APK") | $(sha256sum "$APK" | cut -d' ' -f1) |" >> "$GITHUB_STEP_SUMMARY"
@@ -55,10 +57,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "apk-2140-${{ github.run_number }}" /tmp/lughati-2140-store.apk \
+          gh release create "apk-2141-${{ github.run_number }}" /tmp/lughati-2141-store.apk \
             --repo mordydesign/lughati-preview \
-            --title "Lughati 1.0.117 (2140) store APK" \
-            --notes "signed release APK, package com.mordy.lughati, versionCode 2140" \
+            --title "Lughati 1.0.118 (2141) store APK" \
+            --notes "signed release APK, package com.mordy.lughati, versionCode 2141" \
             --prerelease
 
   preview:
@@ -88,18 +90,19 @@ jobs:
           sed -i '/^org.gradle.jvmargs/d' android/gradle.properties
           echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" >> android/gradle.properties
           echo "org.gradle.workers.max=4" >> android/gradle.properties
+          grep -n '^version:' pubspec.yaml
       - name: Build preview APK (com.mordy.lughati.preview)
         working-directory: src
         run: |
           flutter --version
           flutter pub get
           flutter build apk --release --target-platform android-arm64 --no-tree-shake-icons
-          cp build/app/outputs/flutter-apk/app-release.apk /tmp/lughati-2137-preview.apk
-          ls -l /tmp/lughati-2137-preview.apk
+          cp build/app/outputs/flutter-apk/app-release.apk /tmp/lughati-2141-preview.apk
+          ls -l /tmp/lughati-2141-preview.apk
       - name: Verify package, version and signature
         run: |
           BT=$(ls -d "$ANDROID_HOME"/build-tools/* | tail -1)
-          APK=/tmp/lughati-2137-preview.apk
+          APK=/tmp/lughati-2141-preview.apk
           "$BT/aapt2" dump badging "$APK" | grep -E "^package:|^application-label:|^native-code:"
           keytool -printcert -jarfile "$APK" | grep -E 'Owner:|SHA256:' | head -2
           sha256sum "$APK"
@@ -108,10 +111,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "apkp-2137-${{ github.run_number }}" /tmp/lughati-2137-preview.apk \
+          gh release create "apkp-2141-${{ github.run_number }}" /tmp/lughati-2141-preview.apk \
             --repo mordydesign/lughati-preview \
-            --title "Lughati 1.0.116-preview (2137) preview APK" \
-            --notes "signed preview APK, package com.mordy.lughati.preview, versionCode 2137" \
+            --title "Lughati 1.0.118-preview (2141) preview APK" \
+            --notes "signed preview APK, package com.mordy.lughati.preview, versionCode 2141" \
             --prerelease
 
   aab:
@@ -141,6 +144,7 @@ jobs:
           sed -i '/^org.gradle.jvmargs/d' android/gradle.properties
           echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" >> android/gradle.properties
           echo "org.gradle.workers.max=4" >> android/gradle.properties
+          grep -n '^version:' pubspec.yaml
       - name: Build store AAB (com.mordy.lughati)
         working-directory: src
         env:
@@ -149,34 +153,34 @@ jobs:
           flutter --version
           flutter pub get
           flutter build appbundle --release --target-platform android-arm64 --no-tree-shake-icons
-          cp build/app/outputs/bundle/release/app-release.aab /tmp/lughati-2140-store.aab
-          ls -l /tmp/lughati-2140-store.aab
+          cp build/app/outputs/bundle/release/app-release.aab /tmp/lughati-2141-store.aab
+          ls -l /tmp/lughati-2141-store.aab
       - name: Verify AAB from its own bytes
         run: |
           curl -sSL -o /tmp/bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
-          java -jar /tmp/bt.jar validate --bundle=/tmp/lughati-2140-store.aab
-          java -jar /tmp/bt.jar dump manifest --bundle=/tmp/lughati-2140-store.aab > /tmp/m.xml
+          java -jar /tmp/bt.jar validate --bundle=/tmp/lughati-2141-store.aab
+          java -jar /tmp/bt.jar dump manifest --bundle=/tmp/lughati-2141-store.aab > /tmp/m.xml
           echo "--- AAB manifest:"
           grep -oE 'package="[^"]*"|versionCode="[0-9]+"|versionName="[^"]*"' /tmp/m.xml | head -3
           VC=$(grep -oE 'versionCode="[0-9]+"' /tmp/m.xml | head -1 | grep -oE '[0-9]+')
           echo "AAB versionCode=$VC"
-          test "$VC" -gt 2130
-          keytool -printcert -jarfile /tmp/lughati-2140-store.aab | grep -E 'Owner:|SHA256:' | head -2
-          ls -lh /tmp/lughati-2140-store.aab
-          sha256sum /tmp/lughati-2140-store.aab
-          echo "| store AAB | $(stat -c%s /tmp/lughati-2140-store.aab) | $(sha256sum /tmp/lughati-2140-store.aab | cut -d' ' -f1) |" >> "$GITHUB_STEP_SUMMARY"
+          test "$VC" -gt 2140
+          keytool -printcert -jarfile /tmp/lughati-2141-store.aab | grep -E 'Owner:|SHA256:' | head -2
+          ls -lh /tmp/lughati-2141-store.aab
+          sha256sum /tmp/lughati-2141-store.aab
+          echo "| store AAB | $(stat -c%s /tmp/lughati-2141-store.aab) | $(sha256sum /tmp/lughati-2141-store.aab | cut -d' ' -f1) |" >> "$GITHUB_STEP_SUMMARY"
       - name: Upload AAB as run artifact
         uses: actions/upload-artifact@v4
         with:
-          name: store-aab-2140
-          path: /tmp/lughati-2140-store.aab
+          name: store-aab-2141
+          path: /tmp/lughati-2141-store.aab
           retention-days: 14
       - name: Publish AAB to private release
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.PRIVATE_REPO_TOKEN }}
         run: |
-          gh release create "aab-2140-${{ github.run_number }}" /tmp/lughati-2140-store.aab \
+          gh release create "aab-2141-${{ github.run_number }}" /tmp/lughati-2141-store.aab \
             --repo mordydesign/lughati \
-            --title "Lughati 1.0.117 (2140) store AAB" \
+            --title "Lughati 1.0.118 (2141) store AAB" \
             --notes "signed store AAB, package com.mordy.lughati, versionCode verified from the bundle"
