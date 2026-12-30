@@ -1,0 +1,68 @@
+name: bump-version
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout private repo
+        uses: actions/checkout@v4
+        with:
+          repository: mordydesign/lughati
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: src
+      - name: Increment version in the repo files
+        working-directory: src
+        run: |
+          set -e
+          echo "--- before"
+          grep -n '^version:' pubspec.yaml
+          grep -n 'versionCode = if\|versionName = if' android/app/build.gradle.kts
+          python3 - <<'PY'
+          import re
+          p = 'pubspec.yaml'
+          s = open(p, encoding='utf-8').read()
+          m = re.search(r'^version:\s*([0-9]+)\.([0-9]+)\.([0-9]+)\+([0-9]+)\s*$', s, re.M)
+          if not m:
+              raise SystemExit('cannot parse version line')
+          major, minor, patch, code = (int(x) for x in m.groups())
+          new_patch = patch + 1
+          new_code = code + 1
+          new_name = f'{major}.{minor}.{new_patch}'
+          new_ver = f'{new_name}+{new_code}'
+          s = s[:m.start()] + f'version: {new_ver}' + s[m.end():]
+          open(p, 'w', encoding='utf-8').write(s)
+          p = 'android/app/build.gradle.kts'
+          s = open(p, encoding='utf-8').read()
+          s = re.sub(r'versionCode = if \(storeBuild\) \d+', f'versionCode = if (storeBuild) {new_code}', s, count=1)
+          s = re.sub(r'versionName = if \(storeBuild\) "[^"]*"', f'versionName = if (storeBuild) "{new_name}"', s, count=1)
+          open(p, 'w', encoding='utf-8').write(s)
+          print('NEW_VERSION=' + new_ver)
+          print('NEW_NAME=' + new_name)
+          print('NEW_CODE=' + str(new_code))
+          PY
+          echo "--- after"
+          grep -n '^version:' pubspec.yaml
+          grep -n 'versionCode = if\|versionName = if' android/app/build.gradle.kts
+      - name: Commit and push
+        working-directory: src
+        run: |
+          set -e
+          git config user.name "lughati-ci"
+          git config user.email "ci@users.noreply.github.com"
+          git add pubspec.yaml android/app/build.gradle.kts
+          if git diff --cached --quiet; then
+            echo "nothing to change"
+          else
+            NEW=$(grep -E '^version:' pubspec.yaml | awk '{print $2}')
+            git commit -m "Set version ${NEW}"
+            git push origin HEAD:main
+          fi
+          echo "HEAD=$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          git log -1 --oneline >> "$GITHUB_STEP_SUMMARY"
+          grep -E '^version:' pubspec.yaml >> "$GITHUB_STEP_SUMMARY"
