@@ -43996,6 +43996,7 @@ _.f=0
 _.y=_.x=_.w=_.r=null
 _.z=!1
 _.Q=$
+_.as=null
 _.dF$=a
 _.bh$=b
 _.c=_.a=null},
@@ -165363,11 +165364,11 @@ if(k)o=A.bb(B.aqP,B.dn,l,30)
 else o=A.bY("assets/images/assistant/mic-jewel.webp",B.D,l,l,B.aq,B.aR,!1,48,!1,l,l,l)
 q=A.bA(l,!0,l,A.a3(B.D,o,B.F,l,l,new A.W(p,l,l,l,l,l,B.b0),l,64,B.csJ,l,l,l,l,64),!1,l,l,l,!1,l,!1,l,l,l,l,l,l,l,l,l,l,l,q,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,B.a9,l)
 if(k){j=j?"Recording":"\u062c\u0627\u0631\u064a \u0627\u0644\u062a\u0633\u062c\u064a\u0644"
-j=A.a_(A.a([A.S(A.a([A.i(j,l,l,l,l,A.kI(B.Y),l,l,l),A.i(A.ac(B.o.dQ(B.i.k(B.i.aU(m.f,60)),2,"0"))+":"+A.ac(B.o.dQ(B.i.k(B.i.aA(m.f,60)),2,"0")),l,l,l,l,A.fY(B.bS),l,l,l)],r),B.a3,B.v,B.w,0,B.B),B.b3,A.a9(A.eW(m.gUY(),new A.bkz(m),l),1,l)],r),B.y,B.csH,B.v,B.w,0,l)}else{j=m.gEi()
+j=A.a_(A.a([A.S(A.a([A.i(j,l,l,l,l,A.kI(B.Y),l,l,l),A.i(A.ac(B.o.dQ(B.i.k(B.i.aU(m.f,60)),2,"0"))+":"+A.ac(B.o.dQ(B.i.k(B.i.aA(m.f,60)),2,"0")),l,l,l,l,A.fY(B.bS),l,l,l)],r),B.a3,B.v,B.w,0,B.B),B.b3,A.a9(A.eW(m.gUY(),new A.bkz(m),l),1,l)],r),B.y,B.csH,B.v,B.w,0,l)}else{j=m.as
+if(!(j!=null)){j=m.gEi()
 p=m.a
 if(j===B.rS)j=p.e?"Your voice is recorded":"\u0633\u062c\u0644\u062a \u0635\u0648\u062a\u0643"
-else j=p.e?"The mic is ready":"\u0627\u0644\u0645\u064a\u0643\u0631\u0648\u0641\u0648\u0646 \u062c\u0627\u0647\u0632"
-j=A.a([A.i(j,l,l,l,l,A.e2(B.bS),l,l,l)],r)
+else j=p.e?"The mic is ready":"\u0627\u0644\u0645\u064a\u0643\u0631\u0648\u0641\u0648\u0646 \u062c\u0627\u0647\u0632"}j=A.a([A.i(j,l,l,l,l,A.e2(B.bS),l,l,l)],r)
 p=m.w
 if(p!=null){o="\u0633\u0645\u0639\u062a\u0643: "+p
 p="Heard: "+p
@@ -165452,8 +165453,9 @@ A.bky.prototype={
 $0(){var s=this.a
 s.z=!1
 s.y=s.x=s.w=null
-if(this.b==null)s.d=B.rR
-else s.d=B.yI},
+if(this.b==null){s.d=B.rR
+s.as=s.a.e?"Microphone not available \u2014 allow it in device settings, or try on a phone.":"\u0627\u0644\u0645\u064a\u0643\u0631\u0648\u0641\u0648\u0646 \u0645\u0634 \u0645\u062a\u0627\u062d \u2014 \u0627\u0633\u0645\u062d \u0628\u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0629 \u0645\u0646 \u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0627\u0644\u062c\u0647\u0627\u0632\u060c \u0623\u0648 \u062c\u0631\u0651\u0628 \u0639\u0644\u0649 \u0627\u0644\u062a\u0644\u064a\u0641\u0648\u0646."}else{s.as=null
+s.d=B.yI}},
 $S:0}
 A.bkq.prototype={
 $0(){return this.a.x=null},
