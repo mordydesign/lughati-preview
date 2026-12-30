@@ -1,0 +1,50 @@
+name: aab-size-2141
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  size:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Download the AAB artifact from build-apk run 52778718078
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          ART=$(gh api /repos/mordydesign/lughati-preview/actions/runs/52778718078/artifacts --jq '.artifacts[] | select(.name=="store-aab-2141") | .id')
+          echo "artifact id: $ART"
+          curl -sSL -H "Authorization: Bearer $GH_TOKEN" -o /tmp/aab.zip \
+            "https://api.github.com/repos/mordydesign/lughati-preview/actions/artifacts/$ART/zip"
+          mkdir -p /tmp/aab && unzip -o /tmp/aab.zip -d /tmp/aab
+          ls -l /tmp/aab
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: bundletool get-size
+        run: |
+          set -e
+          curl -sSL -o /tmp/bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          AAB=$(ls /tmp/aab/*.aab | head -1)
+          echo "AAB: $AAB"; ls -l "$AAB"; sha256sum "$AAB"
+          keytool -genkeypair -keystore /tmp/k.jks -storepass pass123 -keypass pass123 \
+            -alias k -keyalg RSA -keysize 2048 -validity 1000 -dname "CN=tmp" >/dev/null 2>&1
+          java -jar /tmp/bt.jar build-apks --bundle="$AAB" --output=/tmp/x.apks \
+            --ks=/tmp/k.jks --ks-pass=pass:pass123 --ks-key-alias=k --key-pass=pass:pass123 --mode=default
+          echo "=== TOTAL (min/max across devices)"
+          java -jar /tmp/bt.jar get-size total --apks=/tmp/x.apks
+          echo "=== TOTAL by ABI, DENSITY, LANGUAGE"
+          java -jar /tmp/bt.jar get-size total --apks=/tmp/x.apks \
+            --dimensions=ABI,SCREEN_DENSITY,LANGUAGE > /tmp/sizes.txt 2>&1 || true
+          head -5 /tmp/sizes.txt
+          echo "--- arm64 rows (any density/language)"
+          grep -i 'arm64' /tmp/sizes.txt | head -20
+          echo "--- rows with ar language"
+          grep -iE '(^|,)ar(,|$)' /tmp/sizes.txt | head -10
+          echo "=== SUMMARY LINES"
+          java -jar /tmp/bt.jar get-size total --apks=/tmp/x.apks >> "$GITHUB_STEP_SUMMARY" 2>&1 || true
