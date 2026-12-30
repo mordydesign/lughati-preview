@@ -1,0 +1,46 @@
+name: measure
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  size:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Download the newest store AAB artifact
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          ART=$(gh api "/repos/mordydesign/lughati-preview/actions/artifacts?per_page=100" \
+            --jq '[.artifacts[] | select(.name | startswith("store-aab"))] | sort_by(.created_at) | last | .id')
+          NAME=$(gh api "/repos/mordydesign/lughati-preview/actions/artifacts?per_page=100" \
+            --jq '[.artifacts[] | select(.name | startswith("store-aab"))] | sort_by(.created_at) | last | .name')
+          echo "artifact: $NAME id=$ART"
+          curl -sSL -H "Authorization: Bearer $GH_TOKEN" -o /tmp/aab.zip \
+            "https://api.github.com/repos/mordydesign/lughati-preview/actions/artifacts/$ART/zip"
+          mkdir -p /tmp/aab && unzip -o /tmp/aab.zip -d /tmp/aab
+          ls -l /tmp/aab
+          F=$(ls /tmp/aab/*.aab | head -1)
+          echo "SIZE: $(stat -c%s "$F")" >> "$GITHUB_STEP_SUMMARY"
+          echo "SHA: $(sha256sum "$F" | cut -d' ' -f1)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: bundletool get-size total
+        run: |
+          set -e
+          curl -sSL -o /tmp/bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          AAB=$(ls /tmp/aab/*.aab | head -1)
+          keytool -genkeypair -keystore /tmp/k.jks -storepass pass123 -keypass pass123 \
+            -alias k -keyalg RSA -keysize 2048 -validity 1000 -dname "CN=tmp" >/dev/null 2>&1
+          java -jar /tmp/bt.jar build-apks --bundle="$AAB" --output=/tmp/x.apks \
+            --ks=/tmp/k.jks --ks-pass=pass:pass123 --ks-key-alias=k --key-pass=pass:pass123 --mode=default
+          echo "=== get-size total"
+          java -jar /tmp/bt.jar get-size total --apks=/tmp/x.apks | tee /tmp/s.txt
+          cat /tmp/s.txt >> "$GITHUB_STEP_SUMMARY"
