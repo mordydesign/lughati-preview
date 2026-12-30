@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#BFE6FA">
+<title>أيهما أطول؟ — لغتي</title>
+<link rel="icon" href="assets/img/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="panel">
+
+  <div class="head">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">لغتي</span>
+    </div>
+    <p class="counter" id="counter">الجَوْلَة ١ مِنْ ٩</p>
+  </div>
+
+  <div class="qrow">
+    <button class="go-btn" id="goBtn" type="button">
+      صوت جديد
+      <span class="arrow">‹</span>
+    </button>
+  </div>
+
+  <div class="lanes" id="lanes">
+
+    <div class="lane">
+      <div class="sign">طريق قصير</div>
+      <div class="road short">
+        <div class="car idle"><img src="assets/img/car.png" alt=""></div>
+      </div>
+      <button class="option" type="button">
+        <span class="glyph"></span>
+        <span class="tag"></span>
+        <span class="ex"></span>
+      </button>
+    </div>
+
+    <div class="lane">
+      <div class="sign">طريق طويل</div>
+      <div class="road long">
+        <div class="car idle"><img src="assets/img/car.png" alt=""></div>
+      </div>
+      <button class="option" type="button">
+        <span class="glyph"></span>
+        <span class="tag"></span>
+        <span class="ex"></span>
+      </button>
+    </div>
+
+  </div>
+
+  <p class="explain" id="explain"></p>
+  <p class="hint" id="hint">اضغط على البطاقة لتسمع الصوت</p>
+
+  <div class="navrow">
+    <button class="next-btn" id="nextBtn" type="button">التالي</button>
+  </div>
+
+</div>
+
+<div class="overlay" id="startScreen">
+  <div class="sheet">
+    <h1 class="sheet-title">أَيُّهُمَا أَطْوَل؟</h1>
+    <div class="sheet-hero"><img src="assets/img/boy_pointing.png" alt=""></div>
+    <p class="sheet-note">اِسْمَعِ الصَّوْتَ، وَشَاهِدِ السَّيَّارَةَ تَسِيرُ عَلَى طَرِيقِهَا</p>
+    <p class="sheet-text">الطَّرِيقُ الطَّوِيلُ لِلْمَدِّ، وَالْقَصِيرُ لِلْحَرَكَةِ</p>
+    <button class="big-btn" id="startBtn" type="button">ابدأ اللعب</button>
+  </div>
+</div>
+
+<div class="overlay hidden" id="endScreen">
+  <div class="sheet">
+    <h1 class="sheet-title big">أَحْسَنْتُمْ!</h1>
+    <div class="sheet-hero"><img src="assets/img/boy_celebrating.png" alt=""></div>
+    <p class="score" id="endText">نَتِيجَتُكَ: ٠ مِنْ ٥</p>
+    <p class="score-sub">تَدَرَّبْ مَرَّةً أُخْرَى لِتَجْمَعَ خَمْسًا مِنْ خَمْس</p>
+    <button class="big-btn" id="againBtn" type="button">من جديد</button>
+  </div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script src="game.js"></script>
+</body>
+</html>
