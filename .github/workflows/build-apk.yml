@@ -50,6 +50,7 @@ jobs:
           "$BT/aapt2" dump badging "$APK" | grep -E "^package:|^application-label:|^native-code:" 
           keytool -printcert -jarfile "$APK" | grep -E 'Owner:|SHA256:' | head -2
           sha256sum "$APK"
+          echo "| store APK | $(stat -c%s "$APK") | $(sha256sum "$APK" | cut -d' ' -f1) |" >> "$GITHUB_STEP_SUMMARY"
       - name: Publish to release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -102,6 +103,7 @@ jobs:
           "$BT/aapt2" dump badging "$APK" | grep -E "^package:|^application-label:|^native-code:"
           keytool -printcert -jarfile "$APK" | grep -E 'Owner:|SHA256:' | head -2
           sha256sum "$APK"
+          echo "| preview APK | $(stat -c%s "$APK") | $(sha256sum "$APK" | cut -d' ' -f1) |" >> "$GITHUB_STEP_SUMMARY"
       - name: Publish to release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -162,6 +164,7 @@ jobs:
           keytool -printcert -jarfile /tmp/lughati-2140-store.aab | grep -E 'Owner:|SHA256:' | head -2
           ls -lh /tmp/lughati-2140-store.aab
           sha256sum /tmp/lughati-2140-store.aab
+          echo "| store AAB | $(stat -c%s /tmp/lughati-2140-store.aab) | $(sha256sum /tmp/lughati-2140-store.aab | cut -d' ' -f1) |" >> "$GITHUB_STEP_SUMMARY"
       - name: Upload AAB as run artifact
         uses: actions/upload-artifact@v4
         with:
