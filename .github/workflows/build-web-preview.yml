@@ -1,0 +1,42 @@
+name: build-web-preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout private repo
+        uses: actions/checkout@v4
+        with:
+          repository: mordydesign/lughati
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: src
+      - name: Show commit
+        working-directory: src
+        run: git log -1 --oneline && grep -E '^version:' pubspec.yaml
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.3
+          channel: stable
+          cache: true
+      - name: Build web
+        working-directory: src
+        shell: bash
+        run: |
+          set -o pipefail
+          flutter pub get
+          flutter build web --release --no-wasm-dry-run --base-href /lughati-preview/ 2>&1 | tail -40
+          test -s build/web/index.html
+          test -s build/web/main.dart.js
+          du -sh build/web
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./src/build/web
+          publish_branch: gh-pages
+          force_orphan: false
+          commit_message: "web preview from ${{ github.run_id }}"
