@@ -43047,7 +43047,7 @@ e=A.a([],d9)
 d=A.a([],t.Ey)
 for(k=e1.length,c=-h,b=h*h,a=g>0,a0=j*2,a1=n*0.2,a2=j*0.5,a3=0,a4=0,a5=0,a6=0,a7=0,r=0;r<e1.length;e1.length===k||(0,A.C)(e1),++r){a8=e1[r]
 if(B.f.ga6(a8))continue
-a9=B.m.er(a8.length*0.12)
+a9=B.m.er(a8.length*0.2)
 b0=a8.length
 b1=b0>a9*2+1?B.f.d5(a8,a9,b0-a9):a8
 b2=Math.max(2,a2)
@@ -156156,8 +156156,8 @@ n.Q=B.cK
 if(p.b===B.kS){s=p.c
 r=s==null
 q=r?o:s.b
-if(!((q==null?0:q)<0.65)){q=r?o:s.c
-q=(q==null?1:q)<0.6}else q=!0
+if(!((q==null?0:q)<0.5)){q=r?o:s.c
+q=(q==null?1:q)<0.4}else q=!0
 if(q){s=r?o:s.a
 s=(s==null?0:s)>=0.35}else s=!1
 s=s?"\u0643\u0645\u0651\u0644 \u062a\u0644\u0648\u064a\u0646 \u0627\u0644\u062d\u0631\u0641 \u0643\u0644\u0647 \u2014 \u0644\u0633\u0647 \u0641\u064a\u0647 \u0623\u062c\u0632\u0627\u0621 \u0645\u0646 \u0627\u0644\u062d\u0631\u0641 \u0641\u0627\u0636\u064a\u0629.":"\u0644\u0648\u0651\u0646 \u062c\u0648\u0651\u0647 \u0627\u0644\u062d\u0631\u0641 \u0646\u0641\u0633\u0647 \u2014 \u0627\u0644\u062f\u0647\u0627\u0646 \u0627\u0644\u0644\u064a \u0628\u0631\u0651\u0647 \u0627\u0644\u062d\u0631\u0641 \u0645\u0634 \u0628\u064a\u062a\u062d\u0633\u0628."}else if(p.d)s="\u0628\u0635\u0651 \u0639\u0644\u0649 \u0627\u0644\u062d\u0631\u0641 \u0648\u0647\u0648 \u0628\u064a\u062a\u0643\u062a\u0628\u060c \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a."
@@ -156503,7 +156503,7 @@ case 5:o=p.z=b
 case 4:if(o==null){q=null
 s=1
 break}n=p.Q
-q=A.bNQ(m,n.b,n.a,0.12,null,null,p.ch,o,1,0,0.85,0.8,0)
+q=A.bNQ(m,n.b,n.a,0.18,null,null,p.ch,o,1,0,0.68,0.62,0)
 s=1
 break
 case 1:return A.m(q,r)}})
@@ -156523,7 +156523,7 @@ case 5:o=p.z=b
 case 4:if(o==null){q=null
 s=1
 break}n=p.Q
-q=A.bNQ(m,n.b,n.a,0.05,10,2,p.ch,o,0.25,0.6,0.65,0.6,0.04)
+q=A.bNQ(m,n.b,n.a,0.08,12,2,p.ch,o,0.4,0.4,0.5,0.45,0.04)
 s=1
 break
 case 1:return A.m(q,r)}})
