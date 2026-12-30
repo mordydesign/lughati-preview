@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>لغتي</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; width:100%; background:#0D3B26; overflow:hidden; }
+  #g { display:block; width:100%; height:100%; border:0; background:#0D3B26; }
+</style>
+</head>
+<body>
+<!--
+  حاوية لعبة الاسم: صفحة بتاعتنا من **برّه** مجلد اللعبة.
+  ملفات اللعبة نفسها (`assets/games/name/`) مش متلمسة — الحاوية بس بتعرضها
+  وبتقرا حالتها وتبعتّها للتطبيق.
+
+  كانت فاضية (٠ بايت) في الريبو، فالـWebView على أندرويد كان بيفتح صفحة
+  فاضية: الشاشة الخضرا (لون الحاوية) والتطبيق واقف من غير ما يوصل أي إشارة
+  (شكوى محمد ٣٠ ديسمبر ٢٠٢٦). المحتوى ده بيرجّع الجسر اللي التطبيق مستنيه:
+    * `window.__lughati.probe()`  → JSON {started, ended, n}  (الموبايل)
+    * `LughatiHost.postMessage('LUGHATI_NAME:<الاسم>')` و `'LUGHATI_ENTER'`
+    * iframe بالـid `g` — نسخة الويب بتقرا منه (نفس الجسر القديم).
+-->
+<iframe id="g" src="name/index.html" allow="autoplay; fullscreen; microphone" title="لعبة الاسم"></iframe>
+<script>
+(function () {
+  var frame = document.getElementById('g');
+  var last = '';
+
+  // نسخة الويب بتبعت `src` (مسار اللعبة) و`lang=en` و`z`/`cam` (الكادر).
+  // الموبايل بيفتح نفس الصفحة من الأصول من غير باراميترات، فالمسار النسبي
+  // `name/index.html` هو الافتراضي.
+  try {
+    var q = window.location.search || '';
+    var params = {};
+    q.replace(/^\?/, '').split('&').forEach(function (p) {
+      if (!p) return;
+      var kv = p.split('=');
+      params[decodeURIComponent(kv[0])] = decodeURIComponent((kv[1] || '').replace(/\+/g, ' '));
+    });
+    var target = params.src && params.src.length ? params.src : 'name/index.html';
+    var extra = [];
+    if (params.lang) extra.push('lang=' + encodeURIComponent(params.lang));
+    frame.src = target + (extra.length ? (target.indexOf('?') >= 0 ? '&' : '?') + extra.join('&') : '');
+    var cam = parseFloat(params.cam || '0');
+    if (cam > 0 && cam < 1) {
+      frame.style.transformOrigin = '50% 50%';
+      frame.style.transform = 'scale(' + (1 / cam).toFixed(3) + ')';
+    }
+  } catch (e) {}
+
+  function gameDoc() {
+    try { return frame.contentDocument || (frame.contentWindow && frame.contentWindow.document); }
+    catch (e) { return null; }
+  }
+  function gameWin() {
+    try { return frame.contentWindow; }
+    catch (e) { return null; }
+  }
+  function gameState() {
+    var w = gameWin();
+    if (!w) return '';
+    try { return String(w.state || ''); } catch (e) { return ''; }
+  }
+  function gameName() {
+    var d = gameDoc();
+    if (d) {
+      var i = d.getElementById('nameInput');
+      if (i && i.value) return String(i.value);
+    }
+    var w = gameWin();
+    if (w) { try { return String(w.name || ''); } catch (e) {} }
+    return '';
+  }
+  function post(msg) {
+    try {
+      if (window.LughatiHost && window.LughatiHost.postMessage) window.LughatiHost.postMessage(msg);
+    } catch (e) {}
+  }
+
+  window.__lughati = {
+    probe: function () {
+      var st = gameState();
+      var started = (st === 'play' || st === 'countdown' || st === 'celebrate' || st === 'end');
+      var ended = (st === 'end');
+      return JSON.stringify({ started: started, ended: ended, n: gameName() || '' });
+    }
+  };
+
+  function tick() {
+    var d = gameDoc();
+    if (d) {
+      var st = gameState();
+      var started = (st === 'play' || st === 'countdown' || st === 'celebrate' || st === 'end');
+      var n = gameName() || '';
+      if (started && n && n !== last) {
+        last = n;
+        post('LUGHATI_NAME:' + n);
+      }
+      var b = d.getElementById('enterBtn');
+      if (b && !b.__lughatiHost) {
+        b.__lughatiHost = 1;
+        b.addEventListener('click', function () { post('LUGHATI_ENTER'); });
+      }
+    }
+    setTimeout(tick, 300);
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
