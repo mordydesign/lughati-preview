@@ -92,10 +92,14 @@
       try { txt = d && d.body ? String(d.body.innerText || '') : ''; } catch (e) {}
       try { hasInput = !!(d && d.getElementById('nameInput')); } catch (e) {}
       if (!hasInput && txt.replace(/\s/g, '').length < 5) {
+        // ملف اللعبة نفسه (name/index.html) لسه صفر بايت في الريبو
+        // (٣٠ ديسمبر ٢٠٢٦): بنبلّغ التطبيق على طول عشان يروح لشاشة الاسم
+        // القديمة بدل ما الطفل يقعد قدام رسالة واقفة.
+        post('LUGHATI_MISSING');
         var msg = document.getElementById('msg');
         if (msg) msg.hidden = false;
       }
-    }, 1800);
+    }, 400);
   });
 
   window.__lughati = {
