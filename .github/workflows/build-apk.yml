@@ -111,3 +111,69 @@ jobs:
             --title "Lughati 1.0.116-preview (2137) preview APK" \
             --notes "signed preview APK, package com.mordy.lughati.preview, versionCode 2137" \
             --prerelease
+
+  aab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout private repo
+        uses: actions/checkout@v4
+        with:
+          repository: mordydesign/lughati
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: src
+      - name: Show commit
+        working-directory: src
+        run: git log -1 --oneline && grep -E '^version:' pubspec.yaml
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.3
+          channel: stable
+      - name: Tune Gradle for CI
+        working-directory: src
+        run: |
+          sed -i '/^org.gradle.jvmargs/d' android/gradle.properties
+          echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" >> android/gradle.properties
+          echo "org.gradle.workers.max=4" >> android/gradle.properties
+      - name: Build store AAB (com.mordy.lughati)
+        working-directory: src
+        env:
+          STORE_BUILD: "true"
+        run: |
+          flutter --version
+          flutter pub get
+          flutter build appbundle --release --target-platform android-arm64 --no-tree-shake-icons
+          cp build/app/outputs/bundle/release/app-release.aab /tmp/lughati-2140-store.aab
+          ls -l /tmp/lughati-2140-store.aab
+      - name: Verify AAB from its own bytes
+        run: |
+          curl -sSL -o /tmp/bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
+          java -jar /tmp/bt.jar validate --bundle=/tmp/lughati-2140-store.aab
+          java -jar /tmp/bt.jar dump manifest --bundle=/tmp/lughati-2140-store.aab > /tmp/m.xml
+          echo "--- AAB manifest:"
+          grep -oE 'package="[^"]*"|versionCode="[0-9]+"|versionName="[^"]*"' /tmp/m.xml | head -3
+          VC=$(grep -oE 'versionCode="[0-9]+"' /tmp/m.xml | head -1 | grep -oE '[0-9]+')
+          echo "AAB versionCode=$VC"
+          test "$VC" -gt 2130
+          keytool -printcert -jarfile /tmp/lughati-2140-store.aab | grep -E 'Owner:|SHA256:' | head -2
+          ls -lh /tmp/lughati-2140-store.aab
+          sha256sum /tmp/lughati-2140-store.aab
+      - name: Upload AAB as run artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: store-aab-2140
+          path: /tmp/lughati-2140-store.aab
+          retention-days: 14
+      - name: Publish AAB to private release
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.PRIVATE_REPO_TOKEN }}
+        run: |
+          gh release create "aab-2140-${{ github.run_number }}" /tmp/lughati-2140-store.aab \
+            --repo mordydesign/lughati \
+            --title "Lughati 1.0.117 (2140) store AAB" \
+            --notes "signed store AAB, package com.mordy.lughati, versionCode verified from the bundle"
