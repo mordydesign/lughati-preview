@@ -156703,7 +156703,7 @@ q=s}return q},
 l(){this.ga9D().l()
 this.auJ()},
 p(a){var s=null,r=this.a.c?"Draw the letter first, then tap Done":s,q=t.Y,p=A.dd(B.ij,this.ga9D(),s)
-return new A.Z(B.fb,A.bB(s,s,s,A.S(A.a([new A.hz("\u0627\u0631\u0633\u0645 \u0627\u0644\u062d\u0631\u0641 \u0623\u0648\u0644\u064b\u0627\u060c \u062b\u0645 \u0627\u0636\u063a\u0637 \xab\u062d\u0633\u0646\u0627\xbb",r,B.cM,52,!0,s),A.GU(B.D,A.b7(B.ara,B.S,s,34),s,new A.aK(p,new A.b2(0.6,1,q),q.i("aK<aT.T>")))],t.p),B.y,B.v,B.w,0,B.B),!1,s,s,s,!1,s,!1,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,B.a9,s),s)}}
+return new A.Z(B.fb,A.bB(s,s,s,A.S(A.a([new A.hz("\u0627\u0631\u0633\u0645 \u0627\u0644\u062d\u0631\u0641 \u0623\u0648\u0651\u0644\u064b\u0627\u060c \u062b\u0645 \u0627\u0636\u063a\u0637 \xab\u062d\u0633\u0646\u0627\xbb",r,B.cM,52,!0,s),A.GU(B.D,A.b7(B.ara,B.S,s,34),s,new A.aK(p,new A.b2(0.6,1,q),q.i("aK<aT.T>")))],t.p),B.y,B.v,B.w,0,B.B),!1,s,s,s,!1,s,!1,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,B.a9,s),s)}}
 A.ak5.prototype={
 p(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e=t.p,d=A.a([],e)
 for(s=this.c,r=this.d,q=0;q<3;++q){p=A.a([],e)
@@ -156905,14 +156905,14 @@ if(s.length===0)return!0
 r=A.a([],t.yv)
 for(q=g.x,p=q.length,o=0;o<q.length;q.length===p||(0,A.B)(q),++o)B.f.H(r,q[o])
 if(r.length===0)return!1
-n=new A.brn(r,18)
+n=new A.brn(r,36)
 for(r=s.length,q=e.a,p=e.c-q,m=e.b,l=e.d-m,o=0;o<s.length;s.length===r||(0,A.B)(s),++o){k=s[o].a
 if(k.length<2)continue
 j=B.f.gW(k)
 i=B.f.gW(k)
 h=B.f.gaC(k)
 k=B.f.gaC(k)
-if(n.$1(new A.q(q+j.a*p,m+i.b*l))&&n.$1(new A.q(q+h.a*p,m+k.b*l)))return!0}return!1},
+if(!(n.$1(new A.q(q+j.a*p,m+i.b*l))&&n.$1(new A.q(q+h.a*p,m+k.b*l))))return!1}return!0},
 kF(a){var s,r=this
 B.f.T(r.x)
 r.ay=null
@@ -157162,7 +157162,7 @@ l=A.kc(B.D,A.a_(j,B.y,e,B.b1,B.ae,0,e),B.a7F,B.aW,new A.W(l,e,new A.dy(i,i,i,i),
 o.push(new A.dt(1,B.bs,new A.kD(new A.wu(e,e,e,e,e,n,!0,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,B.a9,e,e,e,e),!1,!1,e,!1,!1,new A.cE(m,l,!0,e),e),e))
 B.f.H(s,o)}a=A.a([a,B.aU,A.a_(s,B.y,e,B.v,B.w,0,e)],a0)
 if(c<3&&!r.$1(B.iF[c])){s=B.iF[c]
-r="\u0623\u0643\u0645\u0644 \xab"+d.c+"\xbb \u0623\u0648\u0644\u064b\u0627 \u0644\u064a\u0641\u062a\u062d \xab"+s.c+"\xbb"
+r="\u0623\u0643\u0645\u0644 \xab"+d.c+"\xbb \u0623\u0648\u0651\u0644\u064b\u0627 \u0644\u064a\u0641\u062a\u062d \xab"+s.c+"\xbb"
 s='Finish "'+d.d+'" first to unlock "'+s.d+'"'
 d=b?s:r
 B.f.H(a,A.a([B.aU,A.i(d,e,e,e,e,A.bJN(($.t?B.r:B.t).y),B.X,e,e)],a0))}return A.S(a,B.aG,B.v,B.w,0,B.B)}}
@@ -157719,7 +157719,7 @@ d.push(A.a3(B.D,A.i(j.a,i,i,i,i,new A.F(!0,n.x,i,"BalooBhaijaan2",i,i,24,B.ai,i,
 d=e?"Units":"\u0627\u0644\u0648\u062d\u062f\u0627\u062a"
 s.push(A.i(d,i,i,i,i,A.cJ(i),i,i,i))
 s.push(B.aU)
-d=e?"These are short exam scores before and after each unit, not the mastered-letter count.":"\u0627\u0644\u0646\u0633\u0628 \u062f\u064a \u0646\u062a\u064a\u062c\u0629 \u0627\u0645\u062a\u062d\u0627\u0646 \u0642\u0635\u064a\u0631 \u0642\u0628\u0644 \u0643\u0644 \u0648\u062d\u062f\u0629 \u0648\u0628\u0639\u062f\u0647\u0627\u060c \u0645\u0634 \u0639\u062f\u062f \u0627\u0644\u062d\u0631\u0648\u0641 \u0627\u0644\u0645\u062a\u0642\u0646\u0629."
+d=e?"These are short exam scores before and after each unit, not the mastered-letter count.":"\u0647\u0630\u0647 \u0627\u0644\u0646\u0633\u0628 \u0646\u062a\u064a\u062c\u0629 \u0627\u0645\u062a\u062d\u0627\u0646 \u0642\u0635\u064a\u0631 \u0642\u0628\u0644 \u0643\u0644 \u0648\u062d\u062f\u0629 \u0648\u0628\u0639\u062f\u0647\u0627\u060c \u0648\u0644\u064a\u0633\u062a \u0639\u062f\u062f \u0627\u0644\u062d\u0631\u0648\u0641 \u0627\u0644\u0645\u062a\u0642\u0646\u0629."
 s.push(A.i(d,i,i,i,i,A.aJ(i),i,i,i))
 s.push(B.a4)
 for(p=0;p<4;++p)s.push(new A.Z(B.fb,new A.auB(h,B.y4[p],e,i),i))
@@ -158801,7 +158801,7 @@ i=j?"Recent activity":"\u0622\u062e\u0631 \u0627\u0644\u0646\u0634\u0627\u0637"
 s=t.p
 i=A.a([A.i(i,l,l,l,l,A.cJ(l),l,l,l),B.aU],s)
 r=h.length
-if(r===0){s=j?"Nothing recorded yet. The first lesson or game to finish shows up here.":"\u0644\u0633\u0647 \u0645\u0641\u064a\u0634 \u0646\u0634\u0627\u0637 \u0645\u0633\u062c\u0644. \u0623\u0648\u0644 \u062f\u0631\u0633 \u0623\u0648 \u0644\u0639\u0628\u0629 \u062a\u062e\u0644\u0635 \u0647\u062a\u062a\u0633\u062c\u0644 \u0647\u0646\u0627."
+if(r===0){s=j?"Nothing recorded yet. The first lesson or game to finish shows up here.":"\u0644\u0645 \u064a\u064f\u0633\u062c\u0644 \u0623\u064a \u0646\u0634\u0627\u0637 \u0628\u0639\u062f. \u0623\u0648\u0644 \u062f\u0631\u0633 \u0623\u0648 \u0644\u0639\u0628\u0629 \u062a\u0646\u0647\u064a\u0647\u0627 \u0633\u064a\u064f\u0633\u062c\u0644 \u0647\u0646\u0627."
 i.push(A.i(s,l,l,l,l,A.aJ(l),l,l,l))}else for(q=0;q<h.length;h.length===r||(0,A.B)(h),++q){p=h[q]
 o=p.c
 n=p.b
@@ -159073,9 +159073,9 @@ r=A.cA(k,!0,k,k,k,k,k,k,new A.cD(s?"Remove ads":"\u0634\u064a\u0644 \u0627\u0644
 q=$.t?B.r:B.t
 p=A.a6(24)
 o=A.b7(B.ar2,B.S,k,56)
-n=s?"Ads are off":"\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0645\u062a\u0634\u0627\u0644\u0629"
+n=s?"Ads are off":"\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0645\u064f\u0632\u0627\u0644\u0629"
 n=A.i(n,k,k,k,k,B.cjW,B.X,k,k)
-m="\u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a. \u062f\u0641\u0639\u0629 \u0648\u0627\u062d\u062f\u0629 "+A.ab(399)+" \u062c\u0646\u064a\u0647 \u0628\u062a\u0634\u064a\u0644\u0647\u0627 \u062e\u0644\u0627\u0635\u060c \u0648\u0645\u0641\u064a\u0634 \u062a\u062c\u062f\u064a\u062f \u0648\u0644\u0627 \u0627\u0634\u062a\u0631\u0627\u0643 \u0634\u0647\u0631\u064a."
+m="\u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0645\u062c\u0627\u0646\u064a \u0628\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a. \u062f\u0641\u0639\u0629 \u0648\u0627\u062d\u062f\u0629 "+A.ab(399)+" \u062c\u0646\u064a\u0647 \u062a\u064f\u0632\u064a\u0644\u0647\u0627 \u0646\u0647\u0627\u0626\u064a\u064b\u0627\u060c \u0648\u0644\u0627 \u064a\u0648\u062c\u062f \u062a\u062c\u062f\u064a\u062f \u0648\u0644\u0627 \u0627\u0634\u062a\u0631\u0627\u0643 \u0634\u0647\u0631\u064a."
 l=t.p
 m=A.a([o,B.cr,n,B.cG,A.i(s?"The app is free with ads. One payment of 399 EGP removes them for good, with no renewal or subscription.":m,k,k,k,k,B.clK,B.X,k,k),B.bC],l)
 s=A.a([A.a3(k,A.S(m,B.aG,B.v,B.w,0,B.B),B.F,k,k,new A.W(q.b,k,k,p,k,k,B.L),k,k,k,k,B.ex,k,k,k),B.bC],l)
@@ -160825,7 +160825,7 @@ j=k.b
 k=k.c
 k=i?k:j
 k=A.i(k,p,p,p,p,A.aJ(($.t?B.r:B.t).z),B.X,p,p)
-j=i?"No suit worn yet":"\u0644\u0633\u0647 \u0645\u0641\u064a\u0634 \u0628\u062f\u0644\u0629 \u0645\u0644\u0628\u0648\u0633\u0629"
+j=i?"No suit worn yet":"\u0644\u0645 \u062a\u064f\u0644\u0628\u0633 \u0628\u062f\u0644\u0629 \u0628\u0639\u062f"
 j=A.i(j,p,p,p,p,A.e4(($.t?B.r:B.t).y),B.X,p,p)
 r=this.d
 q="\u062f\u0648\u0633 \u0639\u0644\u0649 \u0623\u064a \u0628\u062f\u0644\u0629 \u0645\u0641\u062a\u0648\u062d\u0629 \u062a\u062d\u062a \u0639\u0634\u0627\u0646 \u062a\u0644\u0628\u0633\u0647\u0627. \u0623\u0648\u0644 \u0628\u062f\u0644\u0629 \u0639\u0646\u062f "+A.ab(r)+" \u0646\u062c\u0648\u0645."
@@ -165962,8 +165962,8 @@ if(g)d=s
 d=A.i(d,h,h,h,h,A.cp(($.t?B.r:B.t).y),h,h,h)
 s=i.d
 r=i.e
-s=g?""+s+" + "+r+" = ?":A.ab(s)+" + "+A.ab(r)+" = \u061f"
-s=A.na(A.i(s,h,h,h,!1,A.dC(26,($.t?B.r:B.t).x),B.X,h,h),B.Q)
+s=g?""+s+" + "+r+" = ?":"\u2066"+A.ab(s)+" + "+A.ab(r)+" = ?\u2069"
+s=A.na(A.i(s,h,h,h,!1,A.dC(26,($.t?B.r:B.t).x),B.X,B.Q,h),B.Q)
 r=t.p
 q=A.a([],r)
 for(p=i.f,o=p.length,n=i.r,m=0;m<p.length;p.length===o||(0,A.B)(p),++m){l=p[m]

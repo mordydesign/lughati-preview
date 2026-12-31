@@ -350,12 +350,12 @@ $('soundBtn').onclick=e=>{e.stopPropagation();soundOn=!soundOn;$('soundBtn').tex
 function renderStageSel(){$('stageSel').innerHTML=[1,2,3,4].map(s=>{const un=stageUnlocked(s),done=stageDoneCount(s)>=PER_STAGE;
  return `<button class="pill${un?'':' locked'}" data-stage="${s}" aria-disabled="${!un}" style="padding:1px 9px;font-size:12px">${un?(done?'✅ ':'')+'مرحلة '+arNum(s):'🔒 مرحلة '+arNum(s)}</button>`}).join('');
  document.querySelectorAll('#stageSel button').forEach(b=>b.onclick=e=>{e.stopPropagation();const st=+b.dataset.stage;
-  if(!stageUnlocked(st)){play(snd.no);toast('أكمل المرحلة السابقة أولاً 🔒',2000);return}
+  if(!stageUnlocked(st)){play(snd.no);toast('أكمل المرحلة السابقة أوّلًا 🔒',2000);return}
   load((st-1)*PER_STAGE)});}
 renderStageSel();
 $('nextBtn').onclick=()=>{if(level>=ROUNDS.length-1){load(0);return}
  const nx=ROUNDS[level+1].stage;
- if(!stageUnlocked(nx)){toast('أكمل المرحلة السابقة أولاً 🔒',2000);
+ if(!stageUnlocked(nx)){toast('أكمل المرحلة السابقة أوّلًا 🔒',2000);
   const st=ROUNDS[level].stage;let first=(st-1)*PER_STAGE;
   for(let i=first;i<st*PER_STAGE;i++)if(!doneRounds.has(i)){first=i;break}
   load(first);return}
